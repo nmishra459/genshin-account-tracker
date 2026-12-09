@@ -22,6 +22,6 @@
  document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'').replace(/<meta[^>]*>/gi,'');
  const script=document.createElement('script');script.textContent=rewrite(js);document.body.append(script);
  Object.keys(handlers).forEach(k=>dash.draw(k));
- await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js?v=20261208-4';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
+ await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js?v=20261208-5';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
 })().catch(e=>{console.error(e);const n=document.getElementById('loading')||document.createElement('p');n.textContent='Unable to load dashboard: '+(e.message||'script error');if(!n.isConnected)document.body.append(n)});
 </script></body></html>
