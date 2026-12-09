@@ -60,6 +60,35 @@ const style=el('style');style.textContent=`
 #network .net-picker .net-picker-portrait{width:27px;flex:0 0 27px;height:27px!important;aspect-ratio:1!important;pointer-events:none}
 #network .net-picker .net-picker-portrait .gi-pic{border-radius:6px;border-width:1px}
 #network .net-picker-symbol{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:6px;background:color-mix(in srgb,var(--ink) 8%,var(--panel));color:var(--gold)}
+
+.gi-extra .inventory-overview{grid-template-columns:minmax(220px,1.6fr) repeat(2,minmax(120px,1fr));gap:12px;margin:18px 0}
+.gi-extra .inventory-overview>div{padding:18px;border-radius:12px;background:color-mix(in srgb,var(--ink) 3%,var(--panel))}
+.gi-extra .inventory-hero{display:grid;grid-template-columns:1fr 76px;gap:10px 16px;align-items:center}
+.gi-extra .inventory-label{font-size:12px;color:var(--mut);font-weight:600}
+.gi-extra .inventory-total,.gi-extra .inventory-highlight{display:flex;flex-direction:column;gap:5px}
+.gi-extra .inventory-total strong{font-size:clamp(30px,4vw,46px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.gi-extra .inventory-highlight{justify-content:center}
+.gi-extra .inventory-highlight strong{font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--gold)}
+.gi-extra .inventory-ring{width:76px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--gold) var(--share),color-mix(in srgb,var(--mut) 24%,var(--panel)) 0);display:grid;place-items:center}
+.gi-extra .inventory-ring span{width:60px;aspect-ratio:1;display:grid;place-items:center;background:var(--panel);border-radius:50%;font-size:15px;font-weight:700}
+.gi-extra .inventory-legend{grid-column:1/-1;display:flex;gap:8px 16px;flex-wrap:wrap;font-size:11px;color:var(--mut)}
+.gi-extra .inventory-legend span:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:var(--gold)}
+.gi-extra .inventory-legend .unequipped-key:before{background:color-mix(in srgb,var(--mut) 40%,var(--panel))}
+.gi-extra .inventory-charts{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-bottom:24px}
+.gi-extra .inventory-distribution{border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.gi-extra .inventory-distribution h3{font-size:14px;margin:0 0 16px;color:var(--ink)}
+.gi-extra .inventory-histogram{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;align-items:end}
+.gi-extra .inventory-bucket{display:grid;grid-template-rows:22px 120px 18px;gap:5px;text-align:center;font-variant-numeric:tabular-nums}
+.gi-extra .inventory-bucket>b{font-size:12px;align-self:center}
+.gi-extra .inventory-bucket>span{font-size:11px;color:var(--mut);white-space:nowrap}
+.gi-extra .inventory-bar-area{display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),var(--line) 25%)}
+.gi-extra .inventory-bar{width:76%;max-width:54px;background:var(--bar-color);border-radius:5px 5px 0 0;transition:height .4s}
+.gi-extra .inventory-slots{display:grid;gap:11px}
+.gi-extra .inventory-slot-row{display:grid;grid-template-columns:1fr auto;gap:5px 10px;font-size:12px}
+.gi-extra .inventory-slot-row span{text-transform:capitalize;color:var(--mut)}
+.gi-extra .inventory-slot-track{grid-column:1/-1;height:5px;background:var(--line);border-radius:5px;overflow:hidden}
+.gi-extra .inventory-slot-track i{display:block;height:100%;background:#8ea6bd;border-radius:5px}
+@media(max-width:700px){.gi-extra .inventory-overview{grid-template-columns:repeat(2,minmax(0,1fr))}.gi-extra .inventory-hero{grid-column:1/-1}.gi-extra .inventory-charts{grid-template-columns:1fr}.gi-extra .inventory-overview>div{padding:12px}.gi-extra .inventory-highlight strong{font-size:25px}}
 `;document.head.append(style);
 function page(id,title){const tab=el('button','gi-tab',title);tab.type='button';tab.dataset.tab=id;tab.setAttribute('role','tab');tab.setAttribute('aria-controls',id);tab.setAttribute('aria-selected','false');root.querySelector('.gi-tabs').append(tab);const p=el('section','gi-page gi-extra');p.id=id;p.hidden=true;p.setAttribute('role','tabpanel');p.append(el('h1','gi-title',title));root.insertBefore(p,root.querySelector('.gi-foot'));return p}
 function panel(p,title,note){const n=el('section','panel');if(title)n.append(el('h2','',title));if(note)n.append(el('p','note',note));p.append(n);return n}
@@ -96,13 +125,24 @@ const arts=page('artifacts','Artifacts'),ap=panel(arts,'Artifact inventory',inve
 const all=model?model.artifacts:builds.flatMap(b=>b.arts.map(a=>({...a,owner:b.name,cv:GIModel.cv(a)})));
 const maxRoll={'HP':299,'ATK':19.45,'DEF':23.15,'HP%':5.83,'ATK%':5.83,'DEF%':7.29,'EM':23.31,'ER':6.48,'CRIT Rate':3.89,'CRIT DMG':7.77};
 const efficiency=a=>a.rarity===5&&a.rolls>0&&a.subs.every(([k])=>maxRoll[k])?Math.min(100,Math.round(100*a.subs.reduce((n,[k,v])=>n+v/maxRoll[k],0)/a.rolls)):null;
-metrics(ap,[['Artifacts',all.length],['Equipped',all.filter(a=>a.owner).length],['Unequipped',model?all.filter(a=>!a.owner).length:'–'],['40+ CV',all.filter(a=>a.cv>=40).length]]);
-const bins=[0,10,20,30,40,50];const dist=el('div','metrics');for(const v of bins){const count=all.filter(a=>a.cv>=v&&(v===50||a.cv<v+10)).length;const d=el('div');d.append(el('b','',count),el('span','sub',v===50?'50+ CV':v+'–<'+(v+10)+' CV'));dist.append(d)}ap.append(dist);
+function inventoryOverview(parent,total,label,equipped,highlights){
+ const wrap=el('div','metrics inventory-overview'),hero=el('div','inventory-hero'),info=el('div','inventory-total');info.append(el('span','inventory-label',label),el('strong','',total.toLocaleString()));
+ const ring=el('div','inventory-ring');ring.style.setProperty('--share',(total?equipped/total*100:0)+'%');ring.setAttribute('aria-label',equipped+' equipped of '+total);const center=el('span');center.textContent=total?Math.round(equipped/total*100)+'%':'0%';ring.append(center);hero.append(info,ring);
+ const legend=el('div','inventory-legend');legend.append(el('span','equipped-key',equipped.toLocaleString()+' equipped'),el('span','unequipped-key',model?(total-equipped).toLocaleString()+' unequipped':'Unequipped unknown'));hero.append(legend);wrap.append(hero);
+ for(const [title,value,sub] of highlights){const tile=el('div','inventory-highlight');tile.append(el('span','inventory-label',title),el('strong','',typeof value==='number'?value.toLocaleString():String(value)),el('span','note',sub));wrap.append(tile)}parent.append(wrap);return wrap
+}
+function distribution(parent,title,buckets,accent='#d6b87a'){const box=el('section','inventory-distribution');box.append(el('h3','',title));const chart=el('div','inventory-histogram');const max=Math.max(1,...buckets.map(b=>b[1]));for(const [label,count,color] of buckets){const col=el('div','inventory-bucket'),plot=el('div','inventory-bar-area'),bar=el('div','inventory-bar');bar.style.height=(count/max*100)+'%';bar.style.setProperty('--bar-color',color||accent);plot.append(bar);col.append(el('b','',count.toLocaleString()),plot,el('span','',label));col.title=label+': '+count.toLocaleString();chart.append(col)}box.append(chart);parent.append(box);return box}
+const artEquipped=all.filter(a=>a.owner).length;
+inventoryOverview(ap,all.length,'Artifacts',artEquipped,[['Level +20',all.filter(a=>a.level===20).length,'Fully upgraded'],['40+ CV',all.filter(a=>a.cv>=40).length,'High crit value']]);
+const artCharts=el('div','inventory-charts');ap.append(artCharts);
+const bins=[0,10,20,30,40,50],cvColors=['#64758b','#7293a8','#69a5a8','#87b89d','#d6b87a','#e3a46f'];
+distribution(artCharts,'Crit value distribution',bins.map((v,i)=>[v===50?'50+':v+'–'+(v+10),all.filter(a=>a.cv>=v&&(v===50||a.cv<v+10)).length,cvColors[i]]));
+const slotPanel=el('section','inventory-distribution');slotPanel.append(el('h3','','Artifact slots'));const slots=el('div','inventory-slots');const slotCounts=['flower','plume','sands','goblet','circlet'].map(slot=>[slot,all.filter(a=>a.slot===slot).length]);const slotMax=Math.max(1,...slotCounts.map(x=>x[1]));for(const [slot,count] of slotCounts){const row=el('div','inventory-slot-row'),track=el('div','inventory-slot-track'),fill=el('i');fill.style.width=(100*count/slotMax)+'%';track.append(fill);row.append(el('span','',slot),el('b','',count.toLocaleString()),track);slots.append(row)}slotPanel.append(slots);artCharts.append(slotPanel);
 const useful=['Any substat',...Object.keys(maxRoll)], score=(a,k)=>k==='Any substat'?0:a.subs.reduce((n,[s,v])=>n+(s===k?v:0),0);
 listing(ap,[['Sort',['Crit value','Level','Set','Character','Roll efficiency','Substat']],['Equipped status',['All','Equipped','Unequipped']],['Slot',['All slots','flower','plume','sands','goblet','circlet']],['Set',['All sets',...new Set(all.map(a=>a.set).sort())]],['Main stat',['All main stats',...new Set(all.map(a=>a.main).sort())]],['Substat',useful]],['Artifact','Owner','Slot','Main','Level','Substats','CV','Est. rolls %'],all,a=>[item(a.set,a.icon,'a',a.image),owner(a.owner),a.slot,a.main,'+'+a.level,a.subs.map(([k,v])=>k+' '+v).join(' · '),a.cv.toFixed(1),efficiency(a)===null?'–':efficiency(a)+'%'],(a,b,[sort,,,,,stat])=>sort==='Set'?a.set.localeCompare(b.set):sort==='Character'?a.owner.localeCompare(b.owner):sort==='Roll efficiency'?(efficiency(b)??-1)-(efficiency(a)??-1):sort==='Substat'?score(b,stat)-score(a,stat):compare(a,b,sort==='Level'?'level':'cv'),(a,q,[,status,slot,set,main,stat])=>search([a.owner,a.set,a.slot,a.main,...a.subs.map(s=>s[0])],q)&&(status==='All'||(status==='Equipped'?!!a.owner:!a.owner))&&(slot==='All slots'||a.slot===slot)&&(set==='All sets'||a.set===set)&&(main==='All main stats'||a.main===main)&&(stat==='Any substat'||score(a,stat)>0));const rollHelp=el('details','note');rollHelp.append(el('summary','','Stat definitions'),el('p','','CV = 2 × CRIT Rate + CRIT DMG (substats only).'),el('p','','Roll efficiency compares recorded substat rolls with maximum five-star rolls. Estimates may be affected by rounding or special enhancements.'));ap.append(rollHelp);
 const weapons=page('weapons','Weapons'),wp=panel(weapons,'Weapon inventory',inventoryNote);
 const ws=model?model.weapons:builds.filter(b=>b.weapon).map(b=>({name:b.weapon,owner:b.name,icon:b.weaponIcon,rarity:b.weaponRarity,level:b.weaponLevel,refinement:b.weaponRefine}));
-metrics(wp,[['Copies',ws.length],['Unique weapons',new Set(ws.map(w=>w.key||w.name)).size],['Unequipped',model?ws.filter(w=>!w.owner).length:'–'],['Level 90+',ws.filter(w=>w.level>=90).length]]);
+inventoryOverview(wp,ws.length,'Weapons',ws.filter(w=>w.owner).length,[['Unique weapons',new Set(ws.map(w=>w.key||w.name)).size,'Distinct weapons'],['Level 90+',ws.filter(w=>w.level>=90).length,'Fully leveled']]);const weaponCharts=el('div','inventory-charts');wp.append(weaponCharts);distribution(weaponCharts,'Weapon rarity',[1,2,3,4,5].map((v,i)=>[v+'★',ws.filter(w=>w.rarity===v).length,['#8d9299','#75a585','#689bc8','#aa89cc','#d6b87a'][i]]));distribution(weaponCharts,'Weapon levels',[[0,20],[20,40],[40,60],[60,80],[80,90],[90,Infinity]].map(([lo,hi])=>[hi===Infinity?'90+':lo+'–'+(hi-1),ws.filter(w=>w.level>=lo&&w.level<hi).length]),'#79b5c8');
 listing(wp,[['Sort',['Rarity','Level','Refinement','Name']],['Status',['All','Equipped','Unequipped']],['Rarity',['All rarities','5★','4★','3★','2★','1★','Unknown']]],['Weapon','Owner','Rarity','Level','Refinement'],ws,w=>[item(w.name,w.icon,'w',w.image),owner(w.owner),w.rarity?w.rarity+'★':'–',w.level,'R'+w.refinement],(a,b,[sort])=>sort==='Name'?a.name.localeCompare(b.name):compare(a,b,sort.toLowerCase()),(w,q,[,status,rarity])=>search([w.owner,w.name],q)&&(status==='All'||(status==='Equipped'?!!w.owner:!w.owner))&&(rarity==='All rarities'||(rarity==='Unknown'?!w.rarity:w.rarity+'★'===rarity)));
 const network=page('network','Team network'),np=panel(network,'Team relationships');
 const netBar=el('div','tools'),detail=el('div','graph-details'),netSummary=el('p','note');
