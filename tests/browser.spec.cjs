@@ -5,7 +5,7 @@ test('bundled inventory, tabs, profiles and local import',async({page})=>{
  await page.goto('http://127.0.0.1:8765/');
  await expect(page.locator('[data-tab="account"]')).toBeVisible({timeout:30000});
  await page.locator('[data-tab="artifacts"]').click();
- await expect(page.locator('#artifacts .metrics').first()).toContainText('2595');
+ await expect(page.locator('#artifacts .metrics').first()).toContainText('2,595');
  await page.locator('#artifacts select[aria-label="Equipped status"]').selectOption('Unequipped');
  await expect(page.locator('#artifacts .pager')).toContainText('2134');
  await page.locator('[data-tab="weapons"]').click();
@@ -137,4 +137,13 @@ test('network focus animates and favicon is available',async({page})=>{
  await expect(graph.locator('.net-node.is-selected')).toHaveCount(1);
  await page.waitForTimeout(750);
  expect(await layer.getAttribute('transform')).not.toContain('NaN');
+});
+
+test('inventory overview charts render actual counts',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/#artifacts');
+ await expect(page.locator('#artifacts .inventory-total')).toContainText('2,595',{timeout:30000});
+ await expect(page.locator('#artifacts .inventory-bucket')).toHaveCount(6);
+ await expect(page.locator('#artifacts .inventory-slot-row')).toHaveCount(5);
+ await page.locator('[data-tab="weapons"]').click();
+ await expect(page.locator('#weapons .inventory-bucket')).toHaveCount(11);
 });
