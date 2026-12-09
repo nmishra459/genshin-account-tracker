@@ -130,6 +130,11 @@ const sameLoc = (a, b) => a.z === b.z && String(a.t) === String(b.t) && a.i === 
 // Move (or copy) `who` from src to dst. dst.at = 'face' when dropped on a character, 'end' when dropped on empty space.
 function moveTo(who, src, dst, copy) {
   if (!who || !lay()) return false;
+  // A hub and its own member are an explicit centre promotion, not a generic move.
+  if (!copy && String(src.t)===String(dst.t) && ((src.z==='sq'&&dst.z==='hub')||(src.z==='hub'&&dst.z==='sq'&&dst.at==='face'))) {
+    const seat=src.z==='sq'?src:dst,b=blkOf(seat.t);if(!b?.sq[seat.i]?.[seat.j])return false;
+    return promoteMember(b,seat.i,seat.j);
+  }
   if(dst.z==='sq'&&blkOf(dst.t)?.hub===who)return false;
   if(dst.z==='hub'&&blkOf(dst.t)?.sq.some((q,i)=>q.includes(who)&&!(src.z==='sq'&&String(src.t)===String(dst.t)&&src.i===i&&!copy)))return false;
   if(dst.z==='hub'&&blkOf(dst.t)?.sq.some((q,i)=>q.length-(src.z==='sq'&&String(src.t)===String(dst.t)&&src.i===i&&!copy&&!blkOf(dst.t).hub?1:0)>3))return false;
@@ -703,6 +708,7 @@ function flip(edit) {
   const first = new Map(); let kf = keyer(); faces().forEach((f) => first.set(kf(f), f.getBoundingClientRect()));
   if(!lay())return; const before = JSON.stringify(LAY), hadSaved=layEdited(); edit(); if (before === JSON.stringify(LAY)) return;
   try{GIModel.validateLayout(LAY,ok('roster')||[])}catch(e){LAY=JSON.parse(before);try{if(hadSaved)localStorage.setItem(LKEY,before);else localStorage.removeItem(LKEY)}catch(err){}return;}
+  if(layEdited()||JSON.stringify(LAY)!==JSON.stringify(baseLayout()))saveLay();
   undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); redrawLineups(); notifyLayout(); toggleReset();
   if (!motion) return;
   kf = keyer();
@@ -715,11 +721,18 @@ function flip(edit) {
     an.onfinish = an.oncancel = () => { f.style.zIndex = ''; };
   });
 }
+function promoteMember(b,i,j) {
+  const candidate=b.sq[i]?.[j],old=b.hub;if(!candidate||candidate===old)return false;
+  // Replace each occurrence of the promoted member with the old hub.
+  // This preserves populated squad sizes, even when a member appears in multiple squads.
+  const next=b.sq.map(q=>q.flatMap(n=>n===candidate?(old?[old]:[]):[n]));
+  if(next.some(q=>q.length>3||new Set(q).size!==q.length))return false;
+  b.hub=candidate;b.sq=next;return true;
+}
 function swapFocus(team, seat) {
-  if (!lay()) return;
-  const [i, j] = seat.split('-').map(Number), b = blkOf(team); if (!b || !b.sq[i] || !b.sq[i][j]) return;
-  const candidate=b.sq[i][j];if(b.sq.some((q,k)=>q.filter(n=>n!==candidate).length+(k===i&&b.hub&&!q.includes(b.hub)?1:0)>3))return;
-  flip(() => { const m=b.sq[i][j], old=b.hub; if(old)b.sq[i][j]=old;else b.sq[i].splice(j,1); b.hub=m; b.sq=b.sq.map(q=>q.filter(n=>n!==m));saveLay(); });
+  if (!lay() || typeof seat !== 'string') return;
+  const [i,j]=seat.split('-').map(Number),b=blkOf(team);if(!b)return;
+  flip(()=>{promoteMember(b,i,j)});
 }
 function swapable(f, team, who) { f.removeAttribute('data-name'); f.dataset.swap = team; f.dataset.who = who; f.dataset.k = team + ':' + who; f.title = ''; }
 // Lineups board: each block is one shared character plus three squads of up to three.
@@ -881,7 +894,8 @@ function endDrag() {
 }
 function targetAt(x, y) {
   const el = document.elementFromPoint(x, y); if (!el) return null;
-  const f = el.closest('.gi-face[data-zone]');
+  const f = el.closest('.gi-face[data-zone]') || el.closest('.mem')?.querySelector('.gi-face[data-zone]');
+  if (f === drag.src) return null;
   if (f && f !== drag.src && root.contains(f)) return {node: f, loc: Object.assign(locOf(f), {at: 'face'}), face: true};
   const z = el.closest('[data-drop]');
   if (z && root.contains(z)) return {node: z, loc: Object.assign(locOf(z), {at: 'end'})};
@@ -911,7 +925,7 @@ function onDragUp(e) {
   const live = drag.live, t = targetAt(e.clientX, e.clientY), who = drag.src.dataset.who, src = locOf(drag.src), copy = e.ctrlKey || e.altKey || e.metaKey;
   endDrag();
   if (live && t) flip(() => { if (moveTo(who, src, t.loc, copy)) saveLay(); });
-  if (live) setTimeout(() => { dragged = 0; }, 0);
+  if (live) setTimeout(() => { dragged = 0; }, 150);
 }
 function onDragCancel() { endDrag(); dragged = 0; }
 root.addEventListener('pointerdown', (e) => {
@@ -1125,6 +1139,6 @@ try { if (localStorage.getItem('gi-theme') === 'light') setTheme(true); } catch 
 let printed = null;
 window.addEventListener('beforeprint', () => { if (printed) return; printed = getPages().map((p) => p.hidden); getPages().forEach((p) => { p.hidden = false; }); });
 window.addEventListener('afterprint', () => { if (!printed) return; getPages().forEach((p, i) => { p.hidden = printed[i]; }); printed = null; });
-balance(root.querySelector('.gi-board'), 400); balance(root.querySelector('.gi-champs'), 250); root.querySelectorAll('.gi-wgal').forEach((g) => balance(g, 150));
+balance(root.querySelector('.gi-champs'), 250); root.querySelectorAll('.gi-wgal').forEach((g) => balance(g, 150));
 balance(root.querySelector('.gi-bgal'), 300);
 })();
