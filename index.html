@@ -1,18 +1,22 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading">Loading account tracker…</div><script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><script src="account-model.js"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading" role="status">Loading account tracker…</div><script>
 (async()=>{
  const files={roster:'roster4',teams:'teams4',builds:'builds'};
  const values={}, calculations={}, handlers={}, mounted=new WeakMap();
  const get=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url+' '+r.status);return r};
- const assets={'4e7ee65dc8e329154501d8e3d125f7cc':'sprite256c.webp','2caba4da3e047f249d3d1a776bdb047f':'weapons.webp','d547e3e46f0cacee2d4eb33191a5ff33':'relics.webp'};
- const rewrite=s=>s.replace(/\/_blob\/([a-f0-9]+)/g,(m,k)=>assets[k]?'../data/'+assets[k]:m);
+ const assets={'4e7ee65dc8e329154501d8e3d125f7cc':'../data/sprite256c.webp','2caba4da3e047f249d3d1a776bdb047f':'../data/weapons.webp','d547e3e46f0cacee2d4eb33191a5ff33':'../data/relics.webp','a2e249d958f93e0adb99a428d4837b53':'fonts/russo-one-latin-400-normal.woff2','9f1ca3f035331c6878d4c9a62172aef7':'fonts/chakra-petch-latin-400-normal.woff2','55ef3654919eb29300f9341b144d3e89':'fonts/chakra-petch-latin-600-normal.woff2','b76d5733b549942052bc7bb58770ddc8':'fonts/chakra-petch-latin-700-normal.woff2'};
+ const rewrite=s=>s.replace(/\/_blob\/([a-f0-9]+)/g,(m,k)=>assets[k]||m);
+ if(!window.d3||!window.GIModel)throw Error('Required scripts did not load.');
  await Promise.all(Object.entries(files).map(async ([k,v])=>{try{values[k]={status:'ok',data:await (await get('../data/'+v+'.json')).json()}}catch(e){values[k]={status:'error',error:e}}}));
- window.dash={data(k){if(values[k])return values[k];const c=calculations[k];if(!c)return {status:'error'};const a=c.inputs.map(x=>this.data(x));if(a.some(x=>x.status!=='ok'))return {status:'error'};try{return {status:'ok',data:c.fn(...a.map(x=>x.data))}}catch(e){console.error(e);return {status:'error'}}},calc(k,c){calculations[k]=c},draw(k,h){if(h){handlers[k]=h;return}const f=handlers[k];if(!f)return;document.querySelectorAll('[data-draw="'+k+'"]').forEach(el=>{try{if(typeof f==='function')f(el);else{if(!mounted.has(el))mounted.set(el,f.mount(el));f.update(el,mounted.get(el))}}catch(e){console.error(k,e)}})},setLink(k){history.replaceState(null,'','#'+k)}};
- const html=await (await get('index.html')).text();const css=rewrite(await (await get('gi.css')).text());const js=rewrite(await (await get('gi.js')).text());
- const style=document.createElement('style');style.textContent=css;document.head.append(style);
- document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'');
- const script=document.createElement('script');script.textContent=js;document.body.append(script);
+ const baseline={roster:values.roster.data||[],builds:values.builds.data||[]};
+ let saved=null, model=null;try{saved=JSON.parse(localStorage.getItem('gi-account-v1'));if(saved?.raw){model=GIModel.normalize(saved.raw,baseline.roster,baseline.builds);values.builds={status:'ok',data:model.builds};const owned=new Set(model.characters.map(c=>c.name));values.roster={status:'ok',data:baseline.roster.map(r=>({...r,status:owned.has(r.name)?(r.status==='Built'?'Built':'Owned, not built'):r.status==='Upcoming'?'Upcoming':"Don't have"}))};for(const c of model.characters)if(!values.roster.data.some(r=>r.name===c.name))values.roster.data.push({name:c.name,element:'Unknown',weapon:'Unknown',region:'Unknown',status:'Owned, not built',released:null,pic:null,squads:0,shared:0});}}catch(e){console.warn('Saved inventory could not be loaded',e);saved=null;model=null;}
+ window.GIAccount={baseline,saved,model};
+ window.dash={data(k){if(values[k])return values[k];const c=calculations[k];if(!c)return {status:'error'};const a=c.inputs.map(x=>this.data(x));if(a.some(x=>x.status!=='ok'))return {status:'error'};try{return {status:'ok',data:c.fn(...a.map(x=>x.data))}}catch(e){console.error(e);return {status:'error'}}},calc(k,c){calculations[k]=c},draw(k,h){if(h){handlers[k]=h;return}const f=handlers[k];if(!f)return;document.querySelectorAll('[data-draw="'+k+'"]').forEach(el=>{try{if(typeof f==='function')f(el);else{if(!mounted.has(el))mounted.set(el,f.mount(el));f.update(el,mounted.get(el))}}catch(e){console.error(k,e)}})},setLink(k){const u=new URL(location.href);u.hash=k;u.searchParams.delete('character');history.replaceState(null,'',u)}};
+ const [html,css,js]=await Promise.all(['index.html','gi.css','gi.js'].map(async p=>(await get(p)).text()));
+ const style=document.createElement('style');style.textContent=rewrite(css);document.head.append(style);
+ document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'').replace(/<meta[^>]*>/gi,'');
+ const script=document.createElement('script');script.textContent=rewrite(js);document.body.append(script);
  Object.keys(handlers).forEach(k=>dash.draw(k));
- const extra=document.createElement('script');extra.src='analytics.js';document.body.append(extra);
-})().catch(e=>{console.error(e);const n=document.getElementById('loading');if(n)n.textContent='Unable to load dashboard: '+e.message});
+ await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
+})().catch(e=>{console.error(e);const n=document.getElementById('loading')||document.createElement('p');n.textContent='Unable to load dashboard: '+(e.message||'script error');if(!n.isConnected)document.body.append(n)});
 </script></body></html>
