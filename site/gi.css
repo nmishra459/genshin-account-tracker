@@ -296,7 +296,6 @@
 .gi-cv-back{animation:gifade .3s ease both}
 .gi-find-box{animation:gimenu .18s ease both}
 .gi-cv-top .gi-face{animation:giopen .8s cubic-bezier(.2,.9,.3,1.2) both}
-.gi-cv-top h3,.gi-cv-top .stars,.gi-facts div,.gi-cv h4,.gi-cv-teams,.gi-cv .gi-note{animation:girise .4s var(--ease) backwards;animation-delay:.35s}
 }
 @media print{.gi-rv .gi-sec{opacity:1!important;transform:none!important}.gi-top,.gi-cv,.gi-find{display:none!important}.gi-page[hidden]{display:block!important;break-before:page}}
 
