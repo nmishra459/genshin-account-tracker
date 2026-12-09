@@ -177,7 +177,7 @@ function face(r, cls, tag) {
   d.setAttribute('aria-label', `${r.name}, ${r.status}`);
   const p = document.createElement('i'); p.className = 'gi-pic';
   setPic(p, r.pic, true);
-  if (r.pic == null) p.textContent = r.name.slice(0, 1);
+  if(r.pic==null&&r.image){p.style.backgroundImage='none';const im=document.createElement('img');im.src=r.image;im.alt='';im.loading='lazy';im.referrerPolicy='no-referrer';im.style.cssText='width:100%;height:100%;object-fit:cover';im.addEventListener('error',()=>{im.remove();p.textContent=r.name.slice(0,1)},{once:true});p.append(im)}else if (r.pic == null) p.textContent = r.name.slice(0, 1);
   d.append(p);
   return d;
 }
@@ -587,8 +587,9 @@ let bsrc = null, bnorm = [];
 function builds() { const s = ok('builds'); if (!s) return []; if (s !== bsrc) { bsrc = s; bnorm = s.map((b) => Object.assign({}, b, {arts: J(b.arts), sets: J(b.sets)})); bnorm.forEach((b) => b.arts.forEach((a) => { a.subs = J(a.subs); })); } return bnorm; }
 const buildOf = (name) => builds().find((b) => b.name === name);
 function artTitle(a) { return `${a.set} · ${a.main} +${a.level}\n` + a.subs.map(([k, v]) => `${k} ${fmtStat(k, v)}`).join('\n'); }
-function artIcon(a, px) { const i = sicon('r', a.icon, px); i.dataset.rar = a.rarity; i.title = artTitle(a); return i; }
-function weaponIcon(b, px) { const i = sicon('w', b.weaponIcon, px); i.dataset.rar = b.weaponRarity; return i; }
+function externalIcon(i,url){if(url&&i.classList.contains('gi-icon-missing')){const fallback=i.textContent;const img=document.createElement('img');img.src=url;img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.style.cssText='width:100%;height:100%;object-fit:contain';img.addEventListener('error',()=>{i.textContent=fallback},{once:true});i.replaceChildren(img)}return i}
+function artIcon(a, px) { const i = externalIcon(sicon('r', a.icon, px),a.image); i.dataset.rar = a.rarity; i.title = artTitle(a); return i; }
+function weaponIcon(b, px) { const i = externalIcon(sicon('w', b.weaponIcon, px),b.weaponImage); i.dataset.rar = b.weaponRarity; return i; }
 const setChips = (b) => b.sets.filter((s) => s.n >= 2).map((s) => { const c = txt('span', 'gi-sc'); c.append(sicon('r', s.icon, 22), txt('span', null, `${s.n >= 4 ? 4 : 2}× ${s.name}`)); return c; });
 
 dash.calc('buildStats', {
@@ -962,6 +963,7 @@ dash.draw('cardview', (el) => {
   const bld = buildOf(r.name); if (bld) {
     const facts=txt('dl','gi-facts');for(const [label,val] of [['Level',bld.level],['Ascension',bld.ascension],['Constellation',bld.constellation],['Normal',bld.auto],['Skill',bld.skill],['Burst',bld.burst],['Artifact CV',bld.cv]]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,val??'–'));facts.append(item)}
     parts.push(txt('h4', null, 'Character investment'),facts,txt('p','gi-note','Talent levels are exported base levels. CV is from artifact substats, not total character stats.'),txt('h4', null, 'Equipment'),buildDetail(bld));
+    const base=bld.baseStats;if(base&&Object.values(base).some(Number.isFinite)){const bd=txt('dl','gi-facts');for(const [label,key] of [['Base HP','hp'],['Character base ATK','attack'],['Base DEF','defense'],['Weapon base ATK','weaponAttack'],['Combined base ATK','totalBaseAttack']]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,Number.isFinite(base[key])?Math.round(base[key]):'–'));bd.append(item)}parts.push(txt('h4',null,'Base growth stats'),bd,txt('p','gi-note','From sourced growth curves and exported level/ascension; excludes artifact stats, ascension secondary stats, set effects and buffs.'));}
     const sums=new Map();for(const a of bld.arts)for(const [key,value] of a.subs)sums.set(key,(sums.get(key)||0)+value);if(sums.size){const sd=txt('dl','gi-facts');for(const [key,value] of sums){const item=txt('div');item.append(txt('dt',null,key),txt('dd',null,fmtStat(key,value)));sd.append(item)}parts.push(txt('h4',null,'Artifact substat contributions'),sd,txt('p','gi-note','Excludes main stats, character/weapon base stats, ascension bonuses, set effects and buffs.'));}
   }
   const share=txt('button','gi-action','Copy profile link');share.type='button';share.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='Copied'}catch(e){share.textContent='Copy URL from address bar'}});parts.push(share);
