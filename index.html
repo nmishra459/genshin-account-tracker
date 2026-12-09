@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><script src="account-model.js"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading" role="status">Loading account tracker…</div><script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><script src="account-model.js?v=20261208-2"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading" role="status">Loading account tracker…</div><script>
 (async()=>{
  const files={roster:'roster4',teams:'teams4',builds:'builds'};
  const values={}, calculations={}, handlers={}, mounted=new WeakMap();
- const get=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url+' '+r.status);return r};
+ const get=async url=>{const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error(url+' '+r.status);return r};
  const assets={'4e7ee65dc8e329154501d8e3d125f7cc':'../data/sprite256c.webp','2caba4da3e047f249d3d1a776bdb047f':'../data/weapons.webp','d547e3e46f0cacee2d4eb33191a5ff33':'../data/relics.webp','a2e249d958f93e0adb99a428d4837b53':'fonts/russo-one-latin-400-normal.woff2','9f1ca3f035331c6878d4c9a62172aef7':'fonts/chakra-petch-latin-400-normal.woff2','55ef3654919eb29300f9341b144d3e89':'fonts/chakra-petch-latin-600-normal.woff2','b76d5733b549942052bc7bb58770ddc8':'fonts/chakra-petch-latin-700-normal.woff2'};
  const rewrite=s=>s.replace(/\/_blob\/([a-f0-9]+)/g,(m,k)=>assets[k]||m);
  if(!window.d3||!window.GIModel)throw Error('Required scripts did not load.');
@@ -22,6 +22,6 @@
  document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'').replace(/<meta[^>]*>/gi,'');
  const script=document.createElement('script');script.textContent=rewrite(js);document.body.append(script);
  Object.keys(handlers).forEach(k=>dash.draw(k));
- await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
+ await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js?v=20261208-2';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
 })().catch(e=>{console.error(e);const n=document.getElementById('loading')||document.createElement('p');n.textContent='Unable to load dashboard: '+(e.message||'script error');if(!n.isConnected)document.body.append(n)});
 </script></body></html>
