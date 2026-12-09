@@ -535,3 +535,14 @@
 .gi-bench[data-drop]{min-height:72px;border-radius:12px}
 .gi-pool{max-height:360px;overflow:auto;padding:2px}
 .gi-bench .gi-empty{margin:auto 0}
+
+/* Standalone profile and lineup controls */
+.gi-icon-missing{display:inline-grid;place-items:center;font-style:normal;color:var(--muted,#a3a8b6)}
+.gi [data-undo-layout],.gi [data-redo-layout],.gi [data-export-layout],.gi-action{border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;padding:8px 12px;font:inherit;cursor:pointer}
+.gi [data-undo-layout]:disabled,.gi [data-redo-layout]:disabled{opacity:.4;cursor:default}
+.gi .gi-face .gi-pic{background-size:1600% 1100%;background-origin:padding-box;background-clip:padding-box}
+.gi-ghost .gi-pic{background-origin:padding-box;background-clip:padding-box;border-radius:7px}
+.gi .gi-face:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.gi [data-drop]:focus-within{outline-offset:3px}
+@media(max-width:600px){.gi .gi-top{position:relative;flex-wrap:wrap}.gi .gi-tabs{flex-wrap:wrap;max-width:100%}.gi .gi-bench .gi-face,.gi .gi-slot .mem .gi-face{min-width:34px}.gi .gi-cv-card{max-width:calc(100% - 24px)}.gi .gi-extra{overflow-x:hidden}}
+@media(prefers-reduced-motion:reduce){.gi *, .gi *::before,.gi *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
