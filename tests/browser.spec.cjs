@@ -147,3 +147,11 @@ test('inventory overview charts render actual counts',async({page})=>{
  await page.locator('[data-tab="weapons"]').click();
  await expect(page.locator('#weapons .inventory-bucket')).toHaveCount(11);
 });
+
+test('account import uses custom drop zone',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/#account');
+ await expect(page.getByRole('button',{name:'Choose file',exact:true})).toBeVisible({timeout:30000});
+ await expect(page.locator('#account input[type=file]')).toBeHidden();
+ await expect(page.locator('#account .account-summary-item')).toHaveCount(3);
+ await expect(page.locator('#account .account-drop')).toBeVisible();
+});
