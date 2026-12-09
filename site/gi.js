@@ -129,6 +129,8 @@ const sameLoc = (a, b) => a.z === b.z && String(a.t) === String(b.t) && a.i === 
 // Move (or copy) `who` from src to dst. dst.at = 'face' when dropped on a character, 'end' when dropped on empty space.
 function moveTo(who, src, dst, copy) {
   if (!who || !lay()) return false;
+  if(dst.z==='sq'&&blkOf(dst.t)?.hub===who)return false;
+  if(dst.z==='hub'&&blkOf(dst.t)?.sq.some((q,i)=>q.includes(who)&&!(src.z==='sq'&&String(src.t)===String(dst.t)&&src.i===i&&!copy)))return false;
   if (dst.at === 'face' && sameLoc(src, dst)) return false;
   const occ = dst.at === 'face' || dst.z === 'hub' ? nameAt(dst) : null;
   const list = dst.z === 'bench' ? LAY.bench : dst.z === 'sq' && blkOf(dst.t) ? blkOf(dst.t).sq[dst.i] : null;
@@ -146,7 +148,7 @@ function moveTo(who, src, dst, copy) {
   }
   if (dst.z === 'hub') { setAt(dst, who); if (!copy && src.z !== 'pool') dropAt(src); return true; }
   if (!list) return false;
-  if (list.includes(who) || (dst.z === 'sq' && list.length >= 4)) return false;
+  if (list.includes(who) || (dst.z === 'sq' && list.length >= (blkOf(dst.t).hub ? 3 : 4))) return false;
   if (!copy && src.z !== 'pool') dropAt(src);
   list.push(who); return true;
 }
@@ -571,7 +573,7 @@ dash.draw('table', (tb) => {
 
 // ---------- builds: weapon and artifact icons come from two sprite sheets ----------
 function sicon(kind, i, px) {
-  const n = txt('i', 'gi-bi'); n.style.setProperty('--s', px + 'px'); n.style.setProperty('--cx', i % 10); n.style.setProperty('--cy', Math.floor(i / 10)); n.style.setProperty('--r', SROWS[kind]);
+  const n = txt('i', 'gi-bi'); n.style.setProperty('--s', px + 'px'); if(!Number.isInteger(i)||i<0||i>=10*SROWS[kind]){n.classList.add('gi-icon-missing');n.textContent=kind==='w'?'⚔':'◇';n.setAttribute('aria-label','Artwork unavailable');return n;} n.style.setProperty('--cx', i % 10); n.style.setProperty('--cy', Math.floor(i / 10)); n.style.setProperty('--r', SROWS[kind]);
   n.style.backgroundImage = `url("${kind === 'w' ? WSHEET : RSHEET}")`; return n;
 }
 const PCTS = new Set(['HP%', 'ATK%', 'DEF%', 'ER', 'CRIT Rate', 'CRIT DMG', 'Healing']);
@@ -696,7 +698,7 @@ function flip(edit) {
   const faces = () => [...root.querySelectorAll('#teams .gi-face[data-who]')];
   const keyer = () => { const c = {}; return (f) => { const sc = f.closest('#board,#bench,#pool,#squad-map'), k = (sc ? sc.id : '') + ':' + f.dataset.who; c[k] = (c[k] || 0) + 1; return k + '#' + c[k]; }; };
   const first = new Map(); let kf = keyer(); faces().forEach((f) => first.set(kf(f), f.getBoundingClientRect()));
-  lay(); const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); redrawLineups(); notifyLayout(); toggleReset();
+  if(!lay())return; const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); redrawLineups(); notifyLayout(); toggleReset();
   if (!motion) return;
   kf = keyer();
   faces().forEach((f) => {
@@ -711,7 +713,7 @@ function flip(edit) {
 function swapFocus(team, seat) {
   if (!lay()) return;
   const [i, j] = seat.split('-').map(Number), b = blkOf(team); if (!b || !b.sq[i] || !b.sq[i][j]) return;
-  flip(() => { const m = b.sq[i][j]; b.sq[i][j] = b.hub || m; if (!b.hub) b.sq[i].splice(j, 1); b.hub = m; saveLay(); });
+  flip(() => { const m=b.sq[i][j], old=b.hub; if(old)b.sq[i][j]=old;else b.sq[i].splice(j,1); b.hub=m; b.sq=b.sq.map(q=>q.filter(n=>n!==m).slice(0,3));saveLay(); });
 }
 function swapable(f, team, who) { f.removeAttribute('data-name'); f.dataset.swap = team; f.dataset.who = who; f.dataset.k = team + ':' + who; f.title = ''; }
 // Lineups board: each block is one shared character plus three squads of up to three.
@@ -723,8 +725,9 @@ dash.draw('board', (el) => {
   const st = settle(el, ['teams', 'roster']);
   if (st === 'error') return failNote(el, 'your teams');
   if (st !== 'ok') { el.replaceChildren(); return; }
-  const go = fresh('board', el);
+  const go = fresh('board', el), existing=new Map([...el.children].map(n=>[n.id,n]));
   reconcile(el, blocksOf().map((bk) => {
+    const previous=existing.get('block-'+bk.team);if(!go&&previous?.dataset.renderSig===blockSig(bk))return previous;
     const card = txt('article', 'gi-team'); card.id = `block-${bk.team}`; card.dataset.renderSig = blockSig(bk);
     card.style.setProperty('--c', elc(bk.shared && bk.shared.element));
     const hd = document.createElement('header'), els = txt('div', 'els');
@@ -741,7 +744,7 @@ dash.draw('board', (el) => {
       if (!sq.length) sl.classList.add('blank');
       sq.forEach((p, j) => {
         const row = txt('div', 'mem'), f = pface(p, 'sm', {z: 'sq', t: bk.team, i, j});
-        f.removeAttribute('data-name'); f.dataset.swap = bk.team; f.dataset.seat = i + '-' + j; f.title = 'Click: make centre · drag: move';
+        f.removeAttribute('data-name'); f.dataset.swap = bk.team; f.dataset.seat = i + '-' + j; f.title = 'Click: make centre · Shift-click: profile · drag: move';
         row.append(f, txt('span', 'nm', p.name)); sl.append(row);
       });
       grid.append(sl);
@@ -787,7 +790,9 @@ dash.draw('trefoil', {
     const go = fresh('trefoil', el);
     const PETAL = [-90, 30, 150], CX = 50, CY = 50, DIST = 31, MR = 9.8, HUB = 19, MEM = 10.6;
     const rad = (d) => d * Math.PI / 180, ns = 'http://www.w3.org/2000/svg';
+    const existing=new Map([...m.grid.children].map(n=>[n.dataset.blk,n]));
     const cards = blocksOf().map((bk, bi) => {
+      const previous=existing.get(String(bk.team));if(!go&&previous?.dataset.renderSig===blockSig(bk))return previous;
       const card = txt('article', 'gi-tc'); card.style.setProperty('--c', elc(bk.shared && bk.shared.element)); card.dataset.blk = bk.team; card.dataset.renderSig = blockSig(bk);
       const stage = txt('div', 'gi-tstage');
       const svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', '0 0 100 100'); svg.setAttribute('aria-hidden', 'true');
@@ -953,6 +958,7 @@ dash.draw('cardview', (el) => {
   const bld = buildOf(r.name); if (bld) {
     const facts=txt('dl','gi-facts');for(const [label,val] of [['Level',bld.level],['Ascension',bld.ascension],['Constellation',bld.constellation],['Normal',bld.auto],['Skill',bld.skill],['Burst',bld.burst],['Artifact CV',bld.cv]]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,val??'–'));facts.append(item)}
     parts.push(txt('h4', null, 'Character investment'),facts,txt('p','gi-note','Talent levels are exported base levels. CV is from artifact substats, not total character stats.'),txt('h4', null, 'Equipment'),buildDetail(bld));
+    const sums=new Map();for(const a of bld.arts)for(const [key,value] of a.subs)sums.set(key,(sums.get(key)||0)+value);if(sums.size){const sd=txt('dl','gi-facts');for(const [key,value] of sums){const item=txt('div');item.append(txt('dt',null,key),txt('dd',null,fmtStat(key,value)));sd.append(item)}parts.push(txt('h4',null,'Artifact substat contributions'),sd,txt('p','gi-note','Excludes main stats, character/weapon base stats, ascension bonuses, set effects and buffs.'));}
   }
   const share=txt('button','gi-action','Copy profile link');share.type='button';share.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='Copied'}catch(e){share.textContent='Copy URL from address bar'}});parts.push(share);
   const benched = (lay()?.bench || []).includes(r.name);
@@ -1014,7 +1020,7 @@ function closeFind(silent) { if (!find || find.hidden) return; find.hidden = tru
 
 root.addEventListener('click', (e) => {
   const sw = e.target.closest('[data-swap]');
-  if (sw) { e.stopPropagation(); swapFocus(sw.dataset.swap, sw.dataset.seat); return; }
+  if (sw) { e.stopPropagation(); if(e.shiftKey)openCard(sw.dataset.who);else swapFocus(sw.dataset.swap, sw.dataset.seat); return; }
   const ab = e.target.closest('[data-addblk]');
   if (ab && lay()) { flip(() => { LAY.blocks.push({team: Math.max(0, ...LAY.blocks.map((b) => b.team)) + 1, hub: null, sq: [[], [], []]}); saveLay(); }); return; }
   const rb = e.target.closest('[data-rmblk]');
