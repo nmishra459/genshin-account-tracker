@@ -60,6 +60,8 @@ test('visual polish controls and investment views',async({page})=>{
  await page.goto('http://127.0.0.1:8765/#investment');
  await expect(page.locator('#investment .inv-card').first()).toBeVisible({timeout:30000});
  await expect(page.locator('#investment .gi-invest-face').first()).toBeVisible();
+ await page.locator('#investment .inv-breakdown summary').click();
+ await expect(page.locator('#investment .inv-breakdown-grid')).toBeVisible();
  await page.locator('#investment select[aria-label="View"]').selectOption('Table');
  await expect(page.locator('#investment table')).toBeVisible();
  await page.locator('[data-tab="teams"]').click();
@@ -67,5 +69,6 @@ test('visual polish controls and investment views',async({page})=>{
  await expect(page.locator('.gi-layout-tools input[type=file]')).toBeHidden();
  await page.locator('[data-tab="network"]').click();
  await page.getByRole('button',{name:'Fit graph'}).click();
+ await expect(page.locator('#network .gi-network-face').first()).toBeVisible();
  await expect(page.locator('#network .net-node').first()).toBeVisible();
 });
