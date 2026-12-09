@@ -13,7 +13,7 @@ test('bundled inventory, tabs, profiles and local import',async({page})=>{
  await page.locator('#weapons select[aria-label="Status"]').selectOption('Unequipped');
  await expect(page.locator('#weapons .pager')).toContainText('186');
  await page.locator('[data-tab="investment"]').click();
- await expect(page.locator('#investment .metrics')).toContainText('113');
+ await expect(page.locator('#investment .inv-summary')).toContainText('113');
  await page.locator('#investment input[type="search"]').fill('Jean');
  await page.locator('#investment [data-name="Jean"]').click();
  await expect(page.locator('#gi-cv')).toBeVisible();
@@ -54,4 +54,18 @@ test('mobile navigation and bounded inventory table',async({page})=>{
  await expect(page.locator('#artifacts')).toBeVisible({timeout:30000});
  await expect(page.locator('#artifacts .pager')).toContainText('2595');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3)).toBe(true);
+});
+
+test('visual polish controls and investment views',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/#investment');
+ await expect(page.locator('#investment .inv-card').first()).toBeVisible({timeout:30000});
+ await expect(page.locator('#investment .gi-invest-face').first()).toBeVisible();
+ await page.locator('#investment select[aria-label="View"]').selectOption('Table');
+ await expect(page.locator('#investment table')).toBeVisible();
+ await page.locator('[data-tab="teams"]').click();
+ await expect(page.getByRole('button',{name:'Import lineups'})).toBeVisible();
+ await expect(page.locator('.gi-layout-tools input[type=file]')).toBeHidden();
+ await page.locator('[data-tab="network"]').click();
+ await page.getByRole('button',{name:'Fit graph'}).click();
+ await expect(page.locator('#network .net-node').first()).toBeVisible();
 });
