@@ -21,7 +21,7 @@ function listing(p,filters,columns,source,makeRow,sortRows,match,opts={}){
  const reset=()=>{page=0;render()};q.addEventListener('input',reset);ss.forEach(s=>s.addEventListener('change',reset));render();
 }
 function asset(i,type){const n=el('span','asset');if(i==null){n.classList.add('asset-missing');n.textContent=type==='w'?'⚔':'◇';return n}n.style.backgroundImage='url(../data/'+(type==='w'?'weapons':'relics')+'.webp)';n.style.backgroundSize='420px '+(type==='w'?420:798)+'px';n.style.backgroundPosition=-(i%10)*42+'px '+(-Math.floor(i/10)*42)+'px';return n}
-function item(name,i,type,url){const n=el('span','item-cell');let icon=asset(i,type);if(i==null&&url){const img=el('img','asset');img.src=url;img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.replaceWith(icon),{once:true});icon=img}n.append(icon,document.createTextNode(name));return n}
+function item(name,i,type,url){const n=el('span','item-cell');let icon=asset(i,type);if(i==null&&url){const img=el('img','asset');img.src=url;img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';const fallback=icon;img.addEventListener('error',()=>img.replaceWith(fallback),{once:true});icon=img}n.append(icon,document.createTextNode(name));return n}
 function heat(v,max){const n=el('div','heat',v??'–');n.style.background='rgba(48,174,119,'+(v==null?0:Math.min(1,v/max)*.6)+')';return n}
 const search=(x,q)=>x.join(' ').toLowerCase().includes(q), compare=(a,b,k)=>(b[k]??-1)-(a[k]??-1);
 const inventoryNote=model?(account.saved?'Full imported inventory. Subsequent imports stay in this browser.':'Full inventory from the bundled December 7, 2026 snapshot.'):'Equipped inventory only. Import your GOOD export in Account to unlock the entire inventory.';
