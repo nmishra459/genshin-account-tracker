@@ -118,3 +118,23 @@ test('centre promotion preserves squad size and board width',async({page})=>{
  await page.mouse.up();
  expect(await page.evaluate(()=>GI.getLayout())).toEqual(after);
 });
+
+test('network focus animates and favicon is available',async({page})=>{
+ await page.setViewportSize({width:1440,height:900});
+ await page.goto('http://127.0.0.1:8765/#network');
+ const graph=page.locator('.net-graph');
+ await expect(graph).toBeVisible({timeout:30000});
+ await expect.poll(async()=>graph.getAttribute('viewBox')).not.toBe('0 0 1200 650');
+ await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href','favicon.svg');
+ const icon=await page.request.get('http://127.0.0.1:8765/site/favicon.svg');expect(icon.ok()).toBe(true);
+ await page.waitForTimeout(800);
+ const layer=graph.locator(':scope > g');
+ const before=await layer.getAttribute('transform');
+ await page.getByRole('button',{name:'Focus character'}).click();
+ await page.getByRole('searchbox',{name:'Find graph character'}).fill('Albedo');
+ await page.getByRole('searchbox',{name:'Find graph character'}).press('Enter');
+ await expect.poll(async()=>layer.getAttribute('transform')).not.toBe(before);
+ await expect(graph.locator('.net-node.is-selected')).toHaveCount(1);
+ await page.waitForTimeout(750);
+ expect(await layer.getAttribute('transform')).not.toContain('NaN');
+});
