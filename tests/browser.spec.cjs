@@ -90,3 +90,31 @@ test('graph character picker searches, selects and closes with keyboard',async({
  await expect(picker).toBeFocused();
  await expect(page.locator('#net-character-picker')).toBeHidden();
 });
+
+test('centre promotion preserves squad size and board width',async({page})=>{
+ await page.setViewportSize({width:1440,height:900});
+ await page.goto('http://127.0.0.1:8765/#teams');
+ const block=page.locator('#block-1');
+ await expect(block).toBeVisible({timeout:30000});
+ const before=await page.evaluate(()=>GI.getLayout());
+ const width=(await block.boundingBox()).width;
+ const member=block.locator('[data-zone="sq"]').first();
+ const name=await member.getAttribute('data-who');
+ await member.click();
+ const after=await page.evaluate(()=>GI.getLayout());
+ expect(after.blocks[0].hub).toBe(name);
+ expect(after.blocks[0].sq.map(q=>q.length)).toEqual(before.blocks[0].sq.map(q=>q.length));
+ expect(after.blocks[0].sq[0][0]).toBe(before.blocks[0].hub);
+ expect((await block.boundingBox()).width).toBeGreaterThanOrEqual(width-2);
+ expect((await block.boundingBox()).width).toBeGreaterThan(380);
+ await page.locator('[data-undo-layout]').click();
+ expect(await page.evaluate(()=>GI.getLayout())).toEqual(before);
+ const source=block.locator('[data-zone="sq"]').first(),target=block.locator('[data-zone="hub"]');
+ await source.scrollIntoViewIfNeeded();
+ const a=await source.boundingBox(),b=await target.boundingBox();
+ await page.mouse.move(a.x+a.width/2,a.y+a.height/2);
+ await page.mouse.down();
+ await page.mouse.move(b.x+b.width/2,b.y+b.height/2,{steps:12});
+ await page.mouse.up();
+ expect(await page.evaluate(()=>GI.getLayout())).toEqual(after);
+});
