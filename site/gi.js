@@ -822,17 +822,12 @@ if (motion && 'IntersectionObserver' in window) {
   setTimeout(() => secs.forEach((n) => { const b = n.getBoundingClientRect(); if (b.top < innerHeight && b.bottom > 0) n.classList.add('in'); }), 2500);
 }
 
-// tabs
-const tabs = root.querySelectorAll('.gi-tab'), pages = root.querySelectorAll('.gi-page');
-function show(id, link) {
-  if (![...pages].some((p) => p.id === id)) return;
-  tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
-  pages.forEach((p) => { p.hidden = p.id !== id; });
-  if (link) dash.setLink(id);
-}
-tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab, true)));
-const h = (location.hash || '').slice(1);
-if (h) { if ([...pages].some((p) => p.id === h)) show(h); else { const pg = document.getElementById(h); const host = pg && pg.closest('.gi-page'); if (host) show(host.id); } }
+// jump menu
+const pages = [];
+const jump = document.getElementById('gi-jump');
+const jumpTo = (id) => { const n = document.getElementById(id); if (n) n.scrollIntoView({behavior: motion ? 'smooth' : 'auto', block: 'start'}); };
+if (jump) jump.addEventListener('change', () => { if (jump.value) jumpTo(jump.value); jump.value = ''; });
+const h0 = (location.hash || '').slice(1); if (h0) setTimeout(() => jumpTo(h0), 400);
 
 // toggles
 const seg = (id, attr, key, redraw) => {
