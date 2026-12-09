@@ -17,8 +17,8 @@ const DIMS = {
   status: {f: (r) => r.status, order: ['Built', 'Owned, not built', "Don't have", 'Not listed']}
 };
 const WSHEET = '/_blob/2caba4da3e047f249d3d1a776bdb047f', RSHEET = '/_blob/d547e3e46f0cacee2d4eb33191a5ff33', SROWS = {w: 10, r: 19};
-const FKEY = 'gi-focus';
-const loadFocus = () => { try { return JSON.parse(localStorage.getItem(FKEY)) || {}; } catch (e) { return {}; } };
+const FKEY = 'gi-focus-seats';
+const loadFocus = () => { try { const o = JSON.parse(localStorage.getItem(FKEY)) || {}; Object.keys(o).forEach((k) => { if (!Array.isArray(o[k])) delete o[k]; }); return o; } catch (e) { return {}; } };
 const G = window.GI = {mode: 'element', view: 'tiers', q: '', el: '', rar: '', sel: null, fq: '', fi: 0, bel: '', bsort: 'cv', focus: loadFocus()};
 const motion = !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 const seen = new WeakSet(), counted = new WeakMap();
@@ -55,10 +55,10 @@ function blocksOf() {
   d3.groups(T, (t) => t.team).sort((a, b) => a[0] - b[0]).forEach(([n, rows]) => {
     const pick = (s) => rows.filter((t) => t.slot === s).sort((a, b) => a.pick - b.pick).map((t) => nm.get(t.character)).filter(Boolean);
     const bk = {team: n, shared: pick(1)[0], squads: [2, 3, 4].map(pick)};
-    const want = G.focus[n];
-    if (want && bk.shared && want !== bk.shared.name) {
-      bk.squads.forEach((sq) => { const i = sq.findIndex((p) => p.name === want); if (i >= 0) { const f = sq[i]; sq[i] = bk.shared; bk.shared = f; } });
-    }
+    (G.focus[n] || []).forEach((seat) => {
+      const [i, j] = String(seat).split('-').map(Number), sq = bk.squads[i];
+      if (bk.shared && sq && sq[j]) { const f = sq[j]; sq[j] = bk.shared; bk.shared = f; }
+    });
     out.push(bk);
   });
   return out;
@@ -69,10 +69,12 @@ function settle(el, ids) {
   return st.every((s) => s === 'ok') ? 'ok' : st.includes('error') ? 'error' : st.includes('loading') ? 'loading' : 'wait';
 }
 function failNote(el, what) { const p = document.createElement('p'); p.className = 'gi-empty'; p.textContent = `Couldn't load ${what}.`; el.replaceChildren(p); }
-function setPic(node, i) {
+function setPic(node, i, card) {
   if (i == null) { node.style.backgroundImage = 'none'; return; }
   node.style.backgroundImage = `url("${SPRITE}")`;
-  node.style.backgroundPosition = `${(i % COLS) / (COLS - 1) * 100}% ${Math.floor(i / COLS) / (ROWS - 1) * 100}%`;
+  const c = i % COLS, r = Math.floor(i / COLS);
+  // balls show the whole square; cards show it 1.25x so the portrait fills the taller frame
+  node.style.backgroundPosition = card ? `${(0.125 + 1.25 * c) / (1.25 * COLS - 1) * 100}% ${(1.25 * r) / (1.25 * ROWS - 1.3333) * 100}%` : `${c / (COLS - 1) * 100}% ${r / (ROWS - 1) * 100}%`;
 }
 function face(r, cls, tag) {
   const d = document.createElement(tag || 'button');
@@ -82,7 +84,7 @@ function face(r, cls, tag) {
   d.style.setProperty('--c', elc(r.element));
   d.setAttribute('aria-label', `${r.name}, ${r.status}`);
   const p = document.createElement('i'); p.className = 'gi-pic';
-  setPic(p, r.pic);
+  setPic(p, r.pic, true);
   if (r.pic == null) p.textContent = r.name.slice(0, 1);
   d.append(p);
   return d;
@@ -379,7 +381,7 @@ dash.draw('side', (el) => {
     const arcs = d3.pie().sort(null).value((d) => d.owned).padAngle(0.02)(rows);
     const arc = d3.arc().innerRadius(R - sw).outerRadius(R - 2).cornerRadius(4);
     const paths = svg.append('g').attr('transform', `translate(${R},${R})`).selectAll('path').data(arcs).join('path')
-      .attr('d', arc).style('fill', (d) => elc(d.data.group)).style('filter', (d) => `drop-shadow(0 0 6px ${elc(d.data.group)})`);
+      .attr('d', arc).style('fill', (d) => elc(d.data.group));
     paths.append('title').text((d) => `${d.data.group}: ${d.data.owned} owned`);
     const draw = go && !G.donutDone;
     if (draw) paths.attr('d', (d) => arc({...d, endAngle: d.startAngle})).transition().duration(900).delay((d, i) => i * 80).ease(d3.easeCubicOut)
@@ -557,26 +559,49 @@ function buildDetail(b) {
 }
 
 // ---------- teams ----------
-// Make a squad member the focused (centre) character of their block; the old focus takes their seat. Animated with FLIP.
-function swapFocus(team, who) {
-  const scope = [...root.querySelectorAll('#squad-map .gi-tn, #board [data-k]')];
-  const first = new Map(scope.map((n) => { const k = n.dataset.k || n.firstElementChild.dataset.k; return [(n.classList.contains('gi-tn') ? 'm' : 'b') + k, n.getBoundingClientRect()]; }));
-  G.focus[team] = who;
+// Make a squad member the focused (centre) character of their block; the old focus takes their seat.
+// Only the two portraits change: their content is swapped in place and glides between the two spots.
+function retarget(f, r, hub, team, seat) {
+  f.dataset.st = stOf(r.status).key; f.style.setProperty('--c', elc(r.element)); f.setAttribute('aria-label', `${r.name}, ${r.status}`);
+  const p = f.querySelector('.gi-pic'); p.textContent = ''; setPic(p, r.pic, true); if (r.pic == null) p.textContent = r.name.slice(0, 1);
+  if (hub) { delete f.dataset.swap; delete f.dataset.seat; f.dataset.name = r.name; f.dataset.k = team + ':' + r.name; }
+  else { swapable(f, team, r.name); f.dataset.seat = seat; }
+}
+function swapFocus(team, seat) {
+  const nm = byName(), pair = [];
+  const board = root.querySelector(`#block-${team}`), map = root.querySelector(`#squad-map .gi-tc[data-blk="${team}"]`);
+  const bk = blocksOf().find((x) => String(x.team) === String(team)); if (!bk) return;
+  const [si, sj] = seat.split('-').map(Number), other = bk.squads[si] && bk.squads[si][sj]; if (!other) return;
+  const newHub = other, newMem = bk.shared;
+  G.focus[team] = (G.focus[team] || []).concat(seat).slice(-40);
   try { localStorage.setItem(FKEY, JSON.stringify(G.focus)); } catch (e) { /* storage may be blocked */ }
-  dash.draw('trefoil'); dash.draw('board');
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    root.querySelectorAll('#squad-map .gi-tn, #board [data-k]').forEach((n) => {
-      const isMap = n.classList.contains('gi-tn'), k = (isMap ? 'm' : 'b') + (isMap ? n.firstElementChild.dataset.k : n.dataset.k), a = first.get(k);
-      if (!a || !motion) return;
-      const b = n.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
-      if (Math.abs(dx) + Math.abs(dy) < 1) return;
-      const base = isMap ? 'translate(-50%,-50%)' : '';
-      n.style.transition = 'none'; n.style.transform = isMap ? `translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px))` : `translate(${dx}px,${dy}px)`;
-      void n.offsetWidth;
-      n.style.transition = 'transform .6s cubic-bezier(.6,.05,.25,1)'; n.style.transform = base;
-      setTimeout(() => { n.style.transition = ''; n.style.transform = ''; }, 700);
+  const spots = [];
+  if (board) {
+    const hubF = board.querySelector('.gi-slot.hub .gi-face'), memF = board.querySelector(`.gi-face[data-seat="${seat}"]`);
+    if (hubF && memF) spots.push({hubF, memF, hubN: hubF.parentElement.querySelector('.nm'), memN: memF.parentElement.querySelector('.nm'), box: board});
+  }
+  if (map) {
+    const hubT = map.querySelector('.gi-tn.hubn'), memT = map.querySelector(`.gi-tn .gi-face[data-seat="${seat}"]`);
+    if (hubT && memT) spots.push({hubF: hubT.querySelector('.gi-face'), memF: memT, hubTn: hubT, memTn: memT.parentElement, cap: map.querySelector('.gi-tcap b'), box: map});
+  }
+  const firsts = spots.map((s) => [s.hubF.getBoundingClientRect(), s.memF.getBoundingClientRect()]);
+  spots.forEach((s) => {
+    retarget(s.hubF, newHub, true, team, seat); retarget(s.memF, newMem, false, team, seat);
+    if (s.hubN) s.hubN.textContent = newHub.name; if (s.memN) s.memN.textContent = newMem.name;
+    if (s.hubTn) { s.hubTn.dataset.who = newHub.name; s.memTn.dataset.who = newMem.name; }
+    if (s.cap) s.cap.textContent = newHub.name;
+    s.box.style.setProperty('--c', elc(newHub.element));
+  });
+  if (!motion) return;
+  spots.forEach((s, k) => {
+    const [h0, m0] = firsts[k];
+    [[s.hubF, m0], [s.memF, h0]].forEach(([f, from]) => {
+      const to = f.getBoundingClientRect(); if (!to.width) return;
+      f.style.zIndex = 5;
+      const an = f.animate([{transformOrigin: '0 0', transform: `translate(${from.left - to.left}px,${from.top - to.top}px) scale(${from.width / to.width},${from.height / to.height})`}, {transformOrigin: '0 0', transform: 'none'}], {duration: 600, easing: 'cubic-bezier(.6,.05,.25,1)'});
+      an.onfinish = an.oncancel = () => { f.style.zIndex = ''; };
     });
-  }));
+  });
 }
 function swapable(f, team, who) { f.removeAttribute('data-name'); f.dataset.swap = team; f.dataset.who = who; f.dataset.k = team + ':' + who; f.title = ''; }
 // Lineups board: each block is one shared character plus three squads of up to three.
@@ -598,7 +623,7 @@ dash.draw('board', (el) => {
     bk.squads.forEach((sq, i) => {
       const sl = txt('div', 'gi-slot');
       if (!sq.length) { sl.classList.add('blank'); grid.append(sl); return; }
-      sq.forEach((p) => { const row = txt('div', 'mem'); const f = face(p, 'sm'); swapable(f, bk.team, p.name); row.append(f, txt('span', 'nm', p.name)); sl.append(row); });
+      sq.forEach((p, j) => { const row = txt('div', 'mem'); const f = face(p, 'sm'); swapable(f, bk.team, p.name); f.dataset.seat = i + '-' + j; row.append(f, txt('span', 'nm', p.name)); sl.append(row); });
       grid.append(sl);
     });
     card.append(hd, grid);
@@ -640,7 +665,7 @@ dash.draw('trefoil', {
     if (st === 'error') { m.grid.replaceChildren(txt('p', 'gi-empty', "Couldn't load your teams.")); return; }
     if (st !== 'ok') return;
     const go = fresh('trefoil', el);
-    const PETAL = [-90, 30, 150], CX = 50, CY = 50, DIST = 31, MR = 9.6, HUB = 23, MEM = 12.5;
+    const PETAL = [-90, 30, 150], CX = 50, CY = 50, DIST = 31, MR = 9.8, HUB = 19, MEM = 10.6;
     const rad = (d) => d * Math.PI / 180, ns = 'http://www.w3.org/2000/svg';
     const cards = blocksOf().map((bk, bi) => {
       const card = txt('article', 'gi-tc'); card.style.setProperty('--c', elc(bk.shared && bk.shared.element)); card.dataset.blk = bk.team;
@@ -651,14 +676,14 @@ dash.draw('trefoil', {
         n.style.left = x + '%'; n.style.top = y + '%'; n.style.setProperty('--w', w + '%');
         n.style.setProperty('--dx', (CX - x) + '%'); n.style.setProperty('--dy', (CY - y) + '%');
         if (extra) Object.assign(n.dataset, extra);
-        const f = face(p); if (!cls) swapable(f, bk.team, p.name); else f.dataset.k = bk.team + ':' + p.name; n.append(f); return n;
+        const f = face(p); if (!cls) { swapable(f, bk.team, p.name); f.dataset.seat = extra.seat; } else f.dataset.k = bk.team + ':' + p.name; n.append(f); return n;
       };
       const nodes = [];
       bk.squads.forEach((sq, i) => {
         if (!sq.length) return;
         const a = rad(PETAL[i]), px = CX + DIST * Math.cos(a), py = CY + DIST * Math.sin(a);
         const g = document.createElementNS(ns, 'g'); g.setAttribute('class', 'pet'); g.style.setProperty('--k', i);
-        const c = document.createElementNS(ns, 'circle'); c.setAttribute('cx', px); c.setAttribute('cy', py); c.setAttribute('r', MR + MEM / 2 + 1.6); c.setAttribute('class', 'bg');
+        const c = document.createElementNS(ns, 'circle'); c.setAttribute('cx', px); c.setAttribute('cy', py); c.setAttribute('r', MR + MEM * 0.75 + 1.4); c.setAttribute('class', 'bg');
         const ln = document.createElementNS(ns, 'path'); ln.setAttribute('pathLength', '1');
         const bend = 7 * (i === 1 ? 1 : i === 2 ? -1 : 1);
         ln.setAttribute('d', `M${CX} ${CY} Q ${CX + (px - CX) / 2 - Math.sin(a) * bend} ${CY + (py - CY) / 2 + Math.cos(a) * bend} ${px} ${py}`);
@@ -667,7 +692,7 @@ dash.draw('trefoil', {
         sq.forEach((p, j) => {
           const ang = sq.length === 1 ? a : sq.length === 2 ? a + rad(90) + rad(180) * j : a + rad(120) * j;
           const r = sq.length === 1 ? 0 : MR;
-          const n = place(p, px + r * Math.cos(ang), py + r * Math.sin(ang), MEM, '', {sq: SQ[i]});
+          const n = place(p, px + r * Math.cos(ang), py + r * Math.sin(ang), MEM, '', {sq: SQ[i], seat: i + '-' + j});
           n.style.setProperty('--k', i * 3 + j + 1); nodes.push(n);
         });
       });
@@ -789,7 +814,7 @@ function closeFind(silent) { if (!find || find.hidden) return; find.hidden = tru
 
 root.addEventListener('click', (e) => {
   const sw = e.target.closest('[data-swap]');
-  if (sw) { e.stopPropagation(); swapFocus(sw.dataset.swap, sw.dataset.who); return; }
+  if (sw) { e.stopPropagation(); swapFocus(sw.dataset.swap, sw.dataset.seat); return; }
   const c = e.target.closest('[data-close]');
   if (c) { if (c.dataset.close === 'cv') closeCard(); else closeFind(); return; }
   const n = e.target.closest('[data-name]');
@@ -822,12 +847,17 @@ if (motion && 'IntersectionObserver' in window) {
   setTimeout(() => secs.forEach((n) => { const b = n.getBoundingClientRect(); if (b.top < innerHeight && b.bottom > 0) n.classList.add('in'); }), 2500);
 }
 
-// jump menu
-const pages = [];
-const jump = document.getElementById('gi-jump');
-const jumpTo = (id) => { const n = document.getElementById(id); if (n) n.scrollIntoView({behavior: motion ? 'smooth' : 'auto', block: 'start'}); };
-if (jump) jump.addEventListener('change', () => { if (jump.value) jumpTo(jump.value); jump.value = ''; });
-const h0 = (location.hash || '').slice(1); if (h0) setTimeout(() => jumpTo(h0), 400);
+// tabs
+const tabs = root.querySelectorAll('.gi-tab'), pages = root.querySelectorAll('.gi-page');
+function show(id, link) {
+  if (![...pages].some((p) => p.id === id)) return;
+  tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
+  pages.forEach((p) => { p.hidden = p.id !== id; });
+  if (link) dash.setLink(id);
+}
+tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab, true)));
+const h = (location.hash || '').slice(1);
+if (h) { if ([...pages].some((p) => p.id === h)) show(h); else { const pg = document.getElementById(h); const host = pg && pg.closest('.gi-page'); if (host) show(host.id); } }
 
 // toggles
 const seg = (id, attr, key, redraw) => {

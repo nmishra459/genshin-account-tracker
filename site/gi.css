@@ -399,7 +399,7 @@
 /* ===== skin: matches the Bakugan tracker (flat near-black panels, Russo One + Chakra Petch, one scrolling page) ===== */
 .gi{--bg:#090c13;--panel:#0e1219;--panel2:#0e1219;--line:rgba(255,255,255,.075);--fg:#e8edf6;--mut:#8b96ab;--ink:#f3f5f9;background:var(--bg)!important;padding-inline:max(5vw,16px,calc((100% - 1360px) / 2))}
 .gi::before{display:none}
-.gi-top{justify-content:flex-end}
+.gi-top{justify-content:space-between}
 .gi-topr{display:flex;align-items:center;gap:8px;flex:none}
 .gi-findbtn{display:flex;align-items:center;gap:8px;height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.28);color:var(--fg);font:inherit;font-size:14px;cursor:pointer;opacity:.75;transition:opacity .2s,border-color .2s}
 .gi-findbtn:hover,.gi-findbtn:focus-visible{opacity:1;border-color:rgba(160,180,220,.28);outline:none}
@@ -409,7 +409,6 @@
 .gi-jumpbtn{display:none;position:relative;width:42px;height:42px;flex:none;place-items:center;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.28);color:var(--fg);opacity:.8}
 .gi-jumpbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
 .gi-jumpbtn select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
-.gi-jumpbtn{display:grid}
 .gi-hero{display:block}
 .gi-hero>div{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 40px}
 .gi-title{font-family:'GI Cinzel',system-ui,sans-serif;font-weight:400;font-size:clamp(32px,4.4vw,56px);line-height:1;letter-spacing:.01em;text-transform:uppercase;background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#f3f5f9}
@@ -439,8 +438,6 @@
 .gi-slot.hub{background:rgba(255,255,255,.04)!important}
 .gi-bc:hover,.gi-champ:hover,.gi-wcard:hover{border-color:color-mix(in srgb,var(--c,#fff) 55%,transparent)!important}
 .gi-foot{font-size:13px;color:var(--mut);margin-top:28px}
-.gi-face{box-shadow:0 0 0 2px var(--c)}
-.gi-face:hover,.gi-face:focus-visible{box-shadow:0 0 0 2px #fff}
 .gi-eico,.gi-legend i,.gi-bi{box-shadow:none}
 .gi-donut svg path{filter:none!important}
 .gi-row .dot,.gi-bar i.b,.gi-tn.hubn .gi-face{box-shadow:none}
@@ -454,3 +451,59 @@
 .gi.light .gi-seg button[aria-pressed=true]{color:#141922;background:rgba(0,0,0,.08)}
 .gi.light .gi-bc,.gi.light .gi-champ,.gi.light .gi-wcard{background:rgba(0,0,0,.03)!important}
 @media (max-width:600px){.gi-bstats{margin-left:0;flex:1 1 100%}}
+
+/* ===== tabs, flat (no gradients anywhere) ===== */
+.gi-tabs{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.22);overflow-x:auto}
+.gi-tab{font:inherit;font-size:13px;font-weight:600;border:0;border-radius:9px;min-height:34px;padding:0 14px;background:none;color:var(--mut);cursor:pointer;transition:background .2s,color .2s;white-space:nowrap}
+.gi-tab:hover{color:#fff}
+.gi-tab[aria-selected="true"]{background:rgba(255,255,255,.1);color:#fff;box-shadow:none}
+.gi.light .gi-tab:hover,.gi.light .gi-tab[aria-selected="true"]{color:#141922}
+.gi.light .gi-tab[aria-selected="true"]{background:rgba(0,0,0,.08)}
+.gi-bstats-x{display:none}
+.gi-spot,.gi-card,.gi-kfig,.gi-tier .lab,.gi-cv-card,.gi-find-box,.gi-team,.gi-tc,.gi-champ,.gi-wcard,.gi-bc{background-image:none!important}
+.gi-tier .lab{background-color:color-mix(in srgb,var(--t) 18%,var(--panel))}
+.gi-cv-card,.gi-find-box{background-color:var(--panel)}
+.gi-fb{background-image:none;background-color:color-mix(in srgb,var(--c) 38%,#10141f)}
+.gi-face[data-st="upcoming"] .gi-pic{background-image:none}
+.gi-fb .gi-pic{background-color:transparent}
+.gi-cv-card{border-color:var(--line);box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.gi-card h2,.gi-wcard b{font-family:'GI Nunito',system-ui,sans-serif}
+
+/* ===== character cards: the framed rectangular portrait from the doc, flat colour behind, a second card peeking out ===== */
+.gi .gi-face{position:relative;aspect-ratio:3/4!important;height:auto!important;border-radius:7px;background:none;box-shadow:none;isolation:isolate;overflow:visible;--ec:color-mix(in srgb,var(--c) 62%,#1d2029);transition:transform .25s var(--ease),filter .25s,opacity .25s}
+.gi .gi-face::before{content:"";position:absolute;inset:0;border-radius:7px;background:#3b414d;transform:translate(9%,2.5%) rotate(4deg);z-index:-1}
+.gi .gi-face .gi-pic{position:absolute;inset:0;border-radius:7px;border:max(1.5px,.045em) solid #d9dde4;background-color:var(--ec);background-size:1500% auto;background-repeat:no-repeat;overflow:hidden;font-size:inherit}
+.gi .gi-face:hover,.gi .gi-face:focus-visible{transform:translateY(-3px) scale(1.04);box-shadow:none;outline:none}
+.gi .gi-face:hover .gi-pic,.gi .gi-face:focus-visible .gi-pic{border-color:#fff}
+.gi .gi-face[data-st="unbuilt"]{box-shadow:none;filter:saturate(.55)}
+.gi .gi-face[data-st="unbuilt"]::after{inset:-3px;border-radius:9px;border:1.5px dashed color-mix(in srgb,var(--c) 80%,#fff);content:"";position:absolute}
+.gi .gi-face[data-st="missing"],.gi .gi-face[data-st="unlisted"]{filter:grayscale(.9) brightness(.75);opacity:.6;box-shadow:none}
+.gi .gi-face[data-st="upcoming"]{box-shadow:none;opacity:.85}
+.gi .gi-face[data-st="upcoming"] .gi-pic{display:grid;place-items:center;font-size:130%}
+.gi .gi-pic{font-family:'GI Cinzel',system-ui,sans-serif}
+.gi-face.sm,.gi-slot .mem .gi-face{width:min(44px,100%)}
+.gi-face.sm{width:30px}
+.gi-champ li .gi-face{width:28px}
+.gi-bc-hd .gi-face{width:44px}
+.gi-wcard .gi-face{width:80px}
+.gi-cv-top .gi-face{width:104px}
+.gi-spot-b .gi-face{width:76px}
+.gi-tier .fs .gi-face{width:42px}
+.gi-tier .fs{gap:12px}
+.gi-bench .gi-face{width:42px}
+.gi-bench{gap:12px}
+.gi-slot>.gi-face,.gi-slot.hub>.gi-face{width:min(58px,100%);box-shadow:none}
+.gi-slot.hub>.gi-face{width:min(66px,100%)}
+.gi-slot .alts .gi-face{width:22px}
+.gi-table .who .gi-face{width:24px}
+.gi-cv-team .fs .gi-face{width:24px}
+.gi-find-item .gi-face{width:28px}
+.gi-tn{aspect-ratio:3/4}
+.gi-tn .gi-face{width:100%}
+.gi-tn.hubn .gi-face,.gi-tn.on .gi-face{box-shadow:none}
+.gi-tn.hubn .gi-face .gi-pic{border-color:var(--gold)}
+.gi-tn.on .gi-face{transform:scale(1.12)}
+.gi-tn.on .gi-face .gi-pic{border-color:#fff}
+.gi-slot.hub>.gi-face .gi-pic{border-color:var(--gold)}
+.gi.light .gi-face .gi-pic{border-color:#fff}
+.gi.light .gi-face::before{background:#9aa3b2}
