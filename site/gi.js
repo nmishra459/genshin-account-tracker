@@ -985,6 +985,7 @@ dash.draw('cardview', (el) => {
     const base=bld.baseStats;if(base&&Object.values(base).some(Number.isFinite)){const bd=txt('dl','gi-facts');for(const [label,key] of [['Base HP','hp'],['Character base ATK','attack'],['Base DEF','defense'],['Weapon base ATK','weaponAttack'],['Combined base ATK','totalBaseAttack']]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,Number.isFinite(base[key])?Math.round(base[key]):'–'));bd.append(item)}{const h=txt('h4',null,'Base growth stats');h.title='From sourced growth curves and exported level/ascension; excludes artifact stats, ascension secondary stats, set effects and buffs.';parts.push(h,bd);}}
     const sums=new Map();for(const a of bld.arts)for(const [key,value] of a.subs)sums.set(key,(sums.get(key)||0)+value);if(sums.size){const sd=txt('dl','gi-facts');for(const [key,value] of sums){const item=txt('div');item.append(txt('dt',null,key),txt('dd',null,fmtStat(key,value)));sd.append(item)}{const h=txt('h4',null,'Artifact substat contributions');h.title='Excludes main stats, character/weapon base stats, ascension bonuses, set effects and buffs.';parts.push(h,sd);}}
   }
+  const rc = parts.length;
   const share=txt('button','gi-action','Copy profile link');share.type='button';share.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='Copied'}catch(e){share.textContent='Copy URL from address bar'}});parts.push(share);
   const benched = (lay()?.bench || []).includes(r.name);
   if (benched) parts.push(txt('p', 'gi-note', 'On your bench.'));
@@ -1000,7 +1001,7 @@ dash.draw('cardview', (el) => {
     parts.push(list);
   } else if (!benched) parts.push(txt('p', 'gi-note', 'Not in any of your lineup squads yet.'));
   const left = txt('div', 'gi-cv-l'), right = txt('div', 'gi-cv-r');
-  left.append(...parts.slice(1, lc)); right.append(...parts.slice(lc));
+  left.append(...parts.slice(1, lc), ...parts.slice(rc)); right.append(...parts.slice(lc, rc));
   el.replaceChildren(x, left, right);
   x.focus({preventScroll: true});
 });
