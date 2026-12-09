@@ -1,0 +1,15431 @@
+[
+{
+"name": "Traveler (Aether)",
+"level": 90,
+"ascension": 6,
+"constellation": 5,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Exaiphanes Blade",
+"weaponIcon": 29,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Heart of the Furnace",
+"n": 4,
+"icon": 75
+},
+{
+"name": "Disenchantment in Deep Shadow",
+"n": 1,
+"icon": 35
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Heart of the Furnace",
+"icon": 75,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+21.0
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"CRIT Rate",
+8.9
+],
+[
+"DEF",
+65.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Heart of the Furnace",
+"icon": 76,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+40.0
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"HP",
+538.0
+],
+[
+"HP%",
+15.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Heart of the Furnace",
+"icon": 77,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+717.0
+],
+[
+"ATK",
+49.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Heart of the Furnace",
+"icon": 78,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+12.4
+],
+[
+"ATK",
+58.0
+],
+[
+"EM",
+19.0
+],
+[
+"HP",
+508.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Disenchantment in Deep Shadow",
+"icon": 39,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.2
+],
+[
+"DEF%",
+26.2
+],
+[
+"HP%",
+9.3
+],
+[
+"EM",
+19.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 19.0,
+"critDmg": 31.0,
+"cv": 69.0,
+"rolls": 42
+},
+{
+"name": "Amber",
+"level": 40,
+"ascension": 1,
+"constellation": 4,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Ibis Piercer",
+"weaponIcon": 43,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Kaeya",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Wolf-Fang",
+"weaponIcon": 96,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 2,
+"icon": 55
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 2,
+"icon": 140
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.4
+],
+[
+"EM",
+23.0
+],
+[
+"ER",
+9.7
+],
+[
+"ATK%",
+14.6
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gilded Dreams",
+"icon": 56,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+32.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT DMG",
+18.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Shimenawa's Reminiscence",
+"icon": 142,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+4.7
+],
+[
+"EM",
+91.0
+],
+[
+"ER",
+13.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP",
+777.0
+],
+[
+"CRIT Rate",
+6.2
+],
+[
+"EM",
+16.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Shimenawa's Reminiscence",
+"icon": 144,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.2
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"ATK",
+18.0
+],
+[
+"HP",
+747.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 36.5,
+"critDmg": 31.9,
+"cv": 104.9,
+"rolls": 42
+},
+{
+"name": "Lisa",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 8,
+"skill": 9,
+"burst": 9,
+"weapon": "The Widsith",
+"weaponIcon": 90,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+23.0
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"DEF",
+58.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+27.9
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"DEF%",
+6.6
+],
+[
+"ATK%",
+4.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+31.0
+],
+[
+"ER",
+6.5
+],
+[
+"EM",
+58.0
+],
+[
+"DEF",
+39.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP",
+508.0
+],
+[
+"ER",
+11.0
+],
+[
+"DEF",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+5.1
+],
+[
+"ATK%",
+9.9
+],
+[
+"HP%",
+14.0
+],
+[
+"ATK",
+35.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 9.7,
+"critDmg": 18.6,
+"cv": 38.0,
+"rolls": 40
+},
+{
+"name": "Ningguang",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Solar Pearl",
+"weaponIcon": 80,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 5,
+"icon": 110
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 110,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"ATK%",
+5.8
+],
+[
+"DEF",
+37.0
+],
+[
+"CRIT DMG",
+23.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 111,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+2.7
+],
+[
+"ATK%",
+9.9
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"HP%",
+14.6
+]
+]
+},
+{
+"slot": "sands",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 112,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+11.7
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"DEF",
+56.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 113,
+"main": "Geo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+14.6
+],
+[
+"EM",
+61.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"HP%",
+5.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 114,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+13.1
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"ATK%",
+13.4
+],
+[
+"EM",
+40.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.9,
+"critDmg": 55.2,
+"cv": 101.0,
+"rolls": 42
+},
+{
+"name": "Noelle",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Whiteblind",
+"weaponIcon": 95,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Chongyun",
+"level": 40,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Snow-Tombed Starsilver",
+"weaponIcon": 79,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Barbara",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Thrilling Tales of Dragon Slayers",
+"weaponIcon": 91,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 3,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Aloy",
+"level": 20,
+"ascension": 1,
+"constellation": 0,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Prototype Crescent",
+"weaponIcon": 61,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Mona",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Codex",
+"weaponIcon": 32,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"DEF",
+65.0
+],
+[
+"CRIT Rate",
+6.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+9.7
+],
+[
+"ATK%",
+9.3
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"HP%",
+10.5
+]
+]
+},
+{
+"slot": "sands",
+"set": "Tenacity of the Millelith",
+"icon": 157,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.4
+],
+[
+"ER",
+13.6
+],
+[
+"HP%",
+9.3
+],
+[
+"HP",
+299.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Wanderer's Troupe",
+"icon": 188,
+"main": "Hydro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+15.5
+],
+[
+"DEF%",
+5.1
+],
+[
+"ATK%",
+15.7
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Tenacity of the Millelith",
+"icon": 159,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"DEF",
+67.0
+],
+[
+"ATK%",
+4.1
+],
+[
+"ER",
+12.3
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 18.2,
+"critDmg": 41.2,
+"cv": 77.6,
+"rolls": 42
+},
+{
+"name": "Yanfei",
+"level": 40,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Eye of Perception",
+"weaponIcon": 30,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Xiangling",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "\"The Catch\"",
+"weaponIcon": 87,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Crimson Witch of Flames",
+"n": 4,
+"icon": 25
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Crimson Witch of Flames",
+"icon": 25,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"ATK%",
+8.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Shimenawa's Reminiscence",
+"icon": 141,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"HP",
+448.0
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Crimson Witch of Flames",
+"icon": 27,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"ATK%",
+14.6
+],
+[
+"HP%",
+5.3
+],
+[
+"DEF",
+53.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Crimson Witch of Flames",
+"icon": 28,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+61.0
+],
+[
+"HP%",
+10.5
+],
+[
+"ATK",
+19.0
+],
+[
+"ER",
+10.4
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Crimson Witch of Flames",
+"icon": 29,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+209.0
+],
+[
+"ATK%",
+10.5
+],
+[
+"ER",
+9.1
+],
+[
+"CRIT Rate",
+8.9
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 20.2,
+"critDmg": 33.4,
+"cv": 73.8,
+"rolls": 40
+},
+{
+"name": "Razor",
+"level": 40,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Rainslasher",
+"weaponIcon": 63,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Xingqiu",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Sacrificial Sword",
+"weaponIcon": 72,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Shimenawa's Reminiscence",
+"icon": 140,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+12.4
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"ER",
+6.5
+],
+[
+"DEF",
+32.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+21.0
+],
+[
+"ATK%",
+9.3
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"CRIT Rate",
+14.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"ER",
+11.7
+],
+[
+"DEF%",
+16.0
+],
+[
+"HP",
+269.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "Hydro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+12.3
+],
+[
+"ATK%",
+18.7
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"ATK",
+18.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.8
+],
+[
+"CRIT Rate",
+15.6
+],
+[
+"EM",
+21.0
+],
+[
+"HP",
+538.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 39.7,
+"critDmg": 37.3,
+"cv": 116.7,
+"rolls": 41
+},
+{
+"name": "Diona",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Sacrificial Bow",
+"weaponIcon": 68,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 4,
+"icon": 115
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.4
+],
+[
+"HP%",
+17.5
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"ATK%",
+4.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"ER",
+16.2
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"HP",
+209.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"CRIT Rate",
+11.3
+],
+[
+"ER",
+6.5
+],
+[
+"DEF",
+35.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Pale Flame",
+"icon": 133,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+12.4
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"ER",
+4.5
+],
+[
+"DEF",
+63.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+16.0
+],
+[
+"ER",
+5.2
+],
+[
+"ATK%",
+14.6
+],
+[
+"HP",
+747.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 29.9,
+"critDmg": 45.0,
+"cv": 104.8,
+"rolls": 42
+},
+{
+"name": "Sucrose",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Codex",
+"weaponIcon": 32,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Silken Moon's Serenade",
+"n": 1,
+"icon": 145
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+16.0
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ER",
+11.7
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"HP",
+209.0
+],
+[
+"EM",
+21.0
+],
+[
+"DEF",
+79.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"ATK",
+35.0
+],
+[
+"HP",
+568.0
+],
+[
+"ATK%",
+15.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Silken Moon's Serenade",
+"icon": 148,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+6.5
+],
+[
+"DEF",
+56.0
+],
+[
+"HP%",
+4.7
+],
+[
+"HP",
+777.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+14.0
+],
+[
+"DEF",
+44.0
+],
+[
+"ER",
+5.8
+],
+[
+"DEF%",
+24.8
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 0,
+"critDmg": 35.8,
+"cv": 35.8,
+"rolls": 41
+},
+{
+"name": "Thoma",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Kitain Cross Spear",
+"weaponIcon": 46,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 2,
+"icon": 55
+},
+{
+"name": "Wanderer's Troupe",
+"n": 2,
+"icon": 185
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.0
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"DEF%",
+5.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Wanderer's Troupe",
+"icon": 186,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"HP%",
+4.7
+],
+[
+"ER",
+9.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.3
+],
+[
+"ATK",
+33.0
+],
+[
+"ER",
+17.5
+],
+[
+"DEF",
+23.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Wanderer's Troupe",
+"icon": 188,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+21.0
+],
+[
+"ER",
+18.8
+],
+[
+"HP",
+508.0
+],
+[
+"CRIT Rate",
+7.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Shimenawa's Reminiscence",
+"icon": 144,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+239.0
+],
+[
+"ATK",
+47.0
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT Rate",
+5.8
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 20.6,
+"critDmg": 42.0,
+"cv": 83.2,
+"rolls": 41
+},
+{
+"name": "Sayu",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Sacrificial Greatsword",
+"weaponIcon": 70,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Hu Tao",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 10,
+"skill": 10,
+"burst": 10,
+"weapon": "Staff of Homa",
+"weaponIcon": 82,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Shimenawa's Reminiscence",
+"n": 2,
+"icon": 140
+},
+{
+"name": "Wanderer's Troupe",
+"n": 2,
+"icon": 185
+},
+{
+"name": "Bloodstained Chivalry",
+"n": 1,
+"icon": 15
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Shimenawa's Reminiscence",
+"icon": 140,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+27.2
+],
+[
+"HP%",
+10.5
+],
+[
+"ATK",
+19.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Wanderer's Troupe",
+"icon": 186,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.1
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"ATK%",
+11.7
+],
+[
+"HP%",
+15.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Wanderer's Troupe",
+"icon": 187,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+11.7
+],
+[
+"ATK",
+18.0
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"EM",
+19.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Bloodstained Chivalry",
+"icon": 18,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+25.7
+],
+[
+"HP%",
+5.3
+],
+[
+"ER",
+13.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Shimenawa's Reminiscence",
+"icon": 144,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+21.0
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"HP",
+448.0
+],
+[
+"ER",
+12.3
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 29.6,
+"critDmg": 101.2,
+"cv": 160.4,
+"rolls": 42
+},
+{
+"name": "Bennett",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 7,
+"skill": 9,
+"burst": 9,
+"weapon": "Aquila Favonia",
+"weaponIcon": 9,
+"weaponLevel": 90,
+"weaponRefine": 3,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 5,
+"icon": 115
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"EM",
+37.0
+],
+[
+"HP%",
+16.9
+],
+[
+"CRIT Rate",
+3.5
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+4.1
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+13.4
+],
+[
+"CRIT DMG",
+20.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+17.5
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"ATK",
+18.0
+],
+[
+"DEF",
+35.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Noblesse Oblige",
+"icon": 118,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+10.9
+],
+[
+"ATK",
+18.0
+],
+[
+"ER",
+15.5
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "Healing",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.8
+],
+[
+"HP",
+448.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"EM",
+44.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 21.0,
+"critDmg": 52.0,
+"cv": 94.0,
+"rolls": 42
+},
+{
+"name": "Rosaria",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Lance",
+"weaponIcon": 33,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"ATK%",
+14.6
+],
+[
+"DEF",
+23.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+28.0
+],
+[
+"HP",
+209.0
+],
+[
+"HP%",
+8.7
+],
+[
+"CRIT Rate",
+2.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.7
+],
+[
+"ATK",
+33.0
+],
+[
+"ER",
+6.5
+],
+[
+"HP%",
+9.3
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Pale Flame",
+"icon": 133,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+32.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"CRIT Rate",
+10.1
+],
+[
+"ATK",
+19.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+19.0
+],
+[
+"CRIT Rate",
+12.1
+],
+[
+"HP",
+209.0
+],
+[
+"DEF",
+39.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 38.5,
+"critDmg": 69.2,
+"cv": 146.2,
+"rolls": 41
+},
+{
+"name": "Diluc",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Wolf's Gravestone",
+"weaponIcon": 97,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 2,
+"icon": 55
+},
+{
+"name": "Gladiator's Finale",
+"n": 2,
+"icon": 60
+},
+{
+"name": "Viridescent Venerer",
+"n": 1,
+"icon": 175
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"EM",
+37.0
+],
+[
+"ATK",
+37.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gladiator's Finale",
+"icon": 61,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+7.3
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"EM",
+65.0
+],
+[
+"CRIT Rate",
+7.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+58.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"EM",
+21.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+22.5
+],
+[
+"ATK",
+18.0
+],
+[
+"ATK%",
+15.8
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+51.0
+],
+[
+"DEF",
+23.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"EM",
+42.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 18.3,
+"critDmg": 97.9,
+"cv": 134.5,
+"rolls": 43
+},
+{
+"name": "Beidou",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Serpent Spine",
+"weaponIcon": 73,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Viridescent Venerer",
+"n": 1,
+"icon": 175
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+16.8
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"ATK%",
+4.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+8.9
+],
+[
+"DEF",
+23.0
+],
+[
+"ATK%",
+8.7
+],
+[
+"CRIT DMG",
+19.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.8
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"EM",
+37.0
+],
+[
+"ATK",
+16.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Viridescent Venerer",
+"icon": 178,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+22.7
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ATK%",
+4.7
+],
+[
+"ATK",
+18.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+22.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"HP%",
+5.8
+],
+[
+"HP",
+538.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.3,
+"critDmg": 37.3,
+"cv": 103.9,
+"rolls": 43
+},
+{
+"name": "Fischl",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Amos' Bow",
+"weaponIcon": 6,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Golden Troupe",
+"n": 4,
+"icon": 65
+},
+{
+"name": "Finale of the Deep Galleries",
+"n": 1,
+"icon": 45
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Golden Troupe",
+"icon": 65,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+16.3
+],
+[
+"ATK%",
+4.1
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"HP%",
+9.9
+]
+]
+},
+{
+"slot": "plume",
+"set": "Golden Troupe",
+"icon": 66,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+508.0
+],
+[
+"CRIT Rate",
+8.2
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT DMG",
+20.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Golden Troupe",
+"icon": 67,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+5.4
+],
+[
+"HP%",
+8.2
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+13.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Golden Troupe",
+"icon": 68,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+18.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"HP%",
+8.2
+],
+[
+"ATK%",
+11.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Finale of the Deep Galleries",
+"icon": 49,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+16.3
+],
+[
+"ATK",
+14.0
+],
+[
+"ER",
+9.7
+],
+[
+"HP",
+508.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 40.8,
+"critDmg": 31.8,
+"cv": 113.4,
+"rolls": 42
+},
+{
+"name": "Yae Miko",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 9,
+"skill": 10,
+"burst": 9,
+"weapon": "Kagura's Verity",
+"weaponIcon": 45,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Disenchantment in Deep Shadow",
+"n": 4,
+"icon": 35
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Disenchantment in Deep Shadow",
+"icon": 35,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+29.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"HP%",
+15.7
+],
+[
+"CRIT DMG",
+20.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Disenchantment in Deep Shadow",
+"icon": 36,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.8
+],
+[
+"DEF",
+21.0
+],
+[
+"ER",
+15.5
+],
+[
+"CRIT Rate",
+10.1
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gladiator's Finale",
+"icon": 62,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+44.0
+],
+[
+"CRIT DMG",
+26.4
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT Rate",
+3.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Disenchantment in Deep Shadow",
+"icon": 38,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+33.0
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"HP",
+807.0
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Disenchantment in Deep Shadow",
+"icon": 39,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+11.3
+],
+[
+"DEF",
+19.0
+],
+[
+"EM",
+42.0
+],
+[
+"HP%",
+11.1
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 37.7,
+"critDmg": 62.2,
+"cv": 137.6,
+"rolls": 43
+},
+{
+"name": "Keqing",
+"level": 90,
+"ascension": 6,
+"constellation": 5,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Primordial Jade Cutter",
+"weaponIcon": 57,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Thundering Fury",
+"n": 4,
+"icon": 160
+},
+{
+"name": "Marechaussee Hunter",
+"n": 1,
+"icon": 100
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Thundering Fury",
+"icon": 160,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+10.4
+],
+[
+"CRIT Rate",
+14.4
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"DEF%",
+7.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Thundering Fury",
+"icon": 161,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+777.0
+],
+[
+"ATK%",
+5.8
+],
+[
+"ER",
+16.2
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Thundering Fury",
+"icon": 162,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.3
+],
+[
+"EM",
+33.0
+],
+[
+"DEF%",
+13.1
+],
+[
+"CRIT Rate",
+10.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Marechaussee Hunter",
+"icon": 103,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+8.2
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"CRIT Rate",
+8.6
+],
+[
+"DEF%",
+6.6
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Thundering Fury",
+"icon": 164,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+4.1
+],
+[
+"EM",
+21.0
+],
+[
+"ATK%",
+15.8
+],
+[
+"DEF",
+74.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.1,
+"critDmg": 37.3,
+"cv": 103.5,
+"rolls": 43
+},
+{
+"name": "Xinyan",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Prototype Archaic",
+"weaponIcon": 60,
+"weaponLevel": 20,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Kujou Sara",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Fading Twilight",
+"weaponIcon": 31,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Lavawalker",
+"n": 1,
+"icon": 85
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+16.0
+],
+[
+"ER",
+9.7
+],
+[
+"DEF%",
+10.9
+],
+[
+"CRIT DMG",
+25.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+53.0
+],
+[
+"ER",
+15.5
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"CRIT DMG",
+5.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+5.4
+],
+[
+"EM",
+42.0
+],
+[
+"ER",
+21.4
+],
+[
+"HP",
+568.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Lavawalker",
+"icon": 88,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.0
+],
+[
+"DEF",
+23.0
+],
+[
+"CRIT Rate",
+13.6
+],
+[
+"HP",
+239.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+56.0
+],
+[
+"ATK",
+19.0
+],
+[
+"HP",
+209.0
+],
+[
+"CRIT DMG",
+19.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 21.0,
+"critDmg": 55.9,
+"cv": 97.9,
+"rolls": 43
+},
+{
+"name": "Raiden Shogun",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 6,
+"skill": 10,
+"burst": 10,
+"weapon": "Engulfing Lightning",
+"weaponIcon": 27,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Bloodstained Chivalry",
+"n": 1,
+"icon": 15
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Bloodstained Chivalry",
+"icon": 15,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+5.3
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"CRIT Rate",
+15.2
+],
+[
+"EM",
+19.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"ATK%",
+10.5
+],
+[
+"DEF%",
+18.9
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"CRIT Rate",
+7.8
+],
+[
+"HP",
+538.0
+],
+[
+"ATK",
+33.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.8
+],
+[
+"CRIT DMG",
+27.2
+],
+[
+"DEF",
+23.0
+],
+[
+"HP",
+508.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+598.0
+],
+[
+"DEF",
+19.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"ATK",
+49.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 41.3,
+"critDmg": 73.0,
+"cv": 155.6,
+"rolls": 42
+},
+{
+"name": "Venti",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 10,
+"weapon": "Skyward Harp",
+"weaponIcon": 77,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+58.0
+],
+[
+"EM",
+23.0
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"ER",
+14.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+538.0
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"ER",
+17.5
+],
+[
+"DEF",
+42.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+65.0
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"ATK%",
+10.5
+],
+[
+"HP%",
+10.5
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Shimenawa's Reminiscence",
+"icon": 143,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+9.1
+],
+[
+"HP%",
+8.7
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"CRIT DMG",
+7.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.9
+],
+[
+"EM",
+65.0
+],
+[
+"DEF",
+19.0
+],
+[
+"ATK%",
+10.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 23.7,
+"critDmg": 25.6,
+"cv": 73.0,
+"rolls": 42
+},
+{
+"name": "Yun Jin",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Deathmatch",
+"weaponIcon": 23,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Husk of Opulent Dreams",
+"n": 4,
+"icon": 80
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Husk of Opulent Dreams",
+"icon": 80,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+17.5
+],
+[
+"HP%",
+4.7
+],
+[
+"ER",
+16.8
+],
+[
+"EM",
+37.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Husk of Opulent Dreams",
+"icon": 81,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"HP%",
+9.3
+],
+[
+"EM",
+44.0
+],
+[
+"DEF%",
+19.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Husk of Opulent Dreams",
+"icon": 82,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.8
+],
+[
+"CRIT Rate",
+13.6
+],
+[
+"DEF",
+23.0
+],
+[
+"HP",
+568.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+15.7
+],
+[
+"ER",
+23.3
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"CRIT Rate",
+3.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Husk of Opulent Dreams",
+"icon": 84,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+8.7
+],
+[
+"CRIT Rate",
+11.3
+],
+[
+"EM",
+16.0
+],
+[
+"ATK",
+29.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 32.3,
+"critDmg": 6.2,
+"cv": 70.8,
+"rolls": 42
+},
+{
+"name": "Yelan",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 9,
+"skill": 9,
+"burst": 10,
+"weapon": "Aqua Simulacra",
+"weaponIcon": 8,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Pale Flame",
+"icon": 130,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.9
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"DEF%",
+13.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+21.0
+],
+[
+"ER",
+12.3
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"HP%",
+20.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+239.0
+],
+[
+"CRIT Rate",
+10.1
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"ATK",
+70.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "Hydro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+12.4
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"HP%",
+14.6
+],
+[
+"DEF",
+16.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+10.5
+],
+[
+"DEF%",
+13.9
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+12.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 19.4,
+"critDmg": 56.7,
+"cv": 95.5,
+"rolls": 43
+},
+{
+"name": "Gorou",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Warbow",
+"weaponIcon": 35,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 4,
+"icon": 115
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+23.0
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"CRIT Rate",
+8.9
+],
+[
+"DEF%",
+5.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+568.0
+],
+[
+"CRIT Rate",
+11.7
+],
+[
+"ER",
+4.5
+],
+[
+"DEF%",
+13.1
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+31.0
+],
+[
+"HP%",
+9.3
+],
+[
+"ATK%",
+15.2
+],
+[
+"DEF",
+23.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Geo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+269.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"EM",
+77.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+44.0
+],
+[
+"EM",
+65.0
+],
+[
+"ER",
+10.4
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 30.3,
+"critDmg": 32.7,
+"cv": 93.3,
+"rolls": 41
+},
+{
+"name": "Xiao",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Primordial Jade Winged-Spear",
+"weaponIcon": 58,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Long Night's Oath",
+"n": 4,
+"icon": 90
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Long Night's Oath",
+"icon": 90,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"ATK%",
+16.3
+],
+[
+"CRIT Rate",
+5.4
+],
+[
+"DEF",
+42.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Long Night's Oath",
+"icon": 91,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+26.4
+],
+[
+"ATK%",
+11.1
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"HP",
+209.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Long Night's Oath",
+"icon": 92,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP",
+837.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"DEF%",
+7.3
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"ER",
+11.7
+],
+[
+"DEF%",
+13.9
+],
+[
+"ATK%",
+5.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Long Night's Oath",
+"icon": 94,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+40.0
+],
+[
+"ATK%",
+9.3
+],
+[
+"ER",
+12.3
+],
+[
+"DEF%",
+11.7
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 15.5,
+"critDmg": 67.6,
+"cv": 98.6,
+"rolls": 40
+},
+{
+"name": "Kuki Shinobu",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Xiphos' Moonlight",
+"weaponIcon": 98,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 4,
+"icon": 55
+},
+{
+"name": "Bloodstained Chivalry",
+"n": 1,
+"icon": 15
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+22.5
+],
+[
+"EM",
+40.0
+],
+[
+"HP%",
+8.7
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gilded Dreams",
+"icon": 56,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"HP",
+866.0
+],
+[
+"EM",
+35.0
+],
+[
+"DEF",
+39.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.2
+],
+[
+"DEF",
+23.0
+],
+[
+"HP",
+1046.0
+],
+[
+"ATK",
+14.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Bloodstained Chivalry",
+"icon": 18,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+5.4
+],
+[
+"DEF",
+23.0
+],
+[
+"HP",
+508.0
+],
+[
+"ATK%",
+26.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Gilded Dreams",
+"icon": 59,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.1
+],
+[
+"DEF",
+16.0
+],
+[
+"HP%",
+16.9
+],
+[
+"ATK",
+47.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 16.3,
+"critDmg": 27.9,
+"cv": 60.5,
+"rolls": 43
+},
+{
+"name": "Kaedehara Kazuha",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 9,
+"skill": 9,
+"burst": 10,
+"weapon": "Xiphos' Moonlight",
+"weaponIcon": 98,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Emblem of Severed Fate",
+"n": 1,
+"icon": 40
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+6.5
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"EM",
+77.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"HP%",
+9.3
+],
+[
+"HP",
+269.0
+],
+[
+"EM",
+70.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+21.0
+],
+[
+"ER",
+18.1
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"HP",
+269.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Viridescent Venerer",
+"icon": 178,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"DEF",
+46.0
+],
+[
+"HP%",
+8.2
+],
+[
+"HP",
+837.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+14.0
+],
+[
+"ATK%",
+4.1
+],
+[
+"ER",
+11.7
+],
+[
+"HP",
+448.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 10.9,
+"critDmg": 28.0,
+"cv": 49.8,
+"rolls": 43
+},
+{
+"name": "Shikanoin Heizou",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Ash-Graven Drinking Horn",
+"weaponIcon": 10,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Yoimiya",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Rust",
+"weaponIcon": 67,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Shimenawa's Reminiscence",
+"n": 5,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Shimenawa's Reminiscence",
+"icon": 140,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"ER",
+4.5
+],
+[
+"CRIT Rate",
+10.1
+],
+[
+"EM",
+56.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Shimenawa's Reminiscence",
+"icon": 141,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"EM",
+16.0
+],
+[
+"CRIT Rate",
+11.7
+],
+[
+"HP%",
+5.3
+]
+]
+},
+{
+"slot": "sands",
+"set": "Shimenawa's Reminiscence",
+"icon": 142,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+5.4
+],
+[
+"ATK",
+29.0
+],
+[
+"HP%",
+4.7
+],
+[
+"CRIT Rate",
+16.3
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Shimenawa's Reminiscence",
+"icon": 143,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"DEF%",
+19.7
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"DEF",
+19.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Shimenawa's Reminiscence",
+"icon": 144,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+37.0
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"DEF",
+37.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 55.2,
+"critDmg": 38.8,
+"cv": 149.2,
+"rolls": 42
+},
+{
+"name": "Collei",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Warbow",
+"weaponIcon": 35,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Deepwood Memories",
+"n": 4,
+"icon": 30
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Deepwood Memories",
+"icon": 30,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.1
+],
+[
+"CRIT DMG",
+15.5
+],
+[
+"EM",
+58.0
+],
+[
+"HP%",
+4.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Deepwood Memories",
+"icon": 31,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+25.7
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"EM",
+21.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Deepwood Memories",
+"icon": 32,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+687.0
+],
+[
+"ATK%",
+8.2
+],
+[
+"ATK",
+37.0
+],
+[
+"ER",
+11.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Deepwood Memories",
+"icon": 33,
+"main": "Dendro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.4
+],
+[
+"HP",
+508.0
+],
+[
+"ATK%",
+9.3
+],
+[
+"DEF",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Pale Flame",
+"icon": 134,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+42.0
+],
+[
+"ATK%",
+5.3
+],
+[
+"HP",
+837.0
+],
+[
+"ER",
+11.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 10.9,
+"critDmg": 28.7,
+"cv": 50.5,
+"rolls": 42
+},
+{
+"name": "Jean",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Skyward Blade",
+"weaponIcon": 76,
+"weaponLevel": 90,
+"weaponRefine": 3,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Song of Days Past",
+"n": 4,
+"icon": 150
+},
+{
+"name": "Noblesse Oblige",
+"n": 1,
+"icon": 115
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Song of Days Past",
+"icon": 150,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+8.9
+],
+[
+"ATK",
+14.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"DEF",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Song of Days Past",
+"icon": 151,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.8
+],
+[
+"CRIT Rate",
+10.1
+],
+[
+"HP%",
+4.1
+],
+[
+"HP",
+657.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Song of Days Past",
+"icon": 152,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+54.0
+],
+[
+"EM",
+42.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"CRIT Rate",
+6.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Noblesse Oblige",
+"icon": 118,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+926.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"ATK%",
+15.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Song of Days Past",
+"icon": 154,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+5.1
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"HP%",
+13.4
+],
+[
+"DEF",
+37.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 27.9,
+"critDmg": 59.0,
+"cv": 114.8,
+"rolls": 42
+},
+{
+"name": "Zhongli",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 10,
+"burst": 9,
+"weapon": "Favonius Lance",
+"weaponIcon": 33,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+10.4
+],
+[
+"DEF%",
+7.3
+],
+[
+"DEF",
+63.0
+],
+[
+"ATK%",
+8.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+598.0
+],
+[
+"CRIT Rate",
+13.6
+],
+[
+"ER",
+4.5
+],
+[
+"EM",
+16.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Wanderer's Troupe",
+"icon": 187,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"EM",
+51.0
+],
+[
+"ER",
+11.7
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Tenacity of the Millelith",
+"icon": 158,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+777.0
+],
+[
+"ATK%",
+8.2
+],
+[
+"EM",
+16.0
+],
+[
+"ATK",
+37.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Tenacity of the Millelith",
+"icon": 159,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+2.7
+],
+[
+"ATK%",
+10.5
+],
+[
+"EM",
+79.0
+],
+[
+"DEF",
+23.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 26.8,
+"critDmg": 6.2,
+"cv": 59.8,
+"rolls": 41
+},
+{
+"name": "Dori",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "The Bell",
+"weaponIcon": 85,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Tighnari",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "The First Great Magic",
+"weaponIcon": 89,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Wanderer's Troupe",
+"n": 4,
+"icon": 185
+},
+{
+"name": "Viridescent Venerer",
+"n": 1,
+"icon": 175
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Wanderer's Troupe",
+"icon": 185,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+6.2
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT Rate",
+13.6
+],
+[
+"HP%",
+5.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Wanderer's Troupe",
+"icon": 186,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"EM",
+44.0
+],
+[
+"ATK%",
+15.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Wanderer's Troupe",
+"icon": 187,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+43.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"HP",
+538.0
+],
+[
+"DEF%",
+6.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Viridescent Venerer",
+"icon": 178,
+"main": "Dendro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+47.0
+],
+[
+"ATK%",
+4.1
+],
+[
+"CRIT Rate",
+12.4
+],
+[
+"DEF%",
+10.9
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Wanderer's Troupe",
+"icon": 189,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+16.0
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"ATK%",
+18.7
+],
+[
+"DEF",
+42.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 39.2,
+"critDmg": 37.3,
+"cv": 115.7,
+"rolls": 44
+},
+{
+"name": "Candace",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Lance",
+"weaponIcon": 33,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 4,
+"icon": 40
+},
+{
+"name": "Blizzard Strayer",
+"n": 1,
+"icon": 10
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.3
+],
+[
+"EM",
+33.0
+],
+[
+"ER",
+16.2
+],
+[
+"DEF",
+21.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+777.0
+],
+[
+"ATK%",
+9.9
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+14.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Emblem of Severed Fate",
+"icon": 42,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.2
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"ATK%",
+10.5
+],
+[
+"DEF%",
+11.7
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+538.0
+],
+[
+"ER",
+15.5
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"DEF%",
+10.2
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Blizzard Strayer",
+"icon": 14,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"HP",
+448.0
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"DEF%",
+12.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 7.0,
+"critDmg": 31.1,
+"cv": 45.1,
+"rolls": 42
+},
+{
+"name": "Cyno",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Ballad of the Fjords",
+"weaponIcon": 13,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Thundering Fury",
+"n": 4,
+"icon": 160
+},
+{
+"name": "Obsidian Codex",
+"n": 1,
+"icon": 120
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Thundering Fury",
+"icon": 160,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.4
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ER",
+11.7
+],
+[
+"DEF",
+37.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Thundering Fury",
+"icon": 161,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.3
+],
+[
+"ER",
+17.5
+],
+[
+"ATK%",
+5.3
+],
+[
+"CRIT DMG",
+5.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Obsidian Codex",
+"icon": 122,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+299.0
+],
+[
+"DEF%",
+12.4
+],
+[
+"CRIT DMG",
+28.8
+],
+[
+"CRIT Rate",
+3.9
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Thundering Fury",
+"icon": 163,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"DEF%",
+13.1
+],
+[
+"ATK%",
+5.8
+],
+[
+"DEF",
+60.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Thundering Fury",
+"icon": 164,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.8
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"ATK%",
+15.2
+],
+[
+"EM",
+44.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 20.6,
+"critDmg": 79.4,
+"cv": 120.6,
+"rolls": 41
+},
+{
+"name": "Nahida",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 10,
+"burst": 9,
+"weapon": "A Thousand Floating Dreams",
+"weaponIcon": 1,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Deepwood Memories",
+"n": 4,
+"icon": 30
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Deepwood Memories",
+"icon": 30,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"EM",
+40.0
+],
+[
+"ER",
+11.7
+],
+[
+"HP%",
+9.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Deepwood Memories",
+"icon": 31,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.8
+],
+[
+"ATK%",
+14.0
+],
+[
+"DEF",
+21.0
+],
+[
+"EM",
+58.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Deepwood Memories",
+"icon": 32,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"DEF",
+58.0
+],
+[
+"HP%",
+5.3
+],
+[
+"ATK%",
+11.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Pale Flame",
+"icon": 133,
+"main": "Dendro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"DEF",
+46.0
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Deepwood Memories",
+"icon": 34,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+13.2
+],
+[
+"ATK%",
+10.5
+],
+[
+"ATK",
+19.0
+],
+[
+"DEF",
+21.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.1,
+"critDmg": 31.1,
+"cv": 75.3,
+"rolls": 41
+},
+{
+"name": "Layla",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Amenoma Kageuchi",
+"weaponIcon": 5,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 4,
+"icon": 115
+},
+{
+"name": "Tenacity of the Millelith",
+"n": 1,
+"icon": 155
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+16.8
+],
+[
+"ATK%",
+5.3
+],
+[
+"ER",
+12.3
+],
+[
+"EM",
+37.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+14.6
+],
+[
+"ER",
+5.8
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT DMG",
+14.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+15.5
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"ATK",
+41.0
+],
+[
+"HP",
+269.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Tenacity of the Millelith",
+"icon": 158,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+5.8
+],
+[
+"CRIT Rate",
+11.7
+],
+[
+"EM",
+21.0
+],
+[
+"ER",
+14.9
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+20.7
+],
+[
+"HP",
+209.0
+],
+[
+"ATK%",
+14.6
+],
+[
+"CRIT Rate",
+3.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 15.2,
+"critDmg": 26.4,
+"cv": 56.8,
+"rolls": 42
+},
+{
+"name": "Qiqi",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Haran Geppaku Futsu",
+"weaponIcon": 41,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Gladiator's Finale",
+"n": 2,
+"icon": 60
+},
+{
+"name": "Silken Moon's Serenade",
+"n": 2,
+"icon": 145
+},
+{
+"name": "Blizzard Strayer",
+"n": 1,
+"icon": 10
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gladiator's Finale",
+"icon": 60,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+18.7
+],
+[
+"ATK%",
+14.6
+],
+[
+"DEF",
+37.0
+],
+[
+"CRIT Rate",
+3.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gladiator's Finale",
+"icon": 61,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+6.2
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"ATK%",
+15.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Silken Moon's Serenade",
+"icon": 147,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+56.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"HP",
+299.0
+],
+[
+"CRIT DMG",
+19.4
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Silken Moon's Serenade",
+"icon": 148,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+35.0
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ER",
+17.5
+],
+[
+"EM",
+21.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Blizzard Strayer",
+"icon": 14,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.7
+],
+[
+"DEF",
+69.0
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"HP",
+239.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 15.1,
+"critDmg": 77.8,
+"cv": 108.0,
+"rolls": 43
+},
+{
+"name": "Tartaglia",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Aqua Simulacra",
+"weaponIcon": 8,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Heart of Depth",
+"n": 2,
+"icon": 70
+},
+{
+"name": "Gilded Dreams",
+"n": 2,
+"icon": 55
+},
+{
+"name": "Finale of the Deep Galleries",
+"n": 1,
+"icon": 45
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Heart of Depth",
+"icon": 70,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+14.6
+],
+[
+"EM",
+19.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Finale of the Deep Galleries",
+"icon": 46,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+5.8
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+31.9
+],
+[
+"DEF",
+35.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"HP%",
+14.0
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"ER",
+6.5
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gilded Dreams",
+"icon": 58,
+"main": "Hydro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+5.8
+],
+[
+"ATK",
+31.0
+],
+[
+"CRIT Rate",
+10.1
+],
+[
+"HP%",
+10.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Heart of Depth",
+"icon": 74,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+6.5
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP",
+1315.0
+],
+[
+"HP%",
+5.8
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 27.6,
+"critDmg": 70.0,
+"cv": 125.2,
+"rolls": 42
+},
+{
+"name": "Faruzan",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Warbow",
+"weaponIcon": 35,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Viridescent Venerer",
+"n": 1,
+"icon": 175
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"ATK",
+49.0
+],
+[
+"DEF",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+209.0
+],
+[
+"CRIT Rate",
+13.2
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+209.0
+],
+[
+"CRIT DMG",
+28.0
+],
+[
+"EM",
+33.0
+],
+[
+"CRIT Rate",
+2.7
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Tenacity of the Millelith",
+"icon": 158,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+42.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"HP%",
+10.5
+],
+[
+"ATK%",
+10.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Tenacity of the Millelith",
+"icon": 159,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+448.0
+],
+[
+"DEF%",
+7.3
+],
+[
+"ATK",
+58.0
+],
+[
+"DEF",
+16.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.5,
+"critDmg": 43.6,
+"cv": 88.6,
+"rolls": 40
+},
+{
+"name": "Wanderer",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 10,
+"skill": 9,
+"burst": 9,
+"weapon": "Lost Prayer to the Sacred Winds",
+"weaponIcon": 49,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Shimenawa's Reminiscence",
+"n": 4,
+"icon": 140
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Shimenawa's Reminiscence",
+"icon": 140,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.8
+],
+[
+"CRIT Rate",
+12.4
+],
+[
+"ATK",
+19.0
+],
+[
+"DEF%",
+13.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gladiator's Finale",
+"icon": 61,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.7
+],
+[
+"ER",
+4.5
+],
+[
+"CRIT DMG",
+29.5
+],
+[
+"DEF%",
+5.1
+]
+]
+},
+{
+"slot": "sands",
+"set": "Shimenawa's Reminiscence",
+"icon": 142,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"HP",
+508.0
+],
+[
+"DEF",
+37.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Shimenawa's Reminiscence",
+"icon": 143,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+16.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"ATK%",
+9.9
+],
+[
+"CRIT Rate",
+11.3
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Shimenawa's Reminiscence",
+"icon": 144,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+19.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"ATK%",
+11.1
+],
+[
+"ER",
+11.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 43.9,
+"critDmg": 75.4,
+"cv": 163.2,
+"rolls": 44
+},
+{
+"name": "Alhaitham",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 10,
+"burst": 9,
+"weapon": "Light of Foliar Incision",
+"weaponIcon": 47,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 4,
+"icon": 55
+},
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 1,
+"icon": 110
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.8
+],
+[
+"CRIT Rate",
+14.4
+],
+[
+"DEF%",
+7.3
+],
+[
+"ER",
+11.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gilded Dreams",
+"icon": 56,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+40.0
+],
+[
+"CRIT Rate",
+6.2
+],
+[
+"HP%",
+9.9
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"ER",
+5.2
+],
+[
+"DEF%",
+10.9
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 113,
+"main": "Dendro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+19.0
+],
+[
+"HP%",
+22.2
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"CRIT Rate",
+3.1
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Gilded Dreams",
+"icon": 59,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+96.0
+],
+[
+"ATK",
+31.0
+],
+[
+"DEF%",
+7.3
+],
+[
+"ER",
+6.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 30.3,
+"critDmg": 63.0,
+"cv": 123.6,
+"rolls": 42
+},
+{
+"name": "Yaoyao",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Dialogues of the Desert Sages",
+"weaponIcon": 24,
+"weaponLevel": 60,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Deepwood Memories",
+"n": 4,
+"icon": 30
+},
+{
+"name": "Heart of Depth",
+"n": 1,
+"icon": 70
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Deepwood Memories",
+"icon": 30,
+"main": "HP",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"EM",
+16.0
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"DEF",
+21.0
+],
+[
+"ER",
+5.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Deepwood Memories",
+"icon": 31,
+"main": "ATK",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.3
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"CRIT DMG",
+6.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Heart of Depth",
+"icon": 72,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"ER",
+9.7
+],
+[
+"EM",
+21.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Deepwood Memories",
+"icon": 33,
+"main": "HP%",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+18.0
+],
+[
+"ER",
+5.8
+],
+[
+"DEF%",
+5.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Deepwood Memories",
+"icon": 34,
+"main": "Healing",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+18.0
+],
+[
+"DEF",
+21.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"CRIT DMG",
+7.8
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 5.8,
+"critDmg": 38.9,
+"cv": 50.5,
+"rolls": 22
+},
+{
+"name": "Mika",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Lance",
+"weaponIcon": 33,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "sands",
+"set": "Wanderer's Troupe",
+"icon": 187,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"ER",
+11.7
+],
+[
+"CRIT Rate",
+6.2
+],
+[
+"EM",
+68.0
+]
+]
+}
+],
+"pieces": 1,
+"critRate": 6.2,
+"critDmg": 7.0,
+"cv": 19.4,
+"rolls": 8
+},
+{
+"name": "Kamisato Ayaka",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Mistsplitter Reforged",
+"weaponIcon": 52,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Blizzard Strayer",
+"n": 4,
+"icon": 10
+},
+{
+"name": "Vermillion Hereafter",
+"n": 1,
+"icon": 170
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Blizzard Strayer",
+"icon": 10,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+6.2
+],
+[
+"ATK%",
+9.9
+],
+[
+"CRIT Rate",
+8.2
+],
+[
+"DEF%",
+16.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Blizzard Strayer",
+"icon": 11,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.3
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT Rate",
+7.8
+],
+[
+"CRIT DMG",
+27.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Blizzard Strayer",
+"icon": 12,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.8
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"EM",
+54.0
+],
+[
+"ER",
+18.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Vermillion Hereafter",
+"icon": 173,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+10.5
+],
+[
+"CRIT Rate",
+7.8
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"ER",
+11.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Blizzard Strayer",
+"icon": 14,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+11.1
+],
+[
+"HP%",
+11.1
+],
+[
+"DEF",
+44.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.9,
+"critDmg": 53.6,
+"cv": 121.4,
+"rolls": 42
+},
+{
+"name": "Shenhe",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Calamity Queller",
+"weaponIcon": 18,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 4,
+"icon": 115
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+6.5
+],
+[
+"HP%",
+13.4
+],
+[
+"EM",
+37.0
+],
+[
+"ATK%",
+14.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+19.7
+],
+[
+"ER",
+11.0
+],
+[
+"HP%",
+5.3
+],
+[
+"HP",
+508.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"HP%",
+10.5
+],
+[
+"ER",
+18.1
+],
+[
+"DEF%",
+12.4
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Noblesse Oblige",
+"icon": 118,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+13.1
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"DEF",
+51.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Wanderer's Troupe",
+"icon": 189,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+18.7
+],
+[
+"ATK",
+47.0
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"ER",
+11.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 3.5,
+"critDmg": 30.4,
+"cv": 37.4,
+"rolls": 44
+},
+{
+"name": "Kaveh",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Mailed Flower",
+"weaponIcon": 50,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Deepwood Memories",
+"n": 4,
+"icon": 30
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Deepwood Memories",
+"icon": 30,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+15.2
+],
+[
+"DEF%",
+5.1
+],
+[
+"EM",
+37.0
+],
+[
+"ER",
+17.5
+]
+]
+},
+{
+"slot": "plume",
+"set": "Deepwood Memories",
+"icon": 31,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+40.0
+],
+[
+"ATK%",
+14.6
+],
+[
+"ER",
+11.7
+],
+[
+"CRIT Rate",
+5.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Deepwood Memories",
+"icon": 32,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.9
+],
+[
+"DEF",
+19.0
+],
+[
+"DEF%",
+6.6
+],
+[
+"ATK",
+70.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Pale Flame",
+"icon": 133,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+18.7
+],
+[
+"ATK",
+14.0
+],
+[
+"DEF",
+44.0
+],
+[
+"ER",
+16.2
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Deepwood Memories",
+"icon": 34,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+47.0
+],
+[
+"DEF%",
+10.9
+],
+[
+"HP%",
+9.3
+],
+[
+"ER",
+5.8
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 5.8,
+"critDmg": 18.7,
+"cv": 30.3,
+"rolls": 43
+},
+{
+"name": "Baizhu",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 8,
+"skill": 9,
+"burst": 9,
+"weapon": "Prototype Amber",
+"weaponIcon": 59,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Emblem of Severed Fate",
+"n": 3,
+"icon": 40
+},
+{
+"name": "Vourukasha's Glow",
+"n": 2,
+"icon": 180
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Emblem of Severed Fate",
+"icon": 40,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+8.7
+],
+[
+"HP%",
+9.9
+],
+[
+"ER",
+14.9
+],
+[
+"ATK",
+31.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Emblem of Severed Fate",
+"icon": 41,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+10.5
+],
+[
+"ER",
+4.5
+],
+[
+"EM",
+42.0
+],
+[
+"ATK%",
+12.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Vourukasha's Glow",
+"icon": 182,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+209.0
+],
+[
+"ER",
+30.5
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"ATK%",
+4.7
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.1
+],
+[
+"DEF",
+39.0
+],
+[
+"ER",
+14.2
+],
+[
+"HP",
+418.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Vourukasha's Glow",
+"icon": 184,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+46.0
+],
+[
+"HP",
+478.0
+],
+[
+"ER",
+16.2
+],
+[
+"EM",
+44.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 3.1,
+"critDmg": 7.0,
+"cv": 13.2,
+"rolls": 42
+},
+{
+"name": "Kirara",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "The Dockhand's Assistant",
+"weaponIcon": 88,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+9.1
+],
+[
+"ATK%",
+4.7
+],
+[
+"EM",
+40.0
+],
+[
+"HP",
+956.0
+]
+]
+}
+],
+"pieces": 1,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 9
+},
+{
+"name": "Eula",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 10,
+"weapon": "Akuoumaru",
+"weaponIcon": 3,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Pale Flame",
+"n": 4,
+"icon": 130
+},
+{
+"name": "Deepwood Memories",
+"n": 1,
+"icon": 30
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Pale Flame",
+"icon": 130,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+6.6
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+9.7
+],
+[
+"CRIT DMG",
+19.4
+]
+]
+},
+{
+"slot": "plume",
+"set": "Pale Flame",
+"icon": 131,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+15.2
+],
+[
+"ER",
+10.4
+],
+[
+"CRIT Rate",
+6.2
+],
+[
+"CRIT DMG",
+7.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Pale Flame",
+"icon": 132,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ATK",
+37.0
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Pale Flame",
+"icon": 133,
+"main": "Physical DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+13.2
+],
+[
+"HP%",
+10.5
+],
+[
+"HP",
+299.0
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Deepwood Memories",
+"icon": 34,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+20.2
+],
+[
+"HP%",
+4.7
+],
+[
+"ATK%",
+9.9
+],
+[
+"EM",
+61.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 36.5,
+"critDmg": 61.4,
+"cv": 134.4,
+"rolls": 41
+},
+{
+"name": "Dehya",
+"level": 90,
+"ascension": 6,
+"constellation": 4,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Beacon of the Reed Sea",
+"weaponIcon": 14,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Ocean-Hued Clam",
+"n": 1,
+"icon": 125
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.1
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ER",
+9.1
+],
+[
+"ATK",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"ER",
+5.2
+],
+[
+"DEF",
+44.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Ocean-Hued Clam",
+"icon": 127,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+35.7
+],
+[
+"DEF%",
+5.8
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Tenacity of the Millelith",
+"icon": 158,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"ATK%",
+9.9
+],
+[
+"HP",
+568.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Tenacity of the Millelith",
+"icon": 159,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.1
+],
+[
+"ATK%",
+10.5
+],
+[
+"ER",
+4.5
+],
+[
+"DEF",
+79.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.9,
+"critDmg": 84.0,
+"cv": 129.8,
+"rolls": 40
+},
+{
+"name": "Sangonomiya Kokomi",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 8,
+"skill": 9,
+"burst": 9,
+"weapon": "Thrilling Tales of Dragon Slayers",
+"weaponIcon": 91,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 3,
+"sets": [
+{
+"name": "Ocean-Hued Clam",
+"n": 4,
+"icon": 125
+},
+{
+"name": "Song of Days Past",
+"n": 1,
+"icon": 150
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Ocean-Hued Clam",
+"icon": 125,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+10.5
+],
+[
+"DEF",
+65.0
+],
+[
+"ATK",
+14.0
+],
+[
+"ER",
+17.5
+]
+]
+},
+{
+"slot": "plume",
+"set": "Ocean-Hued Clam",
+"icon": 126,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.8
+],
+[
+"ER",
+22.7
+],
+[
+"ATK%",
+5.3
+],
+[
+"DEF%",
+11.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Song of Days Past",
+"icon": 152,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+5.1
+],
+[
+"ATK%",
+14.6
+],
+[
+"ER",
+17.5
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Ocean-Hued Clam",
+"icon": 128,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+418.0
+],
+[
+"DEF",
+79.0
+],
+[
+"EM",
+40.0
+],
+[
+"ER",
+6.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Ocean-Hued Clam",
+"icon": 129,
+"main": "Healing",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+27.9
+],
+[
+"HP",
+269.0
+],
+[
+"DEF",
+16.0
+],
+[
+"ATK",
+16.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 12.4,
+"critDmg": 0,
+"cv": 24.8,
+"rolls": 44
+},
+{
+"name": "Lynette",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Sacrificial Sword",
+"weaponIcon": 72,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 5,
+"icon": 175
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+13.2
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"DEF%",
+7.3
+],
+[
+"DEF",
+39.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+13.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"DEF",
+42.0
+],
+[
+"ATK%",
+8.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+209.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"DEF%",
+6.6
+],
+[
+"HP%",
+14.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Viridescent Venerer",
+"icon": 178,
+"main": "Anemo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+63.0
+],
+[
+"HP",
+209.0
+],
+[
+"ATK",
+37.0
+],
+[
+"ER",
+12.3
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+21.4
+],
+[
+"ATK%",
+5.3
+],
+[
+"HP",
+598.0
+],
+[
+"EM",
+23.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.9,
+"critDmg": 25.6,
+"cv": 71.4,
+"rolls": 41
+},
+{
+"name": "Neuvillette",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 10,
+"skill": 9,
+"burst": 9,
+"weapon": "Sacrificial Jade",
+"weaponIcon": 71,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Marechaussee Hunter",
+"n": 4,
+"icon": 100
+},
+{
+"name": "Pale Flame",
+"n": 1,
+"icon": 130
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Marechaussee Hunter",
+"icon": 100,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.3
+],
+[
+"CRIT Rate",
+11.3
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"ATK",
+18.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Pale Flame",
+"icon": 131,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.9
+],
+[
+"CRIT DMG",
+26.4
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT Rate",
+3.9
+]
+]
+},
+{
+"slot": "sands",
+"set": "Marechaussee Hunter",
+"icon": 102,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+23.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"HP",
+478.0
+],
+[
+"CRIT DMG",
+27.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Marechaussee Hunter",
+"icon": 103,
+"main": "Hydro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"ATK",
+19.0
+],
+[
+"ATK%",
+8.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Marechaussee Hunter",
+"icon": 104,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+19.0
+],
+[
+"HP",
+508.0
+],
+[
+"HP%",
+14.0
+],
+[
+"ATK",
+27.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 24.5,
+"critDmg": 89.4,
+"cv": 138.4,
+"rolls": 41
+},
+{
+"name": "Charlotte",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Ballad of the Boundless Blue",
+"weaponIcon": 12,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Furina",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 10,
+"weapon": "Favonius Sword",
+"weaponIcon": 34,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Golden Troupe",
+"n": 4,
+"icon": 65
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Golden Troupe",
+"icon": 65,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+10.4
+],
+[
+"DEF%",
+7.3
+],
+[
+"CRIT Rate",
+12.8
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Golden Troupe",
+"icon": 66,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"ER",
+18.1
+],
+[
+"CRIT Rate",
+13.2
+],
+[
+"HP%",
+4.1
+]
+]
+},
+{
+"slot": "sands",
+"set": "Golden Troupe",
+"icon": 67,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"EM",
+63.0
+],
+[
+"DEF%",
+5.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Wanderer's Troupe",
+"icon": 188,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+18.8
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+5.8
+],
+[
+"CRIT DMG",
+15.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Golden Troupe",
+"icon": 69,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+63.0
+],
+[
+"HP%",
+4.7
+],
+[
+"CRIT DMG",
+22.5
+],
+[
+"DEF%",
+13.1
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.0,
+"critDmg": 66.0,
+"cv": 132.0,
+"rolls": 44
+},
+{
+"name": "Freminet",
+"level": 20,
+"ascension": 1,
+"constellation": 5,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Portable Power Saw",
+"weaponIcon": 56,
+"weaponLevel": 1,
+"weaponRefine": 2,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Navia",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 9,
+"skill": 10,
+"burst": 9,
+"weapon": "Verdict",
+"weaponIcon": 93,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 4,
+"icon": 110
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 110,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+5.8
+],
+[
+"CRIT DMG",
+32.6
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"EM",
+21.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Wanderer's Troupe",
+"icon": 186,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.9
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"ATK%",
+15.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 112,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"CRIT DMG",
+23.3
+],
+[
+"HP%",
+10.5
+],
+[
+"DEF",
+56.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 113,
+"main": "Geo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+2.7
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"DEF%",
+6.6
+],
+[
+"ATK",
+43.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 114,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.7
+],
+[
+"DEF%",
+19.7
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"HP%",
+9.3
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 21.4,
+"critDmg": 97.1,
+"cv": 139.9,
+"rolls": 43
+},
+{
+"name": "Chevreuse",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Black Tassel",
+"weaponIcon": 16,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 3,
+"sets": [
+{
+"name": "Ocean-Hued Clam",
+"n": 4,
+"icon": 125
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Ocean-Hued Clam",
+"icon": 125,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+6.2
+],
+[
+"ER",
+18.1
+],
+[
+"ATK%",
+11.1
+],
+[
+"CRIT Rate",
+5.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Ocean-Hued Clam",
+"icon": 126,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+12.4
+],
+[
+"EM",
+42.0
+],
+[
+"ATK%",
+15.2
+],
+[
+"ER",
+5.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Shimenawa's Reminiscence",
+"icon": 142,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+657.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"ATK%",
+9.9
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Ocean-Hued Clam",
+"icon": 128,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"HP",
+807.0
+],
+[
+"ATK",
+16.0
+],
+[
+"CRIT Rate",
+8.6
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Ocean-Hued Clam",
+"icon": 129,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+269.0
+],
+[
+"CRIT Rate",
+12.8
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"EM",
+42.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.8,
+"critDmg": 35.7,
+"cv": 103.3,
+"rolls": 41
+},
+{
+"name": "Gaming",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Earth Shaker",
+"weaponIcon": 26,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Long Night's Oath",
+"n": 4,
+"icon": 90
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Long Night's Oath",
+"icon": 90,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+60.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"HP%",
+10.5
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "plume",
+"set": "Long Night's Oath",
+"icon": 91,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+299.0
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"ATK%",
+18.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Long Night's Oath",
+"icon": 93,
+"main": "Pyro DMG",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"DEF",
+23.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Long Night's Oath",
+"icon": 94,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+508.0
+],
+[
+"DEF",
+42.0
+],
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+11.7
+]
+]
+}
+],
+"pieces": 4,
+"critRate": 10.1,
+"critDmg": 46.7,
+"cv": 66.9,
+"rolls": 29
+},
+{
+"name": "Xianyun",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 8,
+"skill": 9,
+"burst": 9,
+"weapon": "Skyward Atlas",
+"weaponIcon": 75,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Song of Days Past",
+"n": 4,
+"icon": 150
+},
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 1,
+"icon": 110
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Song of Days Past",
+"icon": 150,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+14.2
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"ATK%",
+4.1
+],
+[
+"DEF",
+60.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Song of Days Past",
+"icon": 151,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"DEF",
+39.0
+],
+[
+"ER",
+24.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Song of Days Past",
+"icon": 152,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+24.9
+],
+[
+"ER",
+4.5
+],
+[
+"HP",
+299.0
+],
+[
+"EM",
+40.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 113,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+12.3
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"DEF",
+32.0
+],
+[
+"CRIT DMG",
+22.5
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Song of Days Past",
+"icon": 154,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"ER",
+5.2
+],
+[
+"EM",
+75.0
+],
+[
+"HP%",
+8.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 9.3,
+"critDmg": 66.0,
+"cv": 84.6,
+"rolls": 43
+},
+{
+"name": "Chiori",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Uraku Misugiri",
+"weaponIcon": 92,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Golden Troupe",
+"n": 4,
+"icon": 65
+},
+{
+"name": "Marechaussee Hunter",
+"n": 1,
+"icon": 100
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Golden Troupe",
+"icon": 65,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+18.2
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"HP%",
+4.7
+],
+[
+"DEF",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Golden Troupe",
+"icon": 66,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+11.1
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"ER",
+11.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Golden Troupe",
+"icon": 67,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+21.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"CRIT Rate",
+8.9
+],
+[
+"DEF",
+19.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Marechaussee Hunter",
+"icon": 103,
+"main": "Geo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"DEF%",
+16.8
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"DEF",
+19.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Golden Troupe",
+"icon": 69,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"DEF%",
+7.3
+],
+[
+"ATK",
+31.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 48.1,
+"critDmg": 26.4,
+"cv": 122.6,
+"rolls": 41
+},
+{
+"name": "Arlecchino",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 10,
+"skill": 9,
+"burst": 9,
+"weapon": "Crimson Moon's Semblance",
+"weaponIcon": 22,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Fragment of Harmonic Whimsy",
+"n": 4,
+"icon": 50
+},
+{
+"name": "Scroll of the Hero of Cinder City",
+"n": 1,
+"icon": 135
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 50,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+26.4
+],
+[
+"DEF%",
+5.8
+],
+[
+"ATK%",
+5.8
+],
+[
+"CRIT Rate",
+5.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 51,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"ER",
+4.5
+],
+[
+"HP",
+568.0
+],
+[
+"CRIT Rate",
+14.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 52,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.3
+],
+[
+"DEF%",
+6.6
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"EM",
+58.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 138,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+31.0
+],
+[
+"ER",
+12.3
+],
+[
+"DEF",
+39.0
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 54,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+27.2
+],
+[
+"ATK%",
+9.3
+],
+[
+"ER",
+10.4
+],
+[
+"ATK",
+16.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 26.8,
+"critDmg": 84.7,
+"cv": 138.3,
+"rolls": 42
+},
+{
+"name": "Sethos",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Cloudforged",
+"weaponIcon": 20,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Clorinde",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Absolution",
+"weaponIcon": 2,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Fragment of Harmonic Whimsy",
+"n": 4,
+"icon": 50
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 50,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"CRIT Rate",
+10.9
+],
+[
+"DEF",
+21.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 51,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+4.7
+],
+[
+"HP",
+717.0
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"ER",
+16.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 52,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+51.0
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"HP%",
+14.0
+],
+[
+"EM",
+33.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Wanderer's Troupe",
+"icon": 188,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+568.0
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"CRIT Rate",
+11.7
+],
+[
+"ATK%",
+11.1
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Fragment of Harmonic Whimsy",
+"icon": 54,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"EM",
+61.0
+],
+[
+"ATK%",
+4.7
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 32.7,
+"critDmg": 32.7,
+"cv": 98.1,
+"rolls": 43
+},
+{
+"name": "Nilou",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Splendor of Tranquil Waters",
+"weaponIcon": 81,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 2,
+"icon": 155
+},
+{
+"name": "Vourukasha's Glow",
+"n": 2,
+"icon": 180
+},
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 1,
+"icon": 110
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.1
+],
+[
+"HP%",
+23.9
+],
+[
+"EM",
+19.0
+],
+[
+"CRIT DMG",
+14.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 111,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+598.0
+],
+[
+"ER",
+5.2
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"HP%",
+14.6
+]
+]
+},
+{
+"slot": "sands",
+"set": "Tenacity of the Millelith",
+"icon": 157,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+19.0
+],
+[
+"ATK%",
+11.1
+],
+[
+"DEF%",
+11.7
+],
+[
+"HP",
+777.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Vourukasha's Glow",
+"icon": 183,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"ATK",
+19.0
+],
+[
+"DEF%",
+11.7
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Vourukasha's Glow",
+"icon": 184,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+44.0
+],
+[
+"ATK",
+33.0
+],
+[
+"ER",
+5.2
+],
+[
+"DEF",
+63.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 12.8,
+"critDmg": 33.4,
+"cv": 59.0,
+"rolls": 42
+},
+{
+"name": "Kachina",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Mountain-Bracing Bolt",
+"weaponIcon": 53,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Xilonen",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 6,
+"skill": 10,
+"burst": 9,
+"weapon": "Peak Patrol Song",
+"weaponIcon": 55,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Scroll of the Hero of Cinder City",
+"n": 4,
+"icon": 135
+},
+{
+"name": "Thundering Fury",
+"n": 1,
+"icon": 160
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 135,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"DEF%",
+19.0
+],
+[
+"DEF",
+39.0
+],
+[
+"ATK",
+33.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 136,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+5.4
+],
+[
+"HP%",
+9.9
+],
+[
+"DEF%",
+18.2
+],
+[
+"ER",
+11.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 137,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+4.1
+],
+[
+"ATK%",
+16.9
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"DEF",
+39.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Thundering Fury",
+"icon": 163,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+2.7
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"ER",
+12.3
+],
+[
+"HP",
+448.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 139,
+"main": "Healing",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+12.3
+],
+[
+"ATK",
+31.0
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"HP%",
+5.3
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 12.0,
+"critDmg": 56.0,
+"cv": 80.0,
+"rolls": 41
+},
+{
+"name": "Ororon",
+"level": 90,
+"ascension": 6,
+"constellation": 4,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Alley Hunter",
+"weaponIcon": 4,
+"weaponLevel": 90,
+"weaponRefine": 4,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Scroll of the Hero of Cinder City",
+"n": 4,
+"icon": 135
+},
+{
+"name": "Gilded Dreams",
+"n": 1,
+"icon": 55
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 135,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"HP%",
+21.6
+],
+[
+"DEF",
+42.0
+],
+[
+"ATK%",
+9.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 136,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+18.1
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"HP%",
+4.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 137,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+42.0
+],
+[
+"ATK",
+37.0
+],
+[
+"HP%",
+10.5
+],
+[
+"EM",
+35.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gilded Dreams",
+"icon": 58,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ATK%",
+14.6
+],
+[
+"HP",
+448.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 139,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+17.5
+],
+[
+"ATK%",
+4.7
+],
+[
+"ATK",
+37.0
+],
+[
+"DEF",
+42.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 7.8,
+"critDmg": 14.8,
+"cv": 30.4,
+"rolls": 41
+},
+{
+"name": "Mavuika",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 10,
+"weapon": "Redhorn Stonethresher",
+"weaponIcon": 64,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Obsidian Codex",
+"n": 4,
+"icon": 120
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Obsidian Codex",
+"icon": 120,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"ATK",
+19.0
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"ATK%",
+8.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Obsidian Codex",
+"icon": 121,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.7
+],
+[
+"EM",
+33.0
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT DMG",
+21.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gladiator's Finale",
+"icon": 62,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+4.7
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"CRIT Rate",
+16.7
+],
+[
+"DEF",
+19.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Obsidian Codex",
+"icon": 123,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.4
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"HP",
+568.0
+],
+[
+"ATK",
+33.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Obsidian Codex",
+"icon": 124,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+11.1
+],
+[
+"DEF",
+23.0
+],
+[
+"CRIT Rate",
+12.1
+],
+[
+"ATK%",
+4.1
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 51.3,
+"critDmg": 68.4,
+"cv": 171.0,
+"rolls": 42
+},
+{
+"name": "Citlali",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Wandering Evenstar",
+"weaponIcon": 94,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Gilded Dreams",
+"n": 1,
+"icon": 55
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.9
+],
+[
+"ER",
+16.2
+],
+[
+"HP%",
+13.4
+],
+[
+"ATK",
+14.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+14.6
+],
+[
+"HP",
+508.0
+],
+[
+"ER",
+9.1
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Tenacity of the Millelith",
+"icon": 157,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+12.4
+],
+[
+"ATK%",
+5.3
+],
+[
+"DEF",
+81.0
+],
+[
+"EM",
+19.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Tenacity of the Millelith",
+"icon": 158,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+15.2
+],
+[
+"DEF%",
+6.6
+],
+[
+"ATK",
+56.0
+],
+[
+"CRIT Rate",
+3.9
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Gilded Dreams",
+"icon": 59,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+11.0
+],
+[
+"ATK%",
+4.7
+],
+[
+"DEF%",
+17.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 10.5,
+"critDmg": 12.4,
+"cv": 33.4,
+"rolls": 42
+},
+{
+"name": "Lan Yan",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Hakushin Ring",
+"weaponIcon": 40,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Noblesse Oblige",
+"n": 1,
+"icon": 115
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.2
+],
+[
+"HP%",
+8.7
+],
+[
+"EM",
+42.0
+],
+[
+"DEF",
+53.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.9
+],
+[
+"DEF",
+58.0
+],
+[
+"ER",
+4.5
+],
+[
+"CRIT DMG",
+21.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+837.0
+],
+[
+"DEF",
+21.0
+],
+[
+"CRIT Rate",
+2.7
+],
+[
+"EM",
+63.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Viridescent Venerer",
+"icon": 178,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+58.0
+],
+[
+"ATK",
+29.0
+],
+[
+"ER",
+4.5
+],
+[
+"HP",
+538.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+299.0
+],
+[
+"EM",
+40.0
+],
+[
+"HP%",
+4.7
+],
+[
+"ATK",
+78.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 8.9,
+"critDmg": 21.0,
+"cv": 38.8,
+"rolls": 43
+},
+{
+"name": "Wriothesley",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Cashflow Supervision",
+"weaponIcon": 19,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Marechaussee Hunter",
+"n": 4,
+"icon": 100
+},
+{
+"name": "Gilded Dreams",
+"n": 1,
+"icon": 55
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Marechaussee Hunter",
+"icon": 100,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"HP%",
+14.6
+],
+[
+"ATK%",
+4.1
+],
+[
+"CRIT DMG",
+11.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Marechaussee Hunter",
+"icon": 101,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.3
+],
+[
+"HP%",
+5.8
+],
+[
+"EM",
+40.0
+],
+[
+"CRIT DMG",
+18.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Marechaussee Hunter",
+"icon": 102,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+10.5
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"HP",
+568.0
+],
+[
+"EM",
+19.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gilded Dreams",
+"icon": 58,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.1
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"ATK",
+16.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Marechaussee Hunter",
+"icon": 104,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+60.0
+],
+[
+"CRIT Rate",
+9.7
+],
+[
+"ATK",
+14.0
+],
+[
+"EM",
+21.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 24.8,
+"critDmg": 71.6,
+"cv": 121.2,
+"rolls": 41
+},
+{
+"name": "Iansan",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Tamayuratei no Ohanashi",
+"weaponIcon": 84,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Scroll of the Hero of Cinder City",
+"n": 4,
+"icon": 135
+},
+{
+"name": "Nighttime Whispers in the Echoing Woods",
+"n": 1,
+"icon": 110
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 135,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+39.0
+],
+[
+"EM",
+84.0
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT Rate",
+3.9
+]
+]
+},
+{
+"slot": "plume",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 136,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+15.5
+],
+[
+"HP%",
+5.8
+],
+[
+"ATK%",
+5.8
+],
+[
+"HP",
+807.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 137,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"ATK",
+68.0
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Nighttime Whispers in the Echoing Woods",
+"icon": 113,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.9
+],
+[
+"DEF",
+39.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"ER",
+14.9
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 139,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+33.0
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"DEF",
+46.0
+],
+[
+"DEF%",
+12.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 11.7,
+"critDmg": 31.8,
+"cv": 55.2,
+"rolls": 42
+},
+{
+"name": "Yumemizuki Mizuki",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Sacrificial Fragments",
+"weaponIcon": 69,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 4,
+"icon": 55
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+33.0
+],
+[
+"ER",
+6.5
+],
+[
+"CRIT Rate",
+3.1
+],
+[
+"CRIT DMG",
+27.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Gilded Dreams",
+"icon": 56,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.3
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"HP%",
+5.8
+],
+[
+"ER",
+11.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gladiator's Finale",
+"icon": 62,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP",
+598.0
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gilded Dreams",
+"icon": 58,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+4.5
+],
+[
+"ATK",
+33.0
+],
+[
+"HP%",
+10.5
+],
+[
+"DEF",
+65.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Gilded Dreams",
+"icon": 59,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+53.0
+],
+[
+"DEF%",
+13.1
+],
+[
+"ATK%",
+10.5
+],
+[
+"HP",
+269.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.9,
+"critDmg": 52.1,
+"cv": 97.9,
+"rolls": 40
+},
+{
+"name": "Ifa",
+"level": 20,
+"ascension": 1,
+"constellation": 6,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Ring of Yaxche",
+"weaponIcon": 66,
+"weaponLevel": 1,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Escoffier",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Favonius Lance",
+"weaponIcon": 33,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Golden Troupe",
+"n": 4,
+"icon": 65
+},
+{
+"name": "Shimenawa's Reminiscence",
+"n": 1,
+"icon": 140
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Golden Troupe",
+"icon": 65,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+14.6
+],
+[
+"ATK%",
+5.8
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"CRIT Rate",
+14.4
+]
+]
+},
+{
+"slot": "plume",
+"set": "Golden Troupe",
+"icon": 66,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+17.5
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"EM",
+35.0
+],
+[
+"HP",
+269.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Golden Troupe",
+"icon": 67,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.4
+],
+[
+"HP",
+239.0
+],
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Shimenawa's Reminiscence",
+"icon": 143,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+17.5
+],
+[
+"DEF",
+16.0
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"CRIT Rate",
+9.3
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Golden Troupe",
+"icon": 69,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.9
+],
+[
+"HP",
+598.0
+],
+[
+"ER",
+13.0
+],
+[
+"DEF",
+46.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 31.1,
+"critDmg": 45.9,
+"cv": 108.1,
+"rolls": 42
+},
+{
+"name": "Dahlia",
+"level": 20,
+"ascension": 1,
+"constellation": 0,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Favonius Sword",
+"weaponIcon": 34,
+"weaponLevel": 1,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [],
+"arts": [],
+"pieces": 0,
+"critRate": 0,
+"critDmg": 0,
+"cv": 0,
+"rolls": 0
+},
+{
+"name": "Skirk",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 10,
+"burst": 10,
+"weapon": "Azurelight",
+"weaponIcon": 11,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Finale of the Deep Galleries",
+"n": 4,
+"icon": 45
+},
+{
+"name": "Maiden Beloved",
+"n": 1,
+"icon": 95
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Maiden Beloved",
+"icon": 95,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.4
+],
+[
+"DEF",
+19.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"ATK%",
+9.9
+]
+]
+},
+{
+"slot": "plume",
+"set": "Finale of the Deep Galleries",
+"icon": 46,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+14.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"HP%",
+4.1
+]
+]
+},
+{
+"slot": "sands",
+"set": "Finale of the Deep Galleries",
+"icon": 47,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+5.2
+],
+[
+"ATK",
+51.0
+],
+[
+"CRIT DMG",
+14.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Finale of the Deep Galleries",
+"icon": 48,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+19.0
+],
+[
+"CRIT Rate",
+12.1
+],
+[
+"ATK%",
+5.8
+],
+[
+"CRIT DMG",
+11.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Finale of the Deep Galleries",
+"icon": 49,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+16.0
+],
+[
+"ER",
+11.7
+],
+[
+"DEF",
+16.0
+],
+[
+"CRIT DMG",
+27.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 33.1,
+"critDmg": 92.5,
+"cv": 158.7,
+"rolls": 41
+},
+{
+"name": "Emilie",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Skyward Spine",
+"weaponIcon": 78,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Unfinished Reverie",
+"n": 4,
+"icon": 165
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Unfinished Reverie",
+"icon": 165,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+14.0
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"EM",
+16.0
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Unfinished Reverie",
+"icon": 166,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"ATK%",
+5.8
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"DEF%",
+13.9
+]
+]
+},
+{
+"slot": "sands",
+"set": "Unfinished Reverie",
+"icon": 167,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+13.2
+],
+[
+"HP%",
+15.2
+],
+[
+"HP",
+478.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "Dendro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.5
+],
+[
+"ATK",
+35.0
+],
+[
+"ATK%",
+4.1
+],
+[
+"EM",
+61.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Unfinished Reverie",
+"icon": 169,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+5.3
+],
+[
+"ATK",
+49.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"ER",
+5.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 42.0,
+"critDmg": 59.9,
+"cv": 143.9,
+"rolls": 42
+},
+{
+"name": "Ineffa",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Fractured Halo",
+"weaponIcon": 37,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Aubade of Morningstar and Moon",
+"n": 4,
+"icon": 5
+},
+{
+"name": "Gilded Dreams",
+"n": 1,
+"icon": 55
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Aubade of Morningstar and Moon",
+"icon": 5,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+11.7
+],
+[
+"CRIT Rate",
+13.6
+],
+[
+"DEF%",
+6.6
+],
+[
+"HP%",
+4.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Aubade of Morningstar and Moon",
+"icon": 6,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.2
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"DEF",
+60.0
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+40.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+6.5
+],
+[
+"HP",
+717.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 8,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+19.0
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"ER",
+30.5
+],
+[
+"EM",
+40.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 9,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+448.0
+],
+[
+"ATK%",
+13.4
+],
+[
+"DEF",
+37.0
+],
+[
+"HP%",
+4.1
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 30.7,
+"critDmg": 25.7,
+"cv": 87.1,
+"rolls": 41
+},
+{
+"name": "Lauma",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Etherlight Spindlelute",
+"weaponIcon": 28,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Deepwood Memories",
+"n": 4,
+"icon": 30
+},
+{
+"name": "Silken Moon's Serenade",
+"n": 1,
+"icon": 145
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Deepwood Memories",
+"icon": 30,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+14.6
+],
+[
+"DEF",
+37.0
+],
+[
+"ER",
+13.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Deepwood Memories",
+"icon": 31,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.5
+],
+[
+"ER",
+6.5
+],
+[
+"EM",
+42.0
+],
+[
+"HP%",
+11.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Deepwood Memories",
+"icon": 32,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+47.0
+],
+[
+"ER",
+11.7
+],
+[
+"DEF%",
+5.1
+],
+[
+"ATK%",
+14.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Deepwood Memories",
+"icon": 33,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+37.0
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"ATK",
+51.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Silken Moon's Serenade",
+"icon": 149,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.7
+],
+[
+"DEF",
+35.0
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"ER",
+6.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 17.5,
+"critDmg": 28.8,
+"cv": 63.8,
+"rolls": 42
+},
+{
+"name": "Aino",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Flame-Forged Insight",
+"weaponIcon": 36,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Silken Moon's Serenade",
+"n": 4,
+"icon": 145
+},
+{
+"name": "Marechaussee Hunter",
+"n": 1,
+"icon": 100
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Silken Moon's Serenade",
+"icon": 145,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+35.0
+],
+[
+"EM",
+21.0
+],
+[
+"CRIT Rate",
+10.9
+],
+[
+"ER",
+17.5
+]
+]
+},
+{
+"slot": "plume",
+"set": "Silken Moon's Serenade",
+"icon": 146,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+44.0
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"ER",
+12.3
+],
+[
+"EM",
+37.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Silken Moon's Serenade",
+"icon": 147,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+14.6
+],
+[
+"DEF%",
+12.4
+],
+[
+"HP",
+568.0
+],
+[
+"DEF",
+23.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Marechaussee Hunter",
+"icon": 103,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"ATK%",
+4.1
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"HP%",
+14.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Silken Moon's Serenade",
+"icon": 149,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+47.0
+],
+[
+"ATK%",
+9.3
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT Rate",
+6.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 31.5,
+"critDmg": 14.0,
+"cv": 77.0,
+"rolls": 42
+},
+{
+"name": "Flins",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Bloodsoaked Ruins",
+"weaponIcon": 17,
+"weaponLevel": 90,
+"weaponRefine": 2,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Night of the Sky's Unveiling",
+"n": 4,
+"icon": 105
+},
+{
+"name": "Long Night's Oath",
+"n": 1,
+"icon": 90
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Night of the Sky's Unveiling",
+"icon": 105,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+8.7
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"EM",
+63.0
+],
+[
+"DEF",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Night of the Sky's Unveiling",
+"icon": 106,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+10.5
+],
+[
+"HP",
+448.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Night of the Sky's Unveiling",
+"icon": 107,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+7.0
+],
+[
+"ER",
+10.4
+],
+[
+"DEF%",
+16.8
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Long Night's Oath",
+"icon": 93,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+24.9
+],
+[
+"ER",
+10.4
+],
+[
+"DEF%",
+7.3
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Night of the Sky's Unveiling",
+"icon": 109,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+2.7
+],
+[
+"HP",
+478.0
+],
+[
+"ATK",
+37.0
+],
+[
+"EM",
+56.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 16.3,
+"critDmg": 59.1,
+"cv": 91.7,
+"rolls": 41
+},
+{
+"name": "Nefer",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Reliquary of Truth",
+"weaponIcon": 65,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Night of the Sky's Unveiling",
+"n": 4,
+"icon": 105
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Night of the Sky's Unveiling",
+"icon": 105,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+16.0
+],
+[
+"CRIT DMG",
+14.8
+],
+[
+"ATK",
+49.0
+],
+[
+"CRIT Rate",
+7.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Night of the Sky's Unveiling",
+"icon": 106,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+5.8
+],
+[
+"EM",
+37.0
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+12.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "Night of the Sky's Unveiling",
+"icon": 107,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+5.2
+],
+[
+"CRIT Rate",
+10.9
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"HP%",
+5.3
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gladiator's Finale",
+"icon": 63,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+10.4
+],
+[
+"CRIT DMG",
+28.7
+],
+[
+"HP",
+269.0
+],
+[
+"CRIT Rate",
+3.1
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Night of the Sky's Unveiling",
+"icon": 109,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.3
+],
+[
+"CRIT DMG",
+28.8
+],
+[
+"DEF",
+19.0
+],
+[
+"HP",
+448.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 32.3,
+"critDmg": 102.6,
+"cv": 167.2,
+"rolls": 41
+},
+{
+"name": "Jahoda",
+"level": 90,
+"ascension": 6,
+"constellation": 4,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Rainbow Serpent's Rain Bow",
+"weaponIcon": 62,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Night of the Sky's Unveiling",
+"n": 1,
+"icon": 105
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+19.0
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"EM",
+58.0
+],
+[
+"CRIT DMG",
+19.4
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+11.7
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"CRIT DMG",
+7.0
+],
+[
+"EM",
+40.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+35.0
+],
+[
+"HP",
+508.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"DEF%",
+19.7
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Night of the Sky's Unveiling",
+"icon": 108,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.3
+],
+[
+"ER",
+4.5
+],
+[
+"EM",
+40.0
+],
+[
+"HP",
+478.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+19.0
+],
+[
+"ATK%",
+4.7
+],
+[
+"EM",
+82.0
+],
+[
+"HP",
+508.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 25.6,
+"critDmg": 40.4,
+"cv": 91.6,
+"rolls": 42
+},
+{
+"name": "Durin",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "The Black Sword",
+"weaponIcon": 86,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "A Day Carved From Rising Winds",
+"n": 4,
+"icon": 0
+},
+{
+"name": "Noblesse Oblige",
+"n": 1,
+"icon": 115
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "A Day Carved From Rising Winds",
+"icon": 0,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.1
+],
+[
+"ATK%",
+11.1
+],
+[
+"DEF",
+81.0
+],
+[
+"ATK",
+16.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "A Day Carved From Rising Winds",
+"icon": 1,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+837.0
+],
+[
+"ATK%",
+10.5
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"HP%",
+15.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "A Day Carved From Rising Winds",
+"icon": 2,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.8
+],
+[
+"HP%",
+9.9
+],
+[
+"EM",
+16.0
+],
+[
+"HP",
+747.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "A Day Carved From Rising Winds",
+"icon": 3,
+"main": "Pyro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+44.0
+],
+[
+"HP%",
+11.7
+],
+[
+"ATK",
+29.0
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Noblesse Oblige",
+"icon": 119,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+3.5
+],
+[
+"DEF",
+35.0
+],
+[
+"ER",
+12.3
+],
+[
+"HP",
+837.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 13.2,
+"critDmg": 21.0,
+"cv": 47.4,
+"rolls": 41
+},
+{
+"name": "Columbina",
+"level": 90,
+"ascension": 6,
+"constellation": 1,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Nocturne's Curtain Call",
+"weaponIcon": 54,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Aubade of Morningstar and Moon",
+"n": 4,
+"icon": 5
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Aubade of Morningstar and Moon",
+"icon": 5,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+19.7
+],
+[
+"CRIT DMG",
+21.8
+],
+[
+"HP%",
+5.3
+],
+[
+"CRIT Rate",
+2.7
+]
+]
+},
+{
+"slot": "plume",
+"set": "Aubade of Morningstar and Moon",
+"icon": 6,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+12.4
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+18.7
+],
+[
+"DEF",
+60.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gladiator's Finale",
+"icon": 62,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+39.0
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+21.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 8,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+98.0
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"DEF%",
+5.8
+],
+[
+"ER",
+10.4
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 9,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+18.8
+],
+[
+"HP",
+508.0
+],
+[
+"DEF%",
+5.1
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 24.1,
+"critDmg": 61.5,
+"cv": 109.7,
+"rolls": 43
+},
+{
+"name": "Illuga",
+"level": 90,
+"ascension": 6,
+"constellation": 3,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Dragon's Bane",
+"weaponIcon": 25,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Silken Moon's Serenade",
+"n": 4,
+"icon": 145
+},
+{
+"name": "Wanderer's Troupe",
+"n": 1,
+"icon": 185
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Silken Moon's Serenade",
+"icon": 145,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+42.0
+],
+[
+"DEF%",
+13.9
+],
+[
+"ER",
+13.0
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Silken Moon's Serenade",
+"icon": 146,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.7
+],
+[
+"DEF",
+39.0
+],
+[
+"ATK%",
+9.9
+],
+[
+"EM",
+44.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Silken Moon's Serenade",
+"icon": 147,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+15.7
+],
+[
+"HP%",
+9.3
+],
+[
+"ATK",
+47.0
+],
+[
+"ER",
+5.2
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Wanderer's Troupe",
+"icon": 188,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.8
+],
+[
+"ER",
+11.7
+],
+[
+"ATK",
+31.0
+],
+[
+"HP%",
+9.9
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Silken Moon's Serenade",
+"icon": 149,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+15.2
+],
+[
+"ATK%",
+5.3
+],
+[
+"CRIT Rate",
+8.9
+],
+[
+"HP",
+239.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 8.9,
+"critDmg": 14.8,
+"cv": 32.6,
+"rolls": 41
+},
+{
+"name": "Zibai",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Lightbearing Moonshard",
+"weaponIcon": 48,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Night of the Sky's Unveiling",
+"n": 4,
+"icon": 105
+},
+{
+"name": "Gilded Dreams",
+"n": 1,
+"icon": 55
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Night of the Sky's Unveiling",
+"icon": 105,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.8
+],
+[
+"ATK",
+14.0
+],
+[
+"EM",
+58.0
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "Night of the Sky's Unveiling",
+"icon": 106,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.9
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+10.9
+],
+[
+"EM",
+21.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Night of the Sky's Unveiling",
+"icon": 107,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+11.0
+],
+[
+"HP",
+717.0
+],
+[
+"EM",
+65.0
+],
+[
+"CRIT Rate",
+3.5
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Gilded Dreams",
+"icon": 58,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+29.0
+],
+[
+"EM",
+40.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"CRIT Rate",
+9.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Night of the Sky's Unveiling",
+"icon": 109,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+508.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"ATK",
+27.0
+],
+[
+"ER",
+5.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 31.9,
+"critDmg": 58.3,
+"cv": 122.1,
+"rolls": 42
+},
+{
+"name": "Varka",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Gest of the Mighty Wolf",
+"weaponIcon": 39,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "A Day Carved From Rising Winds",
+"n": 4,
+"icon": 0
+},
+{
+"name": "Emblem of Severed Fate",
+"n": 1,
+"icon": 40
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "A Day Carved From Rising Winds",
+"icon": 0,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+39.0
+],
+[
+"CRIT DMG",
+16.3
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"ATK%",
+4.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "A Day Carved From Rising Winds",
+"icon": 1,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"EM",
+16.0
+],
+[
+"DEF",
+37.0
+],
+[
+"CRIT Rate",
+7.4
+]
+]
+},
+{
+"slot": "sands",
+"set": "A Day Carved From Rising Winds",
+"icon": 2,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+43.0
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"HP%",
+4.7
+],
+[
+"CRIT Rate",
+6.6
+]
+]
+},
+{
+"slot": "goblet",
+"set": "A Day Carved From Rising Winds",
+"icon": 3,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+28.0
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"ER",
+6.5
+],
+[
+"ATK",
+16.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Emblem of Severed Fate",
+"icon": 44,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+16.0
+],
+[
+"HP",
+538.0
+],
+[
+"ATK%",
+9.3
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 38.9,
+"critDmg": 79.3,
+"cv": 157.1,
+"rolls": 40
+},
+{
+"name": "Linnea",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Covenant of Frost and Snow",
+"weaponIcon": 21,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Aubade of Morningstar and Moon",
+"n": 5,
+"icon": 5
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Aubade of Morningstar and Moon",
+"icon": 5,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+15.5
+],
+[
+"EM",
+65.0
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"HP%",
+5.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Aubade of Morningstar and Moon",
+"icon": 6,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"CRIT Rate",
+7.0
+],
+[
+"ER",
+11.7
+],
+[
+"EM",
+44.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Aubade of Morningstar and Moon",
+"icon": 7,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+19.0
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"CRIT Rate",
+9.3
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 8,
+"main": "DEF%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.2
+],
+[
+"ATK%",
+11.7
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"HP%",
+5.3
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 9,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+239.0
+],
+[
+"ER",
+15.5
+],
+[
+"DEF%",
+5.8
+],
+[
+"EM",
+58.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 28.3,
+"critDmg": 71.5,
+"cv": 128.1,
+"rolls": 41
+},
+{
+"name": "Prune",
+"level": 90,
+"ascension": 6,
+"constellation": 6,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Skyward Atlas",
+"weaponIcon": 75,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Viridescent Venerer",
+"n": 4,
+"icon": 175
+},
+{
+"name": "Song of Days Past",
+"n": 1,
+"icon": 150
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Viridescent Venerer",
+"icon": 175,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.2
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"DEF",
+39.0
+],
+[
+"ATK",
+47.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Viridescent Venerer",
+"icon": 176,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+15.2
+],
+[
+"EM",
+44.0
+],
+[
+"ER",
+9.7
+],
+[
+"CRIT DMG",
+6.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Viridescent Venerer",
+"icon": 177,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+12.4
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"HP",
+657.0
+],
+[
+"ATK",
+31.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Song of Days Past",
+"icon": 153,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+54.0
+],
+[
+"EM",
+65.0
+],
+[
+"ER",
+5.8
+],
+[
+"HP%",
+8.7
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Viridescent Venerer",
+"icon": 179,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+17.1
+],
+[
+"HP",
+508.0
+],
+[
+"HP%",
+4.7
+],
+[
+"DEF",
+32.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 6.2,
+"critDmg": 34.1,
+"cv": 46.5,
+"rolls": 41
+},
+{
+"name": "Nicole",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Angelos' Heptades",
+"weaponIcon": 7,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Celestial Gift",
+"n": 4,
+"icon": 20
+},
+{
+"name": "Unfinished Reverie",
+"n": 1,
+"icon": 165
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Celestial Gift",
+"icon": 20,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+4.1
+],
+[
+"DEF%",
+7.3
+],
+[
+"ATK%",
+9.3
+],
+[
+"ER",
+20.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Celestial Gift",
+"icon": 21,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.0
+],
+[
+"HP",
+478.0
+],
+[
+"DEF%",
+10.9
+],
+[
+"CRIT Rate",
+9.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Celestial Gift",
+"icon": 22,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+28.7
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"ATK",
+14.0
+],
+[
+"DEF%",
+13.1
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Celestial Gift",
+"icon": 23,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+35.0
+],
+[
+"HP",
+1315.0
+],
+[
+"HP%",
+5.3
+],
+[
+"DEF%",
+5.8
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Unfinished Reverie",
+"icon": 169,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+7.0
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"ATK",
+31.0
+],
+[
+"ER",
+19.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 24.1,
+"critDmg": 48.1,
+"cv": 96.3,
+"rolls": 43
+},
+{
+"name": "Lohen",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Missive Windspear",
+"weaponIcon": 51,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "A Day Carved From Rising Winds",
+"n": 4,
+"icon": 0
+},
+{
+"name": "Gladiator's Finale",
+"n": 1,
+"icon": 60
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "A Day Carved From Rising Winds",
+"icon": 0,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+9.9
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"EM",
+37.0
+],
+[
+"CRIT DMG",
+20.2
+]
+]
+},
+{
+"slot": "plume",
+"set": "A Day Carved From Rising Winds",
+"icon": 1,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+15.2
+],
+[
+"CRIT DMG",
+6.2
+],
+[
+"DEF%",
+13.9
+],
+[
+"CRIT Rate",
+6.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gladiator's Finale",
+"icon": 62,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+21.0
+],
+[
+"ATK",
+35.0
+],
+[
+"DEF",
+39.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "A Day Carved From Rising Winds",
+"icon": 3,
+"main": "Cryo DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.8
+],
+[
+"CRIT DMG",
+14.0
+],
+[
+"DEF%",
+5.1
+],
+[
+"EM",
+42.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "A Day Carved From Rising Winds",
+"icon": 4,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+10.9
+],
+[
+"EM",
+72.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"ATK%",
+5.3
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 19.0,
+"critDmg": 74.6,
+"cv": 112.6,
+"rolls": 43
+},
+{
+"name": "Sandrone",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "A Teaspoon of Transcendence",
+"weaponIcon": 0,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Disenchantment in Deep Shadow",
+"n": 3,
+"icon": 35
+},
+{
+"name": "Night of the Sky's Unveiling",
+"n": 1,
+"icon": 105
+},
+{
+"name": "Scroll of the Hero of Cinder City",
+"n": 1,
+"icon": 135
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Disenchantment in Deep Shadow",
+"icon": 35,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+39.0
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"HP%",
+5.3
+]
+]
+},
+{
+"slot": "plume",
+"set": "Disenchantment in Deep Shadow",
+"icon": 36,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"HP",
+538.0
+],
+[
+"EM",
+16.0
+],
+[
+"CRIT DMG",
+17.9
+]
+]
+},
+{
+"slot": "sands",
+"set": "Disenchantment in Deep Shadow",
+"icon": 37,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+54.0
+],
+[
+"HP%",
+11.7
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"CRIT Rate",
+10.5
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Night of the Sky's Unveiling",
+"icon": 108,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+18.2
+],
+[
+"HP",
+269.0
+],
+[
+"CRIT DMG",
+12.4
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Scroll of the Hero of Cinder City",
+"icon": 139,
+"main": "CRIT Rate",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+42.0
+],
+[
+"HP",
+568.0
+],
+[
+"HP%",
+11.7
+],
+[
+"DEF",
+42.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 23.3,
+"critDmg": 55.1,
+"cv": 101.7,
+"rolls": 41
+},
+{
+"name": "Alyosha",
+"level": 20,
+"ascension": 1,
+"constellation": 2,
+"auto": 1,
+"skill": 1,
+"burst": 1,
+"weapon": "Frostbreath",
+"weaponIcon": 38,
+"weaponLevel": 20,
+"weaponRefine": 1,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Noblesse Oblige",
+"n": 4,
+"icon": 115
+},
+{
+"name": "Silken Moon's Serenade",
+"n": 1,
+"icon": 145
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Noblesse Oblige",
+"icon": 115,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+23.0
+],
+[
+"CRIT DMG",
+20.2
+],
+[
+"ATK%",
+15.7
+],
+[
+"HP%",
+5.8
+]
+]
+},
+{
+"slot": "plume",
+"set": "Noblesse Oblige",
+"icon": 116,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+16.8
+],
+[
+"CRIT Rate",
+12.8
+],
+[
+"CRIT DMG",
+5.4
+],
+[
+"EM",
+16.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Noblesse Oblige",
+"icon": 117,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+29.0
+],
+[
+"HP",
+478.0
+],
+[
+"ER",
+11.7
+],
+[
+"CRIT DMG",
+14.8
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Noblesse Oblige",
+"icon": 118,
+"main": "Electro DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.8
+],
+[
+"DEF",
+42.0
+],
+[
+"EM",
+37.0
+],
+[
+"CRIT Rate",
+7.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Silken Moon's Serenade",
+"icon": 149,
+"main": "ATK%",
+"level": 0,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+23.0
+],
+[
+"CRIT Rate",
+3.9
+],
+[
+"CRIT DMG",
+5.4
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 23.7,
+"critDmg": 60.6,
+"cv": 108.0,
+"rolls": 36
+},
+{
+"name": "Odette",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Silver Light",
+"weaponIcon": 74,
+"weaponLevel": 90,
+"weaponRefine": 5,
+"weaponRarity": 4,
+"sets": [
+{
+"name": "Heart of the Furnace",
+"n": 5,
+"icon": 75
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Heart of the Furnace",
+"icon": 75,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+11.7
+],
+[
+"ER",
+11.7
+],
+[
+"CRIT DMG",
+7.8
+],
+[
+"CRIT Rate",
+10.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Heart of the Furnace",
+"icon": 76,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+37.0
+],
+[
+"CRIT Rate",
+5.8
+],
+[
+"ER",
+11.0
+],
+[
+"CRIT DMG",
+14.8
+]
+]
+},
+{
+"slot": "sands",
+"set": "Heart of the Furnace",
+"icon": 77,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"EM",
+35.0
+],
+[
+"ER",
+11.0
+],
+[
+"ATK",
+35.0
+],
+[
+"DEF",
+60.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Heart of the Furnace",
+"icon": 78,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP",
+478.0
+],
+[
+"CRIT DMG",
+19.4
+],
+[
+"CRIT Rate",
+6.2
+],
+[
+"ATK",
+39.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Heart of the Furnace",
+"icon": 79,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+35.0
+],
+[
+"HP",
+538.0
+],
+[
+"ER",
+18.1
+],
+[
+"CRIT Rate",
+3.9
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 26.0,
+"critDmg": 42.0,
+"cv": 94.0,
+"rolls": 42
+},
+{
+"name": "Vodyanitsa",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 6,
+"skill": 9,
+"burst": 9,
+"weapon": "Hymn of the Maelstrom",
+"weaponIcon": 42,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Tenacity of the Millelith",
+"n": 4,
+"icon": 155
+},
+{
+"name": "Emblem of Severed Fate",
+"n": 1,
+"icon": 40
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Tenacity of the Millelith",
+"icon": 155,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+9.3
+],
+[
+"CRIT Rate",
+3.5
+],
+[
+"CRIT DMG",
+21.0
+],
+[
+"EM",
+61.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Tenacity of the Millelith",
+"icon": 156,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+9.3
+],
+[
+"CRIT DMG",
+11.7
+],
+[
+"HP",
+239.0
+],
+[
+"HP%",
+8.7
+]
+]
+},
+{
+"slot": "sands",
+"set": "Tenacity of the Millelith",
+"icon": 157,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF",
+53.0
+],
+[
+"EM",
+42.0
+],
+[
+"HP",
+269.0
+],
+[
+"ER",
+10.4
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Emblem of Severed Fate",
+"icon": 43,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+14.8
+],
+[
+"ATK%",
+4.1
+],
+[
+"CRIT Rate",
+9.3
+],
+[
+"HP",
+508.0
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Tenacity of the Millelith",
+"icon": 159,
+"main": "HP%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT DMG",
+19.4
+],
+[
+"ER",
+17.5
+],
+[
+"DEF",
+37.0
+],
+[
+"HP",
+269.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 22.1,
+"critDmg": 66.9,
+"cv": 111.1,
+"rolls": 42
+},
+{
+"name": "Valeriy",
+"level": 90,
+"ascension": 6,
+"constellation": 2,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Aquila Favonia",
+"weaponIcon": 9,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Heart of the Furnace",
+"n": 4,
+"icon": 75
+},
+{
+"name": "Night of the Sky's Unveiling",
+"n": 1,
+"icon": 105
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Heart of the Furnace",
+"icon": 75,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+10.5
+],
+[
+"ATK",
+51.0
+],
+[
+"ER",
+11.0
+],
+[
+"HP%",
+4.1
+]
+]
+},
+{
+"slot": "plume",
+"set": "Heart of the Furnace",
+"icon": 76,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK%",
+11.7
+],
+[
+"ER",
+6.5
+],
+[
+"EM",
+56.0
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+},
+{
+"slot": "sands",
+"set": "Night of the Sky's Unveiling",
+"icon": 107,
+"main": "ER",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+10.1
+],
+[
+"HP",
+538.0
+],
+[
+"CRIT DMG",
+13.2
+],
+[
+"ATK",
+14.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Heart of the Furnace",
+"icon": 78,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+54.0
+],
+[
+"EM",
+23.0
+],
+[
+"CRIT Rate",
+7.4
+],
+[
+"ER",
+12.3
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Heart of the Furnace",
+"icon": 79,
+"main": "ATK%",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ATK",
+14.0
+],
+[
+"ER",
+16.2
+],
+[
+"CRIT Rate",
+6.6
+],
+[
+"CRIT DMG",
+13.2
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 24.1,
+"critDmg": 39.6,
+"cv": 87.8,
+"rolls": 40
+},
+{
+"name": "Mitya",
+"level": 90,
+"ascension": 6,
+"constellation": 0,
+"auto": 9,
+"skill": 9,
+"burst": 9,
+"weapon": "Starsealed Edict",
+"weaponIcon": 83,
+"weaponLevel": 90,
+"weaponRefine": 1,
+"weaponRarity": 5,
+"sets": [
+{
+"name": "Gilded Dreams",
+"n": 2,
+"icon": 55
+},
+{
+"name": "Wanderer's Troupe",
+"n": 2,
+"icon": 185
+},
+{
+"name": "Aubade of Morningstar and Moon",
+"n": 1,
+"icon": 5
+}
+],
+"arts": [
+{
+"slot": "flower",
+"set": "Gilded Dreams",
+"icon": 55,
+"main": "HP",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"HP%",
+19.8
+],
+[
+"EM",
+19.0
+],
+[
+"CRIT Rate",
+10.5
+],
+[
+"CRIT DMG",
+7.0
+]
+]
+},
+{
+"slot": "plume",
+"set": "Wanderer's Troupe",
+"icon": 186,
+"main": "ATK",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+5.8
+],
+[
+"CRIT DMG",
+27.2
+],
+[
+"EM",
+16.0
+],
+[
+"DEF",
+46.0
+]
+]
+},
+{
+"slot": "sands",
+"set": "Gilded Dreams",
+"icon": 57,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"CRIT Rate",
+6.6
+],
+[
+"HP%",
+11.1
+],
+[
+"DEF",
+65.0
+],
+[
+"ER",
+11.0
+]
+]
+},
+{
+"slot": "goblet",
+"set": "Aubade of Morningstar and Moon",
+"icon": 8,
+"main": "EM",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"DEF%",
+19.0
+],
+[
+"CRIT DMG",
+17.9
+],
+[
+"HP",
+269.0
+],
+[
+"CRIT Rate",
+3.1
+]
+]
+},
+{
+"slot": "circlet",
+"set": "Wanderer's Troupe",
+"icon": 189,
+"main": "CRIT DMG",
+"level": 20,
+"rarity": 5,
+"subs": [
+[
+"ER",
+18.1
+],
+[
+"ATK",
+19.0
+],
+[
+"DEF%",
+5.8
+],
+[
+"EM",
+61.0
+]
+]
+}
+],
+"pieces": 5,
+"critRate": 26.0,
+"critDmg": 52.1,
+"cv": 104.1,
+"rolls": 43
+}
+]
