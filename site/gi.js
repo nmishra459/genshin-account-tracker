@@ -83,7 +83,23 @@ function lay() {
   if (!LAY || sig !== LSIG) { LSIG = sig; LAY = savedLayout() || baseLayout(); }
   return LAY;
 }
-const saveLay = () => { try { localStorage.setItem(LKEY, JSON.stringify(LAY)); } catch (e) { /* storage may be blocked */ } };
+const undoStack = [], redoStack = [];
+const notifyLayout = () => root.dispatchEvent(new CustomEvent('gi:layout', {detail: JSON.parse(JSON.stringify(LAY))}));
+const saveLay = () => { try { localStorage.setItem(LKEY, JSON.stringify(LAY)); } catch (e) { /* storage may be blocked */ } notifyLayout(); };
+function historyStep(from, to) {
+  if (!lay() || !from.length) return;
+  to.push(JSON.stringify(LAY)); LAY = JSON.parse(from.pop()); saveLay(); redrawLineups(); updateHistory();
+}
+function updateHistory() {
+  const u = root.querySelector('[data-undo-layout]'), r = root.querySelector('[data-redo-layout]');
+  if (u) u.disabled = !undoStack.length; if (r) r.disabled = !redoStack.length;
+}
+const toolbar = document.createElement('div'); toolbar.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:12px 0';
+for (const [label, attr, action] of [['Undo','undo-layout',()=>historyStep(undoStack,redoStack)],['Redo','redo-layout',()=>historyStep(redoStack,undoStack)],['Export lineups','export-layout',()=>{if(!lay())return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(LAY,null,2)],{type:'application/json'}));a.download='genshin-lineups.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}]]) {
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('data-'+attr,'');b.addEventListener('click',action);toolbar.append(b);
+}
+const boardEl=root.querySelector('#board');if(boardEl)boardEl.before(toolbar);updateHistory();
+root.addEventListener('keydown',e=>{if(!e.target.closest('#teams')||e.target.matches('input,textarea,[contenteditable]')||!(e.ctrlKey||e.metaKey))return;if(e.key.toLowerCase()==='z'){e.preventDefault();e.shiftKey?historyStep(redoStack,undoStack):historyStep(undoStack,redoStack)}else if(e.key.toLowerCase()==='y'){e.preventDefault();historyStep(redoStack,undoStack)}});
 const layEdited = () => { try { return localStorage.getItem(LKEY) != null; } catch (e) { return false; } };
 const blkOf = (team) => (LAY ? LAY.blocks.find((b) => String(b.team) === String(team)) : null);
 function blocksOf() {
@@ -656,7 +672,7 @@ function flip(edit) {
   const faces = () => [...root.querySelectorAll('#teams .gi-face[data-who]')];
   const keyer = () => { const c = {}; return (f) => { const sc = f.closest('#board,#bench,#pool,#squad-map'), k = (sc ? sc.id : '') + ':' + f.dataset.who; c[k] = (c[k] || 0) + 1; return k + '#' + c[k]; }; };
   const first = new Map(); let kf = keyer(); faces().forEach((f) => first.set(kf(f), f.getBoundingClientRect()));
-  const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; redrawLineups();
+  lay(); const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); notifyLayout(); redrawLineups();
   if (!motion) return;
   kf = keyer();
   faces().forEach((f) => {
