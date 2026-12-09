@@ -1,0 +1,20 @@
+name: Tracker quality
+on:
+  push:
+    branches: ['feature/**', main]
+  pull_request:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/account-model.test.cjs
+      - run: node --check site/gi.js && node --check site/analytics.js
+      - run: npm install --no-save @playwright/test
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 > /tmp/tracker-server.log 2>&1 &
+          npx playwright test tests/browser.spec.cjs --reporter=line
