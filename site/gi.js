@@ -178,7 +178,7 @@ function face(r, cls, tag) {
   d.setAttribute('aria-label', `${r.name}, ${r.status}`);
   const p = document.createElement('i'); p.className = 'gi-pic';
   setPic(p, r.pic, true);
-  if(r.pic==null&&r.image){p.style.backgroundImage='none';const im=document.createElement('img');im.src=r.image;im.alt='';im.loading='lazy';im.referrerPolicy='no-referrer';im.style.cssText='width:100%;height:100%;object-fit:cover';im.addEventListener('error',()=>{im.remove();p.textContent=r.name.slice(0,1)},{once:true});p.append(im)}else if (r.pic == null) p.textContent = r.name.slice(0, 1);
+  if(r.pic==null&&r.image){p.style.backgroundImage='none';const im=document.createElement('img');im.src=r.image;im.alt='';im.loading='lazy';im.referrerPolicy='no-referrer';im.style.cssText='width:100%;height:100%;object-fit:cover';im.addEventListener('error',()=>{im.remove();p.textContent=r.name.slice(0,3);p.classList.add('gi-pic-fallback')},{once:true});p.append(im)}else if (r.pic == null) {p.textContent = r.name.slice(0, 3);p.classList.add('gi-pic-fallback')}
   d.append(p);
   return d;
 }
