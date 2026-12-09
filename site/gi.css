@@ -575,3 +575,19 @@
 .gi .inv-breakdown-row{display:grid;grid-template-columns:1fr auto;gap:3px 10px;margin:10px 0;font-size:12px}
 .gi .inv-breakdown-row .inv-track{grid-column:1/-1;margin:0}
 .gi .inv-breakdown-section h3{font-size:14px;margin:4px 0 12px}
+
+/* The board must not depend on a JS track count or per-card inline grid placement. */
+.gi .gi-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,390px),1fr));align-items:stretch;gap:14px}
+.gi .gi-board>.gi-team{grid-column:auto!important;min-width:0;width:100%;box-sizing:border-box}
+.gi .gi-team header{flex-wrap:wrap;align-items:center;gap:6px}
+.gi .gi-team h3{white-space:nowrap;flex:none}
+.gi .gi-team .els{flex-wrap:wrap;gap:4px}
+.gi .gi-team .els .gi-eico{width:20px;height:20px}
+.gi .gi-slots{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:stretch}
+.gi .gi-slot .nm{overflow-wrap:normal;word-break:normal;hyphens:none;font-size:11px;white-space:normal}
+.gi .gi-slot .mem{min-width:0}
+.gi .gi-slot .mem .gi-face{width:min(48px,100%);min-width:0}
+.gi .gi-slot.hub>.gi-face{width:min(62px,100%)}
+.gi .gi-slot .gi-face::before{display:none}
+.gi .gi-slot .gi-face .gi-pic{border-width:1.5px}
+@media(max-width:480px){.gi .gi-board{grid-template-columns:minmax(0,1fr)}.gi .gi-team{padding:10px 6px}.gi .gi-slots{gap:3px}.gi .gi-slot{padding:6px 2px}.gi .gi-slot .nm{font-size:10px;overflow-wrap:anywhere}.gi .gi-team .els .gi-eico{width:17px;height:17px}}
