@@ -21,5 +21,24 @@ controls(weapons,['Rarity','Level','Refinement','Name'],(out,q,sort)=>{const row
 const network=page('network','Team network');network.append(el('p','note','Connections represent shared squads in the original lineup data. Select a character to isolate their connections.'));
 const groups=new Map();teams.filter(t=>t.board==='Lineups').forEach(t=>{if(!groups.has(t.team))groups.set(t.team,[]);groups.get(t.team).push(t)});const links=new Map(), counts=new Map();groups.forEach(g=>{const hub=g.filter(t=>t.slot===1).map(t=>t.character);[2,3,4].forEach(slot=>{const names=[...new Set([...hub,...g.filter(t=>t.slot===slot).map(t=>t.character)])];if(names.length<2)return;names.forEach(n=>counts.set(n,(counts.get(n)||0)+1));names.forEach((a,i)=>names.slice(i+1).forEach(b=>{const key=JSON.stringify([a,b].sort());links.set(key,(links.get(key)||0)+1)}))})});
 const nodes=[...counts].map(([id,n])=>({id,n})), edges=[...links].map(([k,n])=>{const [source,target]=JSON.parse(k);return {source,target,n}});const svg=d3.select(network).append('svg').attr('viewBox','0 0 1000 700');const layer=svg.append('g');svg.call(d3.zoom().scaleExtent([.5,5]).on('zoom',e=>layer.attr('transform',e.transform)));const line=layer.selectAll('line').data(edges).join('line').attr('stroke','#8292aa').attr('stroke-opacity',.3).attr('stroke-width',d=>Math.sqrt(d.n));const node=layer.selectAll('g').data(nodes).join('g').attr('class','click');const colors={Pyro:'#db6760',Hydro:'#428bc9',Anemo:'#55bca4',Geo:'#c5a050',Electro:'#a68ac9',Dendro:'#86b65b',Cryo:'#8ecde0'};node.append('circle').attr('r',d=>8+Math.sqrt(d.n)*5).attr('fill',d=>colors[roster.find(r=>r.name===d.id)?.element]||'#999');node.append('text').text(d=>d.id).attr('y',d=>-12-Math.sqrt(d.n)*5).attr('text-anchor','middle').attr('font-size',10).attr('fill','currentColor');node.append('title').text(d=>d.id+' · '+d.n+' squads');let selected=null;node.on('click',(e,d)=>{selected=selected===d.id?null:d.id;const connected=new Set([selected]);edges.forEach(l=>{if(l.source.id===selected)connected.add(l.target.id);if(l.target.id===selected)connected.add(l.source.id)});node.attr('opacity',n=>!selected||connected.has(n.id)?1:.12);line.attr('stroke-opacity',l=>!selected||l.source.id===selected||l.target.id===selected?.7:.04)});const sim=d3.forceSimulation(nodes).force('link',d3.forceLink(edges).id(d=>d.id).distance(85)).force('charge',d3.forceManyBody().strength(-130)).force('center',d3.forceCenter(500,350)).force('collision',d3.forceCollide(d=>25+Math.sqrt(d.n)*5)).on('tick',()=>{line.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);node.attr('transform',d=>'translate('+d.x+','+d.y+')')});
+function refreshNetwork(layout) {
+  if (!layout || !Array.isArray(layout.blocks)) return;
+  const nextCounts=new Map(), nextLinks=new Map();
+  layout.blocks.forEach(b=>b.sq.forEach(q=>{
+    if(!q.length)return;
+    const names=[...new Set([b.hub,...q].filter(Boolean))];
+    names.forEach(n=>nextCounts.set(n,(nextCounts.get(n)||0)+1));
+    names.forEach((a,i)=>names.slice(i+1).forEach(b=>{const k=JSON.stringify([a,b].sort());nextLinks.set(k,(nextLinks.get(k)||0)+1)}));
+  }));
+  // Replace the original graph with a live, searchable relationship table until
+  // the graph renderer is refactored to support keyed node/link updates.
+  let live=network.querySelector('.live-network');
+  if(!live){live=el('div','live-network');network.append(live);}
+  live.replaceChildren(el('h2','','Current edited lineups'));
+  const out=el('div');live.append(out);
+  table(out,['Character','Squads','Shared teammates'],[...nextCounts].sort((a,b)=>b[1]-a[1]).map(([name,n])=>[name,n,[...nextLinks].filter(([k])=>JSON.parse(k).includes(name)).map(([k,v])=>JSON.parse(k).find(x=>x!==name)+' ('+v+')').join(', ')]));
+}
+root.addEventListener('gi:layout',e=>refreshNetwork(e.detail));
+try{refreshNetwork(JSON.parse(localStorage.getItem('gi-layout')))}catch(e){}
 const hash=location.hash.slice(1);if(['investment','artifacts','weapons','network'].includes(hash))root.querySelector('[data-tab="'+hash+'"]').click();
 })();
