@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><script src="account-model.js?v=20261208-2"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading" role="status">Loading account tracker…</div><script>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><link rel="icon" type="image/svg+xml" href="favicon.svg"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><script src="account-model.js?v=20261208-2"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading" role="status">Loading account tracker…</div><script>
 (async()=>{
  const files={roster:'roster4',teams:'teams4',builds:'builds'};
  const values={}, calculations={}, handlers={}, mounted=new WeakMap();
@@ -22,6 +22,6 @@
  document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'').replace(/<meta[^>]*>/gi,'');
  const script=document.createElement('script');script.textContent=rewrite(js);document.body.append(script);
  Object.keys(handlers).forEach(k=>dash.draw(k));
- await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js?v=20261208-2';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
+ await new Promise((resolve,reject)=>{const extra=document.createElement('script');extra.src='analytics.js?v=20261208-3';extra.onload=resolve;extra.onerror=reject;document.body.append(extra)});
 })().catch(e=>{console.error(e);const n=document.getElementById('loading')||document.createElement('p');n.textContent='Unable to load dashboard: '+(e.message||'script error');if(!n.isConnected)document.body.append(n)});
 </script></body></html>
