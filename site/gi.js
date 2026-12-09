@@ -131,6 +131,7 @@ function moveTo(who, src, dst, copy) {
   if (!who || !lay()) return false;
   if(dst.z==='sq'&&blkOf(dst.t)?.hub===who)return false;
   if(dst.z==='hub'&&blkOf(dst.t)?.sq.some((q,i)=>q.includes(who)&&!(src.z==='sq'&&String(src.t)===String(dst.t)&&src.i===i&&!copy)))return false;
+  if(dst.z==='hub'&&blkOf(dst.t)?.sq.some((q,i)=>q.length-(src.z==='sq'&&String(src.t)===String(dst.t)&&src.i===i&&!copy&&!blkOf(dst.t).hub?1:0)>3))return false;
   if (dst.at === 'face' && sameLoc(src, dst)) return false;
   const occ = dst.at === 'face' || dst.z === 'hub' ? nameAt(dst) : null;
   const list = dst.z === 'bench' ? LAY.bench : dst.z === 'sq' && blkOf(dst.t) ? blkOf(dst.t).sq[dst.i] : null;
@@ -665,7 +666,7 @@ function morph(prev,next){
   if(prev.tagName!==next.tagName)return next;
   for(const a of [...prev.attributes])if(!next.hasAttribute(a.name))prev.removeAttribute(a.name);
   for(const a of [...next.attributes])if(prev.getAttribute(a.name)!==a.value)prev.setAttribute(a.name,a.value);
-  if(!next.children.length){if(prev.textContent!==next.textContent)prev.textContent=next.textContent;return prev}
+  if(!next.children.length){if(prev.children.length||prev.textContent!==next.textContent)prev.textContent=next.textContent;return prev}
   const desired=[...next.children], old=new Map([...prev.children].map((n,i)=>[nestedKey(n,i),n]));
   let cursor=prev.firstElementChild;
   for(let i=0;i<desired.length;i++){const n=desired[i],k=nestedKey(n,i),p=old.get(k);let node=n;if(p){old.delete(k);node=morph(p,n);if(node!==p){if(cursor===p)cursor=p.nextElementSibling;p.remove()}}if(node!==cursor)prev.insertBefore(node,cursor);cursor=node.nextElementSibling}
@@ -698,7 +699,9 @@ function flip(edit) {
   const faces = () => [...root.querySelectorAll('#teams .gi-face[data-who]')];
   const keyer = () => { const c = {}; return (f) => { const sc = f.closest('#board,#bench,#pool,#squad-map'), k = (sc ? sc.id : '') + ':' + f.dataset.who; c[k] = (c[k] || 0) + 1; return k + '#' + c[k]; }; };
   const first = new Map(); let kf = keyer(); faces().forEach((f) => first.set(kf(f), f.getBoundingClientRect()));
-  if(!lay())return; const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); redrawLineups(); notifyLayout(); toggleReset();
+  if(!lay())return; const before = JSON.stringify(LAY), hadSaved=layEdited(); edit(); if (before === JSON.stringify(LAY)) return;
+  try{GIModel.validateLayout(LAY,ok('roster')||[])}catch(e){LAY=JSON.parse(before);try{if(hadSaved)localStorage.setItem(LKEY,before);else localStorage.removeItem(LKEY)}catch(err){}return;}
+  undoStack.push(before); if (undoStack.length > 100) undoStack.shift(); redoStack.length = 0; updateHistory(); redrawLineups(); notifyLayout(); toggleReset();
   if (!motion) return;
   kf = keyer();
   faces().forEach((f) => {
@@ -713,7 +716,8 @@ function flip(edit) {
 function swapFocus(team, seat) {
   if (!lay()) return;
   const [i, j] = seat.split('-').map(Number), b = blkOf(team); if (!b || !b.sq[i] || !b.sq[i][j]) return;
-  flip(() => { const m=b.sq[i][j], old=b.hub; if(old)b.sq[i][j]=old;else b.sq[i].splice(j,1); b.hub=m; b.sq=b.sq.map(q=>q.filter(n=>n!==m).slice(0,3));saveLay(); });
+  const candidate=b.sq[i][j];if(b.sq.some((q,k)=>q.filter(n=>n!==candidate).length+(k===i&&b.hub&&!q.includes(b.hub)?1:0)>3))return;
+  flip(() => { const m=b.sq[i][j], old=b.hub; if(old)b.sq[i][j]=old;else b.sq[i].splice(j,1); b.hub=m; b.sq=b.sq.map(q=>q.filter(n=>n!==m));saveLay(); });
 }
 function swapable(f, team, who) { f.removeAttribute('data-name'); f.dataset.swap = team; f.dataset.who = who; f.dataset.k = team + ':' + who; f.title = ''; }
 // Lineups board: each block is one shared character plus three squads of up to three.
