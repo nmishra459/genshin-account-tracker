@@ -512,31 +512,34 @@ dash.draw('side', (el) => {
   el.replaceChildren(...parts);
 });
 
-// ---------- most used per element ----------
+// ---------- elemental progression ----------
 dash.draw('champs', (el) => {
-  const st = settle(el, ['usage', 'byGroup', 'roster']);
-  if (st === 'error') return failNote(el, 'your teams');
+  const st = settle(el, ['roster', 'builds']);
+  if (st === 'error') return failNote(el, 'character progression');
   if (st !== 'ok') { el.replaceChildren(); return; }
-  const U = ok('usage'), names = byName(), G2 = ok('byGroup').filter((r) => r.dim === 'element');
-  const max = d3.max(U, (u) => u.score) || 1, go = fresh('champs', el);
-  el.replaceChildren(...ELS.map((e, ei) => {
-    const card = txt('article', 'gi-champ'); card.style.setProperty('--c', elc(e)); card.id = 'most-used-' + e.toLowerCase();
-    const g = G2.find((x) => x.group === e) || {built: 0, total: 0};
-    const hd = document.createElement('header'), ttl = txt('div');
-    const tot = txt('div', 'tot'); const where = 'dim=element&group=' + e;
-    tot.append(mark(txt('b', null, String(g.built)), 'byGroup', 'built', where), ' built of ', mark(txt('span', null, String(g.total)), 'byGroup', 'total', where));
-    ttl.append(txt('h3', null, e), tot); hd.append(eico(e), ttl);
-    const ol = document.createElement('ol');
-    U.filter((u) => u.element === e && u.score > 0).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 5).forEach((u) => {
-      const r = names.get(u.name); if (!r) return;
-      const li = document.createElement('li'); const f = face(r, 'sm'); const w = 'name=' + enc(u.name);
-      const pr = txt('span', 'pr'); pr.append(mark(txt('span', null, String(u.uses)), 'usage', 'uses', w), txt('small', null, u.uses === 1 ? ' squad' : ' squads'), ...(u.shared ? [txt('small', null, ' · '), mark(txt('span', null, String(u.shared)), 'usage', 'shared', w), txt('small', null, ' hub')] : []));
-      const bar = txt('div', 'gi-bar'); const b = txt('i', 'b'); growBar(b, (u.score / max * 100) + '%', go, ol.children.length); bar.append(b);
-      li.append(f, txt('span', 'nm', u.name), pr, bar); ol.append(li);
-    });
-    if (!ol.children.length) ol.append(txt('li', 'gi-empty', 'Not in any squad yet'));
-    card.append(hd, ol);
-    if (go) { card.style.setProperty('--i', ei * 2); card.classList.add('gi-in'); }
+  const R=ok('roster'), B=builds(), go=fresh('champs',el);
+  const byBuild=new Map(B.map(b=>[b.name,b]));
+  el.replaceChildren(...ELS.map((e,ei)=>{
+    const released=R.filter(r=>r.element===e&&(r.released||byBuild.has(r.name)));
+    const owned=released.filter(r=>byBuild.has(r.name)||r.status==='Built'||r.status==='Owned, not built');
+    const bs=owned.map(r=>byBuild.get(r.name)).filter(Boolean);
+    const total=released.length, n=owned.length;
+    const count=fn=>bs.filter(fn).length;
+    const crowns=bs.reduce((sum,b)=>sum+[b.auto,b.skill,b.burst].filter(v=>v>=10).length,0);
+    const cons=bs.reduce((sum,b)=>sum+(Number.isFinite(b.constellation)?b.constellation:0),0);
+    const card=txt('article','gi-champ gi-element-progress');card.style.setProperty('--c',elc(e));card.id='element-progress-'+e.toLowerCase();
+    const hd=document.createElement('header'),title=txt('div','ep-title');
+    title.append(txt('h3',null,e),txt('div','tot',n+' / '+total+' owned'));
+    hd.append(eico(e),title,txt('strong','ep-percent',total?Math.round(n/total*100)+'%':'–'));
+    const progress=(value,max,label)=>{const bar=txt('div','ep-track');bar.setAttribute('role','progressbar');bar.setAttribute('aria-label',label);bar.setAttribute('aria-valuemin','0');bar.setAttribute('aria-valuemax',String(max||1));bar.setAttribute('aria-valuenow',String(value));const fill=txt('i');growBar(fill,(max?value/max*100:0)+'%',go,ei);bar.append(fill);return bar};
+    const list=txt('div','ep-metrics');
+    for(const [label,value,max] of [['Level 90+',count(b=>b.level>=90),n],['Level 90 weapons',count(b=>b.weaponLevel>=90),n],['Full +20 loadouts',count(b=>b.arts.filter(a=>a.level===20).length===5),n]]){
+      const row=txt('div','ep-metric');row.append(txt('span',null,label),txt('b',null,value+' / '+max),progress(value,max,e+' '+label));list.append(row);
+    }
+    const footer=txt('div','ep-totals');
+    for(const [label,value] of [['Crowns',crowns],['Constellations',cons]]){const cell=txt('div');cell.append(txt('strong',null,String(value)),txt('span',null,label));footer.append(cell)}
+    card.append(hd,progress(n,total,e+' ownership'),list,footer);
+    if(go){card.style.setProperty('--i',ei*2);card.classList.add('gi-in')}
     return card;
   }));
 });
@@ -1139,6 +1142,6 @@ try { if (localStorage.getItem('gi-theme') === 'light') setTheme(true); } catch 
 let printed = null;
 window.addEventListener('beforeprint', () => { if (printed) return; printed = getPages().map((p) => p.hidden); getPages().forEach((p) => { p.hidden = false; }); });
 window.addEventListener('afterprint', () => { if (!printed) return; getPages().forEach((p, i) => { p.hidden = printed[i]; }); printed = null; });
-balance(root.querySelector('.gi-champs'), 250); root.querySelectorAll('.gi-wgal').forEach((g) => balance(g, 150));
+root.querySelectorAll('.gi-wgal').forEach((g) => balance(g, 150));
 balance(root.querySelector('.gi-bgal'), 300);
 })();
