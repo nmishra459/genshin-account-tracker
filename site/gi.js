@@ -487,7 +487,11 @@ const PCTS = new Set(['HP%', 'ATK%', 'DEF%', 'ER', 'CRIT Rate', 'CRIT DMG', 'Hea
 const fmtStat = (k, v) => (PCTS.has(k) || k.endsWith(' DMG')) ? v.toFixed(1) + '%' : String(Math.round(v));
 const shortMain = (m) => m.replace(/^(Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo|Physical) DMG$/, '$1');
 const SLOT_ORDER = ['flower', 'plume', 'sands', 'goblet', 'circlet'];
-const buildOf = (name) => (ok('builds') || []).find((b) => b.name === name);
+// the store hands nested lists over as JSON text, so parse them once per load
+const J = (v) => { if (typeof v !== 'string') return v || []; try { return JSON.parse(v); } catch (e) { return []; } };
+let bsrc = null, bnorm = [];
+function builds() { const s = ok('builds'); if (!s) return []; if (s !== bsrc) { bsrc = s; bnorm = s.map((b) => Object.assign({}, b, {arts: J(b.arts), sets: J(b.sets)})); bnorm.forEach((b) => b.arts.forEach((a) => { a.subs = J(a.subs); })); } return bnorm; }
+const buildOf = (name) => builds().find((b) => b.name === name);
 function artTitle(a) { return `${a.set} · ${a.main} +${a.level}\n` + a.subs.map(([k, v]) => `${k} ${fmtStat(k, v)}`).join('\n'); }
 function artIcon(a, px) { const i = sicon('r', a.icon, px); i.dataset.rar = a.rarity; i.title = artTitle(a); return i; }
 function weaponIcon(b, px) { const i = sicon('w', b.weaponIcon, px); i.dataset.rar = b.weaponRarity; return i; }
@@ -503,7 +507,7 @@ dash.draw('builds', (el) => {
   const st = settle(el, ['builds', 'roster']);
   if (st === 'error') return failNote(el, 'your builds');
   if (st !== 'ok') { el.replaceChildren(); return; }
-  const names = byName(), go = fresh('builds', el), all = ok('builds');
+  const names = byName(), go = fresh('builds', el), all = builds();
   let B = all.filter((b) => names.has(b.name));
   if (G.bel) B = B.filter((b) => names.get(b.name).element === G.bel);
   const by = {cv: (b) => b.cv, level: (b) => b.level * 10 + b.ascension, cons: (b) => b.constellation * 1000 + b.level}[G.bsort];
