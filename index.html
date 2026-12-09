@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Genshin Account Tracker</title><base href="./site/"><script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script><style>body{margin:0;background:#10131e;color:#e8eaf0;font-family:system-ui,sans-serif}#loading{padding:2rem}</style></head><body><div id="loading">Loading account tracker…</div><script>
+(async()=>{
+ const files={roster:'roster4',teams:'teams4',builds:'builds'};
+ const values={}, calculations={}, handlers={}, mounted=new WeakMap();
+ const get=async url=>{const r=await fetch(url);if(!r.ok)throw Error(url+' '+r.status);return r};
+ const assets={'4e7ee65dc8e329154501d8e3d125f7cc':'sprite256c.webp','2caba4da3e047f249d3d1a776bdb047f':'weapons.webp','d547e3e46f0cacee2d4eb33191a5ff33':'relics.webp'};
+ const rewrite=s=>s.replace(/\/_blob\/([a-f0-9]+)/g,(m,k)=>assets[k]?'../data/'+assets[k]:m);
+ await Promise.all(Object.entries(files).map(async ([k,v])=>{try{values[k]={status:'ok',data:await (await get('../data/'+v+'.json')).json()}}catch(e){values[k]={status:'error',error:e}}}));
+ window.dash={data(k){if(values[k])return values[k];const c=calculations[k];if(!c)return {status:'error'};const a=c.inputs.map(x=>this.data(x));if(a.some(x=>x.status!=='ok'))return {status:'error'};try{return {status:'ok',data:c.fn(...a.map(x=>x.data))}}catch(e){console.error(e);return {status:'error'}}},calc(k,c){calculations[k]=c},draw(k,h){if(h){handlers[k]=h;return}const f=handlers[k];if(!f)return;document.querySelectorAll('[data-draw="'+k+'"]').forEach(el=>{try{if(typeof f==='function')f(el);else{if(!mounted.has(el))mounted.set(el,f.mount(el));f.update(el,mounted.get(el))}}catch(e){console.error(k,e)}})},setLink(k){history.replaceState(null,'','#'+k)}};
+ const html=await (await get('index.html')).text();const css=rewrite(await (await get('gi.css')).text());const js=rewrite(await (await get('gi.js')).text());
+ const style=document.createElement('style');style.textContent=css;document.head.append(style);
+ document.getElementById('loading').outerHTML=html.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<link[^>]*>/gi,'');
+ const script=document.createElement('script');script.textContent=js;document.body.append(script);
+ Object.keys(handlers).forEach(k=>dash.draw(k));
+})().catch(e=>{console.error(e);const n=document.getElementById('loading');if(n)n.textContent='Unable to load dashboard: '+e.message});
+</script></body></html>
