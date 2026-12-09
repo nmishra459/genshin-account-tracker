@@ -23,8 +23,8 @@ test('bundled inventory, tabs, profiles and local import',async({page})=>{
  await expect(page.locator('#gi-cv')).toBeVisible({timeout:30000});
  await page.locator('#gi-cv [data-close="cv"]').first().click();
  await page.locator('[data-tab="account"]').click();
- await page.locator('#account input[type=file]').setInputFiles(path.join(process.cwd(),'data/account-inventory.json'));
- await page.waitForURL(/#account/);
+ await Promise.all([page.waitForEvent('load'),page.locator('#account input[type=file]').setInputFiles(path.join(process.cwd(),'data/account-inventory.json'))]);
+ await expect(page.locator('#account .metrics').first()).toContainText('2595',{timeout:30000});
  await expect.poll(async()=>page.evaluate(()=>JSON.parse(localStorage.getItem('gi-account-v1')||'null')?.snapshots?.length)).toBe(2);
  await expect(page.locator('#account')).toContainText('2595');
  expect(errors).toEqual([]);
