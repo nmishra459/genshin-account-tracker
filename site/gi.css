@@ -470,12 +470,12 @@
 
 /* ===== character cards: the framed rectangular portrait from the doc, flat colour behind, a second card peeking out ===== */
 .gi .gi-face{position:relative;aspect-ratio:3/4!important;height:auto!important;border-radius:7px;background:none;box-shadow:none;isolation:isolate;overflow:visible;--ec:color-mix(in srgb,var(--c) 62%,#1d2029);transition:transform .25s var(--ease),filter .25s,opacity .25s}
-.gi .gi-face::before{content:"";position:absolute;inset:0;border-radius:7px;background:#3b414d;transform:translate(9%,2.5%) rotate(4deg);z-index:-1}
-.gi .gi-face .gi-pic{position:absolute;inset:0;border-radius:7px;border:max(1.5px,.045em) solid #d9dde4;background-color:var(--ec);background-size:1500% auto;background-repeat:no-repeat;overflow:hidden;font-size:inherit}
+.gi .gi-face::before{content:"";position:absolute;inset:0;border-radius:7px;background:#2c313b;border:1px solid #4d5361;transform:translate(12%,3%) rotate(5deg);z-index:-1}
+.gi .gi-face .gi-pic{position:absolute;inset:0;border-radius:7px;border:var(--bz,2px) solid #d9dde4;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4);background-color:var(--ec);background-size:1600% auto;background-repeat:no-repeat;overflow:hidden;font-size:inherit}
 .gi .gi-face:hover,.gi .gi-face:focus-visible{transform:translateY(-3px) scale(1.04);box-shadow:none;outline:none}
 .gi .gi-face:hover .gi-pic,.gi .gi-face:focus-visible .gi-pic{border-color:#fff}
 .gi .gi-face[data-st="unbuilt"]{box-shadow:none;filter:saturate(.55)}
-.gi .gi-face[data-st="unbuilt"]::after{inset:-3px;border-radius:9px;border:1.5px dashed color-mix(in srgb,var(--c) 80%,#fff);content:"";position:absolute}
+.gi .gi-face::after{display:none!important}
 .gi .gi-face[data-st="missing"],.gi .gi-face[data-st="unlisted"]{filter:grayscale(.9) brightness(.75);opacity:.6;box-shadow:none}
 .gi .gi-face[data-st="upcoming"]{box-shadow:none;opacity:.85}
 .gi .gi-face[data-st="upcoming"] .gi-pic{display:grid;place-items:center;font-size:130%}
@@ -506,3 +506,32 @@
 .gi-slot.hub>.gi-face .gi-pic{border-color:var(--gold)}
 .gi.light .gi-face .gi-pic{border-color:#fff}
 .gi.light .gi-face::before{background:#9aa3b2}
+.gi-wcard .gi-face,.gi-cv-top .gi-face,.gi-spot-b .gi-face{--bz:3.5px}
+.gi-bc-hd .gi-face,.gi-tier .fs .gi-face,.gi-bench .gi-face,.gi-slot>.gi-face{--bz:2.5px}
+.gi-wcard .gi-face{margin-right:8px}
+
+/* ---- drag and drop lineups (flat colours only) ---- */
+.gi-sech{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.gi-sech h2{margin:0}
+.gi-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gi-hint{font-size:12px;color:var(--mut)}
+.gi-btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);cursor:pointer}
+.gi-btn:hover{background:rgba(255,255,255,.09)}
+.gi-btn[hidden]{display:none}
+.gi-pq{font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);min-width:200px}
+.gi-x{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--fg);font-size:16px;line-height:1;cursor:pointer}
+.gi-x:hover{background:rgba(255,255,255,.12)}
+.gi-face[data-zone]{cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.gi-face[data-zone] *{-webkit-user-drag:none}
+.gi-face.gi-lifted{opacity:.28}
+.gi-ghost{position:fixed!important;left:0;top:0;z-index:99999;pointer-events:none;margin:0!important;opacity:.95;box-shadow:0 12px 26px rgba(0,0,0,.55)!important;cursor:grabbing}
+.gi-dragging,.gi-dragging *{cursor:grabbing!important}
+.gi-dragging [data-drop]{outline:1.5px dashed rgba(255,255,255,.16);outline-offset:-2px}
+.gi-dragging .gi-face{transition:none!important}
+.gi-face.gi-over{outline:2px solid var(--gold);outline-offset:2px}
+[data-drop].gi-dz-over{outline:2px solid var(--gold)!important;outline-offset:-2px;background-color:rgba(255,255,255,.08)!important}
+.gi-slot.blank{opacity:1;min-height:70px;justify-content:center}
+.gi-slot.blank::before{width:min(44px,100%);aspect-ratio:3/4;border-radius:8px;border:1.5px dashed rgba(255,255,255,.2)}
+.gi-bench[data-drop]{min-height:72px;border-radius:12px}
+.gi-pool{max-height:360px;overflow:auto;padding:2px}
+.gi-bench .gi-empty{margin:auto 0}

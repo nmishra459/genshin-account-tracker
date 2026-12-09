@@ -56,7 +56,7 @@
   <section class="gi-page" id="teams" role="tabpanel" hidden>
     <header class="gi-hero"><div>
         <h1 class="gi-title">Lineups</h1>
-        <div class="gi-kfigs"><div class="gi-kfig"><b data-draw="num" data-source="summary" data-field="blocks" data-row="0">—</b><span>Blocks</span></div><div class="gi-kfig"><b data-draw="num" data-source="summary" data-field="squads" data-row="0">—</b><span>Squads</span></div><div class="gi-kfig"><b data-draw="num" data-source="summary" data-field="bench" data-row="0">—</b><span>Bench</span></div></div>
+        <div class="gi-kfigs"><div class="gi-kfig"><b data-draw="lstat" data-k="blocks" data-source="teams roster">—</b><span>Blocks</span></div><div class="gi-kfig"><b data-draw="lstat" data-k="squads" data-source="teams roster">—</b><span>Squads</span></div><div class="gi-kfig"><b data-draw="lstat" data-k="bench" data-source="teams roster">—</b><span>Bench</span></div></div>
     </div></header>
 
     <section class="gi-card gi-sec" id="squad-map">
@@ -65,13 +65,18 @@
     </section>
 
     <section class="gi-card gi-sec" id="board">
-      <h2>Lineups board</h2>
+      <div class="gi-sech"><h2>Lineups board</h2><div class="gi-tools"><span class="gi-hint">Drag anyone anywhere · hold Ctrl or Alt to copy</span><button type="button" class="gi-btn" data-addblk>+ Add block</button><button type="button" class="gi-btn" data-resetlay hidden>Reset layout</button></div></div>
             <div class="gi-board dash-skeleton" data-draw="board" data-source="teams roster"></div>
     </section>
 
-    <section class="gi-card gi-sec" id="bench">
+    <section class="gi-card gi-sec" id="bench" data-drop="bench">
       <h2>On the bench</h2>
       <div class="gi-bench dash-skeleton" data-draw="bench" data-source="roster teams"></div>
+    </section>
+
+    <section class="gi-card gi-sec" id="pool" data-drop="pool">
+      <div class="gi-sech"><h2>Not in a lineup</h2><div class="gi-tools"><input id="gi-pq" class="gi-pq" type="search" placeholder="Search characters" autocomplete="off" aria-label="Search characters"></div></div>
+      <div class="gi-bench gi-pool dash-skeleton" data-draw="pool" data-source="roster teams"></div>
     </section>
 
   </section>
