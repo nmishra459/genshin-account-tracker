@@ -79,7 +79,7 @@ function savedLayout() {
 }
 function lay() {
   const t = ok('teams'), r = ok('roster'); if (!t || !r) return null;
-  const sig = t.length + ':' + r.length + ':' + t.map((x) => x.character + x.team + x.slot).join('|').length;
+  const sig = JSON.stringify([t, r.map(x => x.name)]);
   if (!LAY || sig !== LSIG) { LSIG = sig; LAY = savedLayout() || baseLayout(); }
   return LAY;
 }
@@ -114,11 +114,15 @@ function moveTo(who, src, dst, copy) {
   const occ = dst.at === 'face' || dst.z === 'hub' ? nameAt(dst) : null;
   const list = dst.z === 'bench' ? LAY.bench : dst.z === 'sq' && blkOf(dst.t) ? blkOf(dst.t).sq[dst.i] : null;
   if (dst.z === 'pool') { if (!copy && src.z !== 'pool') dropAt(src); return true; }
-  if (occ === who && dst.z !== 'hub') return false;
+  if (occ === who) return false;
   if (occ != null && dst.z !== 'pool') {
     // dropped on someone: swap places (copy replaces them)
-    if (list && list.some((n, k) => n === who && k !== dst.j)) { if (!copy && src.z !== 'pool') { /* already in this list: swap within it */ } else return false; }
-    if (!copy && src.z !== 'pool') setAt(src, occ);
+    if (list && list.some((n, k) => n === who && k !== dst.j) && (copy || src.z !== dst.z || String(src.t) !== String(dst.t) || src.i !== dst.i)) return false;
+    if (!copy && src.z !== 'pool') {
+      const sourceList = src.z === 'bench' ? LAY.bench : src.z === 'sq' ? blkOf(src.t)?.sq[src.i] : null;
+      if (sourceList && sourceList.some((n, k) => n === occ && k !== src.j) && sourceList !== list) return false;
+      setAt(src, occ);
+    }
     setAt(dst, who); return true;
   }
   if (dst.z === 'hub') { setAt(dst, who); if (!copy && src.z !== 'pool') dropAt(src); return true; }
@@ -624,13 +628,35 @@ function buildDetail(b) {
 
 // ---------- teams ----------
 // Click a squad member to make them the block's centre; the old centre takes their seat.
+// Reconcile keyed children without detaching unchanged cards or replaying their animations.
+function reconcile(parent, desired, key) {
+  const old = new Map([...parent.children].map(n => [key(n), n]));
+  let cursor = parent.firstElementChild;
+  for (const next of desired) {
+    const id = key(next), prev = old.get(id);
+    let node = next;
+    if (prev && prev.dataset.renderSig === next.dataset.renderSig) {
+      node = prev;
+      if (next.dataset.j != null) node.dataset.j = next.dataset.j;
+    } else if (prev) {
+      if (cursor === prev) cursor = prev.nextElementSibling;
+      prev.remove();
+    }
+    old.delete(id);
+    if (node !== cursor) parent.insertBefore(node, cursor);
+    cursor = node.nextElementSibling;
+  }
+  old.forEach(n => n.remove());
+}
+const blockSig = bk => JSON.stringify([bk.shared?.name, bk.squads.map(q => q.map(p => p.name))]);
+const faceKey = n => n.dataset.who || 'empty';
 function redrawLineups() { ['trefoil', 'board', 'bench', 'pool', 'lstat'].forEach((n) => dash.draw(n)); }
 // Run an edit, redraw, then glide only the portraits whose position changed (nothing else flashes).
 function flip(edit) {
   const faces = () => [...root.querySelectorAll('#teams .gi-face[data-who]')];
   const keyer = () => { const c = {}; return (f) => { const sc = f.closest('#board,#bench,#pool,#squad-map'), k = (sc ? sc.id : '') + ':' + f.dataset.who; c[k] = (c[k] || 0) + 1; return k + '#' + c[k]; }; };
   const first = new Map(); let kf = keyer(); faces().forEach((f) => first.set(kf(f), f.getBoundingClientRect()));
-  edit(); redrawLineups();
+  const before = JSON.stringify(LAY); edit(); if (before === JSON.stringify(LAY)) return; redrawLineups();
   if (!motion) return;
   kf = keyer();
   faces().forEach((f) => {
@@ -658,8 +684,8 @@ dash.draw('board', (el) => {
   if (st === 'error') return failNote(el, 'your teams');
   if (st !== 'ok') { el.replaceChildren(); return; }
   const go = fresh('board', el);
-  el.replaceChildren(...blocksOf().map((bk) => {
-    const card = txt('article', 'gi-team'); card.id = `block-${bk.team}`;
+  reconcile(el, blocksOf().map((bk) => {
+    const card = txt('article', 'gi-team'); card.id = `block-${bk.team}`; card.dataset.renderSig = blockSig(bk);
     card.style.setProperty('--c', elc(bk.shared && bk.shared.element));
     const hd = document.createElement('header'), els = txt('div', 'els');
     [...new Set([bk.shared, ...bk.squads.flat()].filter(Boolean).map((p) => p.element))].forEach((e) => els.append(eico(e)));
@@ -682,8 +708,8 @@ dash.draw('board', (el) => {
     });
     card.append(hd, grid);
     return card;
-  }));
-  stagger([...el.children], go);
+  }), n => n.id);
+  if (go) stagger([...el.children], true);
 });
 
 // Squad map: every block as a trefoil. The shared character sits in the middle; each squad is a petal around it.
@@ -722,7 +748,7 @@ dash.draw('trefoil', {
     const PETAL = [-90, 30, 150], CX = 50, CY = 50, DIST = 31, MR = 9.8, HUB = 19, MEM = 10.6;
     const rad = (d) => d * Math.PI / 180, ns = 'http://www.w3.org/2000/svg';
     const cards = blocksOf().map((bk, bi) => {
-      const card = txt('article', 'gi-tc'); card.style.setProperty('--c', elc(bk.shared && bk.shared.element)); card.dataset.blk = bk.team;
+      const card = txt('article', 'gi-tc'); card.style.setProperty('--c', elc(bk.shared && bk.shared.element)); card.dataset.blk = bk.team; card.dataset.renderSig = blockSig(bk);
       const stage = txt('div', 'gi-tstage');
       const svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', '0 0 100 100'); svg.setAttribute('aria-hidden', 'true');
       const place = (p, x, y, w, cls, extra) => {
@@ -759,7 +785,7 @@ dash.draw('trefoil', {
       if (go) { card.style.setProperty('--i', bi); card.classList.add('gi-tgo'); }
       return card;
     });
-    m.grid.replaceChildren(...cards);
+    reconcile(m.grid, cards, n => n.dataset.blk);
   }
 });
 
@@ -770,7 +796,7 @@ dash.draw('bench', (el) => {
   zoneAttrs(el, {z: 'bench'});
   const nm = byName(), L = lay();
   const fs = L.bench.map((n, j) => nm.get(n) && pface(nm.get(n), null, {z: 'bench', j})).filter(Boolean); stagger(fs, fresh('bench', el));
-  el.replaceChildren(...(fs.length ? fs : [txt('p', 'gi-empty', 'Nobody is on the bench. Drag someone here.')]));
+  reconcile(el, fs.length ? fs : [txt('p', 'gi-empty', 'Nobody is on the bench. Drag someone here.')], faceKey);
 });
 // Everyone you own who is not in any lineup or on the bench.
 dash.draw('pool', (el) => {
@@ -779,9 +805,10 @@ dash.draw('pool', (el) => {
   if (st !== 'ok') { el.replaceChildren(); return; }
   zoneAttrs(el, {z: 'pool'});
   const used = placedSet(), q = (G.pq || '').trim().toLowerCase();
-  const R = ok('roster').filter((r) => !["Don't have", 'Upcoming'].includes(r.status) && !used.has(r.name) && (!q || r.name.toLowerCase().includes(q))).sort(sortChars);
-  stagger(R.map((r) => pface(r, null, {z: 'pool'})), false);
-  el.replaceChildren(...(R.length ? R.map((r) => pface(r, null, {z: 'pool'})) : [txt('p', 'gi-empty', q ? 'Nobody matches.' : 'Everyone you own is in a lineup or on the bench.')]));
+  const R = ok('roster').filter((r) => ['Built', 'Owned, not built'].includes(r.status) && !used.has(r.name) && (!q || r.name.toLowerCase().includes(q))).sort(sortChars);
+  const nodes = R.length ? R.map(r => pface(r, null, {z: 'pool'})) : [txt('p', 'gi-empty', q ? 'Nobody matches.' : 'Everyone you own is in a lineup or on the bench.')];
+  nodes.forEach(n => { n.dataset.renderSig = n.dataset.who || n.textContent; });
+  reconcile(el, nodes, faceKey);
 });
 dash.draw('lstat', (el) => {
   const st = settle(el, ['roster', 'teams']); if (st !== 'ok') return;
@@ -830,7 +857,7 @@ function onDragMove(e) {
 }
 function onDragUp(e) {
   if (!drag) return;
-  const live = drag.live, t = drag.t, who = drag.src.dataset.who, src = locOf(drag.src), copy = e.ctrlKey || e.altKey || e.metaKey;
+  const live = drag.live, t = targetAt(e.clientX, e.clientY), who = drag.src.dataset.who, src = locOf(drag.src), copy = e.ctrlKey || e.altKey || e.metaKey;
   endDrag();
   if (live && t) flip(() => { if (moveTo(who, src, t.loc, copy)) saveLay(); });
   if (live) setTimeout(() => { dragged = 0; }, 0);
