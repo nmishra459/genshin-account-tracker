@@ -977,12 +977,13 @@ dash.draw('cardview', (el) => {
   fact('Released', r.released ? d3.utcFormat('%b %-d, %Y')(new Date(r.released)) : 'Not yet');
   const chip = txt('span', 'gi-chip', r.status); chip.style.setProperty('--t', stOf(r.status).c);
   fact('Status', chip); fact('Teams', String(blocksOf().reduce((n,b)=>n+b.squads.filter(q=>q.length&&(b.shared?.name===r.name||q.some(m=>m.name===r.name))).length,0)));
-  const parts = [x, top, dl];
+  const parts = [x, top, dl]; let lc = parts.length;
   const bld = buildOf(r.name); if (bld) {
     const facts=txt('dl','gi-facts');for(const [label,val] of [['Level',bld.level],['Ascension',bld.ascension],['Constellation',bld.constellation],['Normal',bld.auto],['Skill',bld.skill],['Burst',bld.burst],['Artifact CV',bld.cv]]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,val??'–'));facts.append(item)}
-    parts.push(txt('h4', null, 'Character investment'),facts,txt('p','gi-note','Talent levels are exported base levels. CV is from artifact substats, not total character stats.'),txt('h4', null, 'Equipment'),buildDetail(bld));
-    const base=bld.baseStats;if(base&&Object.values(base).some(Number.isFinite)){const bd=txt('dl','gi-facts');for(const [label,key] of [['Base HP','hp'],['Character base ATK','attack'],['Base DEF','defense'],['Weapon base ATK','weaponAttack'],['Combined base ATK','totalBaseAttack']]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,Number.isFinite(base[key])?Math.round(base[key]):'–'));bd.append(item)}parts.push(txt('h4',null,'Base growth stats'),bd,txt('p','gi-note','From sourced growth curves and exported level/ascension; excludes artifact stats, ascension secondary stats, set effects and buffs.'));}
-    const sums=new Map();for(const a of bld.arts)for(const [key,value] of a.subs)sums.set(key,(sums.get(key)||0)+value);if(sums.size){const sd=txt('dl','gi-facts');for(const [key,value] of sums){const item=txt('div');item.append(txt('dt',null,key),txt('dd',null,fmtStat(key,value)));sd.append(item)}parts.push(txt('h4',null,'Artifact substat contributions'),sd,txt('p','gi-note','Excludes main stats, character/weapon base stats, ascension bonuses, set effects and buffs.'));}
+    const ih = txt('h4', null, 'Character investment'); ih.title = 'Talent levels are exported base levels. CV is from artifact substats, not total character stats.'; parts.push(ih, facts); lc = parts.length;
+    parts.push(txt('h4', null, 'Equipment'), buildDetail(bld));
+    const base=bld.baseStats;if(base&&Object.values(base).some(Number.isFinite)){const bd=txt('dl','gi-facts');for(const [label,key] of [['Base HP','hp'],['Character base ATK','attack'],['Base DEF','defense'],['Weapon base ATK','weaponAttack'],['Combined base ATK','totalBaseAttack']]){const item=txt('div');item.append(txt('dt',null,label),txt('dd',null,Number.isFinite(base[key])?Math.round(base[key]):'–'));bd.append(item)}{const h=txt('h4',null,'Base growth stats');h.title='From sourced growth curves and exported level/ascension; excludes artifact stats, ascension secondary stats, set effects and buffs.';parts.push(h,bd);}}
+    const sums=new Map();for(const a of bld.arts)for(const [key,value] of a.subs)sums.set(key,(sums.get(key)||0)+value);if(sums.size){const sd=txt('dl','gi-facts');for(const [key,value] of sums){const item=txt('div');item.append(txt('dt',null,key),txt('dd',null,fmtStat(key,value)));sd.append(item)}{const h=txt('h4',null,'Artifact substat contributions');h.title='Excludes main stats, character/weapon base stats, ascension bonuses, set effects and buffs.';parts.push(h,sd);}}
   }
   const share=txt('button','gi-action','Copy profile link');share.type='button';share.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);share.textContent='Copied'}catch(e){share.textContent='Copy URL from address bar'}});parts.push(share);
   const benched = (lay()?.bench || []).includes(r.name);
@@ -998,7 +999,9 @@ dash.draw('cardview', (el) => {
     });
     parts.push(list);
   } else if (!benched) parts.push(txt('p', 'gi-note', 'Not in any of your lineup squads yet.'));
-  el.replaceChildren(...parts);
+  const left = txt('div', 'gi-cv-l'), right = txt('div', 'gi-cv-r');
+  left.append(...parts.slice(1, lc)); right.append(...parts.slice(lc));
+  el.replaceChildren(x, left, right);
   x.focus({preventScroll: true});
 });
 

@@ -613,3 +613,13 @@
 .gi .ep-totals span{font-size:11px;color:var(--mut)}
 @media(max-width:600px){.gi .gi-champs{gap:8px}.gi .gi-element-progress{flex-basis:155px;max-width:none;padding:10px;gap:10px}.gi .gi-element-progress header .gi-eico{width:22px;height:22px}.gi .gi-element-progress h3{font-size:15px}.gi .ep-percent{font-size:16px}.gi .ep-metric{font-size:11px}.gi .ep-totals strong{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.gi .ep-track i{transition:none}}
+
+/* character card: two columns so it stays short */
+.gi .gi-cv-card{width:min(880px,calc(100% - 24px));display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);column-gap:24px;align-items:start}
+.gi .gi-cv-l,.gi .gi-cv-r{min-width:0}
+.gi .gi-cv-r>h4:first-child{margin-top:0}
+.gi .gi-cv-r .gi-facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gi .gi-cv-l .gi-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gi .gi-cv-card .gi-facts{gap:6px}.gi .gi-cv-card .gi-facts div{padding:6px 8px}
+.gi .gi-cv-r .gi-action{margin-top:14px}
+@media(max-width:760px){.gi .gi-cv-card{grid-template-columns:minmax(0,1fr)}.gi .gi-cv-r .gi-facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
