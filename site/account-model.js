@@ -5,7 +5,7 @@ const slots=['flower','plume','sands','goblet','circlet'];
 const stat={hp:'HP',hp_:'HP%',atk:'ATK',atk_:'ATK%',def:'DEF',def_:'DEF%',eleMas:'EM',enerRech_:'ER',critRate_:'CRIT Rate',critDMG_:'CRIT DMG',heal_:'Healing'};
 const canon=s=>String(s||'').normalize('NFKD').replace(/[^a-z0-9]/gi,'').toLowerCase();
 const human=s=>String(s||'').replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([A-Z])([A-Z][a-z])/g,'$1 $2');
-const label=s=>stat[s]||human(s.replace(/_$/,'%'));
+const label=s=>stat[s]||(/_dmg_$/.test(s)?human(s.slice(0,-5)).replace(/^./,c=>c.toUpperCase())+' DMG':human(s.replace(/_$/,'%')));
 const round=v=>Math.round(v*10)/10;
 const cv=a=>round(a.subs.reduce((n,[k,v])=>n+(k==='CRIT Rate'?2*v:k==='CRIT DMG'?v:0),0));
 function normalize(raw,roster=[],oldBuilds=[]){
@@ -32,12 +32,12 @@ function normalize(raw,roster=[],oldBuilds=[]){
   const warnings=[];const seen=new Set();for(const w of weapons)if(w.ownerKey){if(seen.has(w.ownerKey))warnings.push('Multiple weapons assigned to '+w.ownerKey);seen.add(w.ownerKey)}seen.clear();for(const a of artifacts)if(a.ownerKey){const k=a.ownerKey+':'+a.slot;if(seen.has(k))warnings.push('Duplicate artifact slot '+k);seen.add(k)}
   return {characters:chars,weapons,artifacts,builds,warnings};
 }
-function snapshot(model,at=new Date().toISOString()){return {at,characters:model.characters.map(c=>({...c})),weapons:model.weapons.length,artifacts:model.artifacts.length,level90:model.characters.filter(c=>c.level>=90).length,crowns:model.characters.reduce((n,c)=>n+[c.auto,c.skill,c.burst].filter(v=>v>=10).length,0),equippedCV:round(model.builds.reduce((n,c)=>n+c.cv,0)),builds:model.builds.map(b=>({key:b.key,name:b.name,weapon:b.weapon,weaponLevel:b.weaponLevel,weaponRefine:b.weaponRefine,cv:b.cv,pieces:b.pieces}))}}
+function snapshot(model,at=new Date().toISOString()){return {at,characters:model.characters.map(c=>({...c})),weapons:model.weapons.length,artifacts:model.artifacts.length,level90:model.characters.filter(c=>c.level>=90).length,crowns:model.characters.reduce((n,c)=>n+[c.auto,c.skill,c.burst].filter(v=>v>=10).length,0),equippedCV:round(model.builds.reduce((n,c)=>n+c.cv,0)),builds:model.builds.map(b=>({key:b.key,name:b.name,weapon:b.weapon,weaponLevel:b.weaponLevel,weaponRefine:b.weaponRefine,cv:b.cv,pieces:b.pieces,artifactFingerprint:JSON.stringify(b.arts.map(a=>[a.slot,a.key,a.level,a.rarity,a.mainKey,a.subs]))}))}}
 function relationships(layout){
  const counts=new Map(),edges=new Map();
  for(const b of layout?.blocks||[])for(const q of b.sq||[]){if(!q.length)continue;const ns=[...new Set([b.hub,...q].filter(Boolean))];for(const n of ns)counts.set(n,(counts.get(n)||0)+1);ns.forEach((a,i)=>ns.slice(i+1).forEach(b=>{const k=JSON.stringify([a,b].sort());edges.set(k,(edges.get(k)||0)+1)}))}
  return {nodes:[...counts].map(([id,n])=>({id,n})),edges:[...edges].map(([k,n])=>{const [source,target]=JSON.parse(k);return {source,target,n}})};
 }
-function validateLayout(v,roster){const allowed=new Set(roster.filter(r=>['Built','Owned, not built'].includes(r.status)).map(r=>r.name));const valid=n=>typeof n==='string'&&allowed.has(n);if(!v||!Array.isArray(v.blocks)||!Array.isArray(v.bench)||v.blocks.length>200||v.bench.length>allowed.size||!v.bench.every(valid)||new Set(v.bench).size!==v.bench.length)throw Error('Invalid lineup or bench');const ids=new Set();for(const b of v.blocks){if(!b||!Number.isSafeInteger(b.team)||b.team<1||ids.has(b.team)||!(b.hub===null||valid(b.hub))||!Array.isArray(b.sq)||b.sq.length!==3||b.sq.some(q=>!Array.isArray(q)||q.length>4||!q.every(valid)||new Set(q).size!==q.length||q.includes(b.hub)))throw Error('Invalid block or unknown/unowned character');ids.add(b.team)}return JSON.parse(JSON.stringify(v))}
+function validateLayout(v,roster){const allowed=new Set(roster.map(r=>r.name));const valid=n=>typeof n==='string'&&allowed.has(n);if(!v||!Array.isArray(v.blocks)||!Array.isArray(v.bench)||v.blocks.length>200||v.bench.length>allowed.size||!v.bench.every(valid)||new Set(v.bench).size!==v.bench.length)throw Error('Invalid lineup or bench');const ids=new Set();for(const b of v.blocks){if(!b||!Number.isSafeInteger(b.team)||b.team<1||ids.has(b.team)||!(b.hub===null||valid(b.hub))||!Array.isArray(b.sq)||b.sq.length!==3||b.sq.some(q=>!Array.isArray(q)||q.length>(b.hub?3:4)||!q.every(valid)||new Set(q).size!==q.length||q.includes(b.hub)))throw Error('Invalid block or unknown character');ids.add(b.team)}return JSON.parse(JSON.stringify(v))}
 const api={normalize,snapshot,relationships,validateLayout,canon,human,cv};if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.GIModel=api;
 })(globalThis);
