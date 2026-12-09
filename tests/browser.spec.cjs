@@ -72,3 +72,21 @@ test('visual polish controls and investment views',async({page})=>{
  await expect(page.locator('#network .gi-network-face').first()).toBeVisible();
  await expect(page.locator('#network .net-node').first()).toBeVisible();
 });
+
+test('graph character picker searches, selects and closes with keyboard',async({page})=>{
+ await page.goto('http://127.0.0.1:8765/#network');
+ const picker=page.getByRole('button',{name:'Focus character'});
+ await expect(picker).toBeVisible({timeout:30000});
+ await picker.click();
+ const search=page.getByRole('searchbox',{name:'Find graph character'});
+ await expect(search).toBeFocused();
+ await search.fill('Albedo');
+ await expect(page.locator('.net-picker-option')).toHaveCount(1);
+ await search.press('Enter');
+ await expect(picker).toContainText('Albedo');
+ await expect(page.locator('#net-character-picker')).toBeHidden();
+ await picker.click();
+ await search.press('Escape');
+ await expect(picker).toBeFocused();
+ await expect(page.locator('#net-character-picker')).toBeHidden();
+});
