@@ -591,3 +591,25 @@
 .gi .gi-slot .gi-face::before{display:none}
 .gi .gi-slot .gi-face .gi-pic{border-width:1.5px}
 @media(max-width:480px){.gi .gi-board{grid-template-columns:minmax(0,1fr)}.gi .gi-team{padding:10px 6px}.gi .gi-slots{gap:3px}.gi .gi-slot{padding:6px 2px}.gi .gi-slot .nm{font-size:10px;overflow-wrap:anywhere}.gi .gi-team .els .gi-eico{width:17px;height:17px}}
+
+/* Element progression */
+.gi .gi-champs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.gi .gi-element-progress{flex:1 1 245px;max-width:340px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:14px;transform:none}
+.gi .gi-element-progress header{margin:0;gap:10px}
+.gi .gi-element-progress header .gi-eico{width:32px;height:32px;flex:none}
+.gi .ep-title{flex:1;min-width:0}
+.gi .ep-percent{color:var(--c);font-size:21px;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.gi .ep-track{height:5px;border-radius:6px;overflow:hidden;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.gi .ep-track i{display:block;height:100%;border-radius:6px;background:var(--c);transition:width .55s var(--ease)}
+.gi .ep-metrics{display:grid;gap:11px;padding-top:2px}
+.gi .ep-metric{display:grid;grid-template-columns:1fr auto;gap:5px 10px;font-size:12px}
+.gi .ep-metric span{color:var(--mut)}
+.gi .ep-metric b{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.gi .ep-metric .ep-track{grid-column:1/-1;height:3px}
+.gi .ep-totals{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid var(--line);padding-top:10px}
+.gi .ep-totals div{display:flex;flex-direction:column;gap:3px}
+.gi .ep-totals div+div{border-left:1px solid var(--line);padding-left:12px}
+.gi .ep-totals strong{font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.1}
+.gi .ep-totals span{font-size:11px;color:var(--mut)}
+@media(max-width:600px){.gi .gi-champs{gap:8px}.gi .gi-element-progress{flex-basis:155px;max-width:none;padding:10px;gap:10px}.gi .gi-element-progress header .gi-eico{width:22px;height:22px}.gi .gi-element-progress h3{font-size:15px}.gi .ep-percent{font-size:16px}.gi .ep-metric{font-size:11px}.gi .ep-totals strong{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.gi .ep-track i{transition:none}}
