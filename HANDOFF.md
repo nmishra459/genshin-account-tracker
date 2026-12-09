@@ -48,3 +48,10 @@
 - All tabs and profile URLs work at project subpath on desktop/mobile.
 - Source data, imported snapshots and saved lineups remain intact; reset/import actions explicit.
 - Feature branches only, handoff updated, no direct production changes.
+
+
+## Visual polish branch (fix/visual-polish)
+
+Implemented: portrait-led Investment cards with element accents, crowned talent styling, weapon art, upgraded artifact indicators, progression summary, filters and optional table; shared lineup controls, explicitly hidden file input, normalized squad grid and simpler bench portraits; theme-aware reference links; network centering forces and fit-to-content on selection and simulation completion. Existing lineup reconciliation remains intact.
+
+Verification: browser regression coverage updated; live rendering and CI results must be checked before merging. Check desktop/mobile card widths, actual portrait alignment, dark/light theme contrast, graph readability with all 97 characters and focused neighborhoods, and preserve drag/drop DOM stability. Missing character artwork still needs source/metadata inspection and reliable replacement assets; do not substitute arbitrary character art. Follow-up: consider portrait nodes, talent artwork, element/region/rarity summaries, and broader page-by-page visual consistency. No production merge or deployment performed by this branch work.
