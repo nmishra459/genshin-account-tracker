@@ -94,14 +94,15 @@ function updateHistory() {
   const u = root.querySelector('[data-undo-layout]'), r = root.querySelector('[data-redo-layout]');
   if (u) u.disabled = !undoStack.length; if (r) r.disabled = !redoStack.length;
 }
-const toolbar = document.createElement('div'); toolbar.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:12px 0';
+const toolbar = document.createElement('div'); toolbar.className='gi-layout-tools';
 for (const [label, attr, action] of [['Undo','undo-layout',()=>historyStep(undoStack,redoStack)],['Redo','redo-layout',()=>historyStep(redoStack,undoStack)],['Export lineups','export-layout',()=>{if(!lay())return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(LAY,null,2)],{type:'application/json'}));a.download='genshin-lineups.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}]]) {
-  const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('data-'+attr,'');b.addEventListener('click',action);toolbar.append(b);
+  const b=document.createElement('button');b.type='button';b.className='gi-btn';b.textContent=label;b.setAttribute('data-'+attr,'');b.addEventListener('click',action);toolbar.append(b);
 }
-const importButton=document.createElement('button');importButton.type='button';importButton.textContent='Import lineups';const layoutFile=document.createElement('input');layoutFile.type='file';layoutFile.accept='.json,application/json';layoutFile.hidden=true;toolbar.append(importButton,layoutFile);importButton.addEventListener('click',()=>layoutFile.click());
+const importButton=document.createElement('button');importButton.type='button';importButton.className='gi-btn';importButton.textContent='Import lineups';const layoutFile=document.createElement('input');layoutFile.type='file';layoutFile.accept='.json,application/json';layoutFile.hidden=true;toolbar.append(importButton,layoutFile);importButton.addEventListener('click',()=>layoutFile.click());
 layoutFile.addEventListener('change',async()=>{try{const file=layoutFile.files[0];if(!file)return;if(file.size>1000000)throw Error('File too large');const next=GIModel.validateLayout(JSON.parse(await file.text()),ok('roster')||[]);flip(()=>{LAY=next;saveLay()});toggleReset()}catch(e){alert('Cannot import lineups: '+e.message)}finally{layoutFile.value=''}});
 const boardEl=root.querySelector('#board');if(boardEl)boardEl.before(toolbar);updateHistory();
 G.getLayout=()=>JSON.parse(JSON.stringify(lay()));
+G.characterPortrait=(name)=>{const r=(ok('roster')||[]).find(x=>x.name===name);return r?face(r,'gi-invest-face','span'):null};
 root.addEventListener('keydown',e=>{if(!e.target.closest('#teams')||e.target.matches('input,textarea,[contenteditable]')||!(e.ctrlKey||e.metaKey))return;if(e.key.toLowerCase()==='z'){e.preventDefault();e.shiftKey?historyStep(redoStack,undoStack):historyStep(undoStack,redoStack)}else if(e.key.toLowerCase()==='y'){e.preventDefault();historyStep(redoStack,undoStack)}});
 const layEdited = () => { try { return localStorage.getItem(LKEY) != null; } catch (e) { return false; } };
 const blkOf = (team) => (LAY ? LAY.blocks.find((b) => String(b.team) === String(team)) : null);
@@ -768,7 +769,7 @@ dash.draw('trefoil', {
     el.append(m.line, m.grid);
     const dflt = '\u00a0';
     m.line.textContent = dflt;
-    balance(m.grid, 250);
+    // Use a uniform CSS grid; do not mutate grid tracks during resize.
     const light = (who) => {
       el.classList.toggle('hl', !!who);
       m.grid.querySelectorAll('.gi-tn').forEach((n) => n.classList.toggle('on', !!who && n.dataset.who === who));
