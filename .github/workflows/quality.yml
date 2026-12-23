@@ -12,6 +12,7 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/account-model.test.cjs
+      - run: node --test tests/design-rules.test.cjs
       - run: node --check site/gi.js && node --check site/analytics.js
       - run: npm install --no-save @playwright/test
       - run: npx playwright install --with-deps chromium

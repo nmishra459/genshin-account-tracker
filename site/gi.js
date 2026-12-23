@@ -99,7 +99,7 @@ const exportLayout=()=>{if(!lay())return;const a=document.createElement('a');a.h
 for (const [attr, action] of [['undo-layout',()=>historyStep(undoStack,redoStack)],['redo-layout',()=>historyStep(redoStack,undoStack)],['export-layout',exportLayout]]) { const b=toolbar.querySelector('[data-'+attr+']'); if(b)b.addEventListener('click',action); }
 const importButton=toolbar.querySelector('[data-import-layout]'), layoutFile=toolbar.querySelector('input[type=file]');
 importButton.addEventListener('click',()=>layoutFile.click());
-layoutFile.addEventListener('change',async()=>{try{const file=layoutFile.files[0];if(!file)return;if(file.size>1000000)throw Error('File too large');const next=GIModel.validateLayout(JSON.parse(await file.text()),ok('roster')||[]);flip(()=>{LAY=next;saveLay()});toggleReset()}catch(e){alert('Cannot import lineups: '+e.message)}finally{layoutFile.value=''}});
+layoutFile.addEventListener('change',async()=>{try{const file=layoutFile.files[0];if(!file)return;if(file.size>1000000)throw Error('File too large');const next=GIModel.validateLayout(JSON.parse(await file.text()),ok('roster')||[]);flip(()=>{LAY=next;saveLay()});toggleReset()}catch(e){askConfirm('Cannot import lineups: '+e.message, 'OK', () => {}, true)}finally{layoutFile.value=''}});
 updateHistory();
 G.getLayout=()=>JSON.parse(JSON.stringify(lay()));
 G.characterPortrait=(name,square=false)=>{const r=(ok('roster')||[]).find(x=>x.name===name);if(!r)return null;const p=face(r,'gi-invest-face','span');if(square&&r.pic!=null)setPic(p.querySelector('.gi-pic'),r.pic,false);return p};
@@ -1053,7 +1053,7 @@ root.addEventListener('click', (e) => {
   if (ab && lay()) { flip(() => { LAY.blocks.push({team: Math.max(0, ...LAY.blocks.map((b) => b.team)) + 1, hub: null, sq: [[], [], []]}); saveLay(); }); return; }
   const rb = e.target.closest('[data-rmblk]');
   if (rb && lay()) { flip(() => { LAY.blocks = LAY.blocks.filter((b) => String(b.team) !== rb.dataset.rmblk); saveLay(); }); return; }
-  if (e.target.closest('[data-resetlay]')) { if(confirm('Reset your edited lineups to the original layout? You can undo this change.'))flip(()=>{LAY=baseLayout();try{localStorage.removeItem(LKEY)}catch(e){}}); toggleReset(); return; }
+  if (e.target.closest('[data-resetlay]')) { askConfirm('Reset your lineups to the original layout?', 'Reset', () => flip(() => { LAY = baseLayout(); try { localStorage.removeItem(LKEY); } catch (e) {} })); return; }
   const c = e.target.closest('[data-close]');
   if (c) { if (c.dataset.close === 'cv') closeCard(); else closeFind(); return; }
   const n = e.target.closest('[data-name]');
@@ -1068,6 +1068,18 @@ document.addEventListener('keydown', (e) => {
   if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey && root.isConnected) { e.preventDefault(); openFind(); }
 });
 const pqi = document.getElementById('gi-pq'); if (pqi) pqi.addEventListener('input', () => { G.pq = pqi.value; dash.draw('pool'); });
+// In-app confirmation; the page never opens a browser dialog.
+function askConfirm(text, label, onYes, notice) {
+  const back = document.createElement('div'); back.className = 'gi-ask';
+  back.innerHTML = '<div class="gi-ask-box" role="alertdialog" aria-modal="true"><p></p><div><button type="button" class="gi-btn" data-no>Cancel</button><button type="button" class="gi-btn gi-btn-go" data-yes></button></div></div>';
+  back.querySelector('p').textContent = text; back.querySelector('[data-yes]').textContent = label; if (notice) back.querySelector('[data-no]').remove();
+  const close = () => { document.removeEventListener('keydown', key, true); back.classList.remove('on'); setTimeout(() => back.remove(), 220); };
+  const key = (e) => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+  back.onclick = (e) => { if (e.target === back || e.target.closest('[data-no]')) close(); else if (e.target.closest('[data-yes]')) { close(); onYes(); } };
+  document.addEventListener('keydown', key, true); root.appendChild(back);
+  requestAnimationFrame(() => { back.classList.add('on'); back.querySelector('[data-yes]').focus(); });
+}
+window.GIAsk = askConfirm;
 function toggleReset() { const b = root.querySelector('[data-resetlay]'); if (b) b.hidden = !layEdited(); }
 new MutationObserver(toggleReset).observe(root.querySelector('#board') || root, {childList: true, subtree: true});
 const fb = document.getElementById('gi-findbtn'); if (fb) fb.addEventListener('click', openFind);
